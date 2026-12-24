@@ -35,9 +35,9 @@ Vérifiez encore la fermeture avec les objets en place et tenez compte des arron
 | `stl/bacs/bac_140x160_h80.stl` | 140 × 160 × 80 | Divers A — agencement ajusté |
 | `stl/bacs/bac_143x160_h60.stl` | 143 × 160 × 60 | Divers B — agencement ajusté |
 
-## Version 2 avec fond intérieur en TPU
+## Version TPU avec fond intérieur en TPU
 
-Les 20 bacs sont aussi disponibles avec un insert TPU **uniquement dans le fond intérieur**, sans gabarit, dans [`v2_tpu/README.md`](v2_tpu/README.md). Chaque bac a un **fichier 3MF multimatériau contenant le corps et le fond dans le même fichier**. Les surfaces extérieures restent rigides et leurs dimensions sont inchangées.
+Les 20 bacs sont aussi disponibles avec un insert TPU **uniquement dans le fond intérieur**, sans gabarit, dans [`TPU/README.md`](TPU/README.md). Chaque bac a un **fichier 3MF multimatériau dans `TPU/`, contenant le corps et le fond dans le même fichier**, sans STL TPU conservé. Les surfaces extérieures restent rigides et leurs dimensions sont inchangées.
 
 Les usages sont seulement des suggestions. Les bacs de 120 × 140 mm ou plus grands conviennent aux cartes standard couchées ; les plus petits formats sont plutôt destinés aux clés, piles et petits accessoires.
 

@@ -12,20 +12,11 @@ from mesh_utils import (
     make_prism,
     number,
     validate_mesh,
-    write_stl,
 )
 
 
-def body_filename(item):
-    return f"stl/{item['id']}_corps.stl"
-
-
-def insert_filename(item):
-    return f"stl/{item['id']}_fond_tpu.stl"
-
-
 def multimaterial_filename(item):
-    return f"3mf/{item['id']}.3mf"
+    return f"{item['id']}.3mf"
 
 
 def close(a, b):
@@ -93,8 +84,6 @@ def validate_tpu_config(config, bins):
             "insert_width": insert_width,
             "insert_depth": insert_depth,
             "insert_radius": insert_radius,
-            "body_file": body_filename(item),
-            "insert_file": insert_filename(item),
             "multimaterial_file": multimaterial_filename(item),
         })
     return specs
@@ -169,8 +158,6 @@ def assembly_report(spec, body_report, insert_report, v1_report):
     return {
         "id": spec["id"],
         "file": spec["multimaterial_file"],
-        "body_file": spec["body_file"],
-        "insert_file": spec["insert_file"],
         "multimaterial_file": spec["multimaterial_file"],
         "checks": checks,
         "ok": body_report["ok"] and insert_report["ok"] and v1_report["ok"] and all(checks.values()),
@@ -181,8 +168,6 @@ def catalog_entry(spec):
     return {
         "id": spec["id"],
         "file": spec["multimaterial_file"],
-        "body_file": spec["body_file"],
-        "insert_file": spec["insert_file"],
         "multimaterial_file": spec["multimaterial_file"],
         "external_dimensions_mm": [spec["width"], spec["depth"], spec["height"]],
         "suggested_use": spec["item"].get("suggested_use", "Usage libre"),
@@ -218,14 +203,16 @@ def generate_tpu_readme(config, specs, layout, validation):
     clearance = float(tpu["fit_clearance"])
     total_floor = floor + layer
     lines = [
-        "# Version 2 — fond intérieur en TPU",
+        "# Bacs TPU — fond intérieur en TPU",
         "",
         f"Cette version reprend les **{len(specs)} bacs indépendants** de la première version, **sans aucun gabarit**. "
         "Le TPU est uniquement un **insert dans le fond intérieur** : le dessous et les parois extérieures "
         "restent en matériau rigide et leurs dimensions extérieures sont inchangées.",
         "",
         "Pour une imprimante multimatériau, le livrable principal est **un fichier 3MF par bac** contenant "
-        "le corps et le fond dans le même fichier, avec deux objets alignés et deux groupes de couleur distincts.",
+        "le corps et le fond dans le même fichier, avec deux objets alignés et deux groupes de couleur distincts. "
+        "Les fichiers sont placés directement dans **`TPU/`**, au même niveau que **`stl/`** pour la version normale. "
+        "Aucun STL TPU n’est généré ou conservé.",
         "",
         "## Cotes de l’insert et du logement",
         "",
@@ -240,13 +227,12 @@ def generate_tpu_readme(config, specs, layout, validation):
         "",
         "## Fichiers par bac",
         "",
-        "Chaque bac possède **un fichier 3MF multimatériau autonome** :",
+        "Chaque bac possède **un fichier 3MF multimatériau autonome directement dans `TPU/`** :",
         "",
-        "- `3mf/<reference>.3mf` : fichier à importer pour l’impression multimatériau ;",
+        "- `<reference>.3mf` : fichier à importer pour l’impression multimatériau ;",
         "- il contient les objets alignés `<reference>_corps_rigide` et `<reference>_fond_interieur_tpu`, "
         "avec deux groupes de couleur séparés ;",
-        "- les paires `stl/<reference>_corps.stl` et `stl/<reference>_fond_tpu.stl` sont conservées "
-        "uniquement comme fichiers de secours pour une impression séparée.",
+        "- aucun STL TPU n’est généré ou conservé.",
         "",
         "| Référence | Fichier 3MF principal | Dimensions externes L × P × H (mm) |",
         "|---|---|---:|",
@@ -264,7 +250,7 @@ def generate_tpu_readme(config, specs, layout, validation):
         "## Imprimer les deux matières ensemble",
         "",
         "1. Dans Snapmaker Orca, utilisez **File → Import → Import 3MF/STL…** et sélectionnez **un seul** "
-        "fichier `3mf/<reference>.3mf`. N’utilisez pas **Open Project** : ce fichier générique ne contient pas "
+        "fichier `TPU/<reference>.3mf`. N’utilisez pas **Open Project** : ce fichier générique ne contient pas "
         "les profils imprimante et processus de votre U1.",
         "2. Le fichier contient déjà les deux objets `*_corps_rigide` et `*_fond_interieur_tpu` dans le même build, "
         "alignés sur le plateau. Ne les séparez pas et ne les réorganisez pas indépendamment.",
@@ -278,15 +264,6 @@ def generate_tpu_readme(config, specs, layout, validation):
         "L’adhésion entre un matériau rigide et le TPU peut être plus faible que l’adhésion entre deux matériaux rigides. "
         "Le logement assure ici le maintien mécanique de l’insert ; ne comptez pas uniquement sur une soudure chimique. "
         "Le comportement de l’import et des interfaces dans Orca doit être vérifié sur un petit bac avant la série.",
-        "",
-        "## Fichiers STL de secours — impression séparée",
-        "",
-        "Les paires de `stl/` ne sont pas le workflow multimatériau principal. Pour un essai séparé, imprimez le corps en PLA ou PETG et l’insert en TPU séparément, puis placez "
-        "l’insert dans son logement. Comme le STL de l’insert est aligné à `z = " + number(floor) + "` mm pour l’assemblage, "
-        "utilisez **Drop to bed / Poser sur le plateau** pour l’impression séparée afin de le ramener à `z = 0` ; "
-        "ne conservez pas ce décalage lors d’une impression seule. Cette méthode évite les changements de filament "
-        "et permet de vérifier le jeu de montage. Si l’insert doit être immobilisé durablement, utilisez uniquement "
-        "un adhésif compatible avec le TPU et le matériau du corps, après un essai sur une chute.",
         "",
         "## Réglages TPU pour le Snapmaker U1",
         "",
@@ -316,13 +293,13 @@ def generate_tpu_readme(config, specs, layout, validation):
         "Depuis le dossier `3d-models/besta-drawer-bins` :",
         "",
         "```bash",
-        "python3 generate_tpu.py --config config.json --out v2_tpu",
+        "python3 generate_tpu.py --config config.json --out TPU",
         "```",
         "",
         "Le script réutilise le catalogue et l’agencement de `config.json`. Il génère "
-        f"**{len(specs)} fichiers 3MF principaux** et conserve les {len(validation['files'])} STL séparés de secours. "
-        "Il ne génère **aucun fichier de gabarit**. L’écriture et la réouverture des archives sont assurées par "
-        "`three_mf_utils.py`, uniquement avec la bibliothèque standard Python.",
+        f"**{len(specs)} fichiers 3MF directement dans `TPU/`**, sans STL TPU et sans gabarit. "
+        "L’écriture et la réouverture des archives sont assurées par `three_mf_utils.py`, "
+        "uniquement avec la bibliothèque standard Python.",
         "",
         "## Contrôle effectué",
         "",
@@ -344,7 +321,7 @@ def generate_tpu_readme(config, specs, layout, validation):
 def main():
     parser = argparse.ArgumentParser(description="Génère les bacs BESTÅ avec insert de fond intérieur en TPU")
     parser.add_argument("--config", type=Path, default=Path(__file__).with_name("config.json"))
-    parser.add_argument("--out", type=Path, default=Path(__file__).resolve().with_name("v2_tpu"))
+    parser.add_argument("--out", type=Path, default=Path(__file__).resolve().with_name("TPU"))
     args = parser.parse_args()
     config = json.loads(args.config.read_text(encoding="utf-8"))
     bins, _ = validate_config(config)
@@ -352,7 +329,6 @@ def main():
     specs = validate_tpu_config(config, bins)
     out = args.out.resolve()
     out.mkdir(parents=True, exist_ok=True)
-    generated = []
     multimaterial_jobs = []
     reports = []
     assemblies = []
@@ -363,20 +339,24 @@ def main():
         body_report = validate_mesh(body)
         insert_report = validate_mesh(insert)
         v1_report = validate_mesh(v1_body)
-        body_report.update({"file": spec["body_file"], "kind": "corps_rigide_v2", "id": spec["id"]})
-        insert_report.update({"file": spec["insert_file"], "kind": "fond_interieur_tpu_v2", "id": spec["id"]})
+        body_report.update({
+            "file": spec["multimaterial_file"],
+            "object_name": f"{spec['id']}_corps_rigide",
+            "kind": "corps_rigide_v2",
+            "id": spec["id"],
+        })
+        insert_report.update({
+            "file": spec["multimaterial_file"],
+            "object_name": f"{spec['id']}_fond_interieur_tpu",
+            "kind": "fond_interieur_tpu_v2",
+            "id": spec["id"],
+        })
         reports.extend([body_report, insert_report])
         assembly = assembly_report(spec, body_report, insert_report, v1_report)
         assemblies.append(assembly)
         if not assembly["ok"]:
             raise ValueError(f"Assemblage TPU invalide : {spec['id']}")
-        generated.append((spec["body_file"], body, f"{spec['id']}_corps"))
-        generated.append((spec["insert_file"], insert, f"{spec['id']}_fond_tpu"))
         multimaterial_jobs.append((spec, body, insert))
-    if len(generated) != 2 * len(specs) or any("gabarit" in relative for relative, _, _ in generated):
-        raise ValueError("La version TPU doit contenir uniquement les corps et les inserts")
-    for relative, mesh, name in generated:
-        write_stl(out / relative, mesh, name)
     multimaterial_reports = []
     for spec, body, insert in multimaterial_jobs:
         brim = float(config["printer"]["brim"])
@@ -412,14 +392,12 @@ def main():
         for placement in v2_layout["placements"]:
             spec = by_id[placement["bin_id"]]
             placement["file"] = spec["multimaterial_file"]
-            placement["body_file"] = spec["body_file"]
-            placement["insert_file"] = spec["insert_file"]
             placement["multimaterial_file"] = spec["multimaterial_file"]
     catalog = {
         "version": "2-tpu",
         "units": "mm",
         "primary_format": "3MF multimatériau",
-        "scope": f"{len(specs)} bacs avec fond intérieur TPU, aucun gabarit",
+        "scope": f"{len(specs)} bacs avec fond intérieur TPU dans TPU/*.3mf, aucun STL TPU ni gabarit",
         "drawer_measurement": config["drawer"],
         "tpu": config["tpu"],
         "rigid_floor_under_pocket_mm": float(config["geometry"]["floor"]),
@@ -436,7 +414,7 @@ def main():
         "rigid_floor_under_pocket_mm": float(config["geometry"]["floor"]),
         "layout": v2_layout,
         "3mf_file_count": len(multimaterial_reports),
-        "stl_files": len(generated),
+        "stl_file_count": 0,
         "gauge_files": 0,
         "files": reports,
         "multimaterial_reports": multimaterial_reports,
@@ -465,7 +443,7 @@ def main():
         "3mf_files": len(multimaterial_reports),
         "rigid_bodies": len(specs),
         "tpu_inserts": len(specs),
-        "stl_files": len(generated),
+        "stl_file_count": 0,
         "gauge_files": 0,
         "layout_margins_mm": None if not v2_layout else {
             "width": v2_layout["global_margin_width"],

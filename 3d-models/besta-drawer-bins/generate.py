@@ -361,12 +361,12 @@ def generate_readme(config, bins, gauges, validation, layout=None):
     if config.get("tpu"):
         lines.extend([
             "",
-            "## Version 2 avec fond intérieur en TPU",
+            "## Version TPU avec fond intérieur en TPU",
             "",
             f"Les {len(bins)} bacs sont aussi disponibles avec un insert TPU **uniquement dans le fond intérieur**, "
-            "sans gabarit, dans [`v2_tpu/README.md`](v2_tpu/README.md). Chaque bac a un **fichier 3MF multimatériau "
-            "contenant le corps et le fond dans le même fichier**. Les surfaces extérieures restent rigides et "
-            "leurs dimensions sont inchangées.",
+            "sans gabarit, dans [`TPU/README.md`](TPU/README.md). Chaque bac a un **fichier 3MF multimatériau "
+            "dans `TPU/`, contenant le corps et le fond dans le même fichier**, sans STL TPU conservé. "
+            "Les surfaces extérieures restent rigides et leurs dimensions sont inchangées.",
         ])
     lines.extend([
         "",

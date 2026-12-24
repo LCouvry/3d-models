@@ -1,8 +1,8 @@
-# Version 2 — fond intérieur en TPU
+# Bacs TPU — fond intérieur en TPU
 
 Cette version reprend les **20 bacs indépendants** de la première version, **sans aucun gabarit**. Le TPU est uniquement un **insert dans le fond intérieur** : le dessous et les parois extérieures restent en matériau rigide et leurs dimensions extérieures sont inchangées.
 
-Pour une imprimante multimatériau, le livrable principal est **un fichier 3MF par bac** contenant le corps et le fond dans le même fichier, avec deux objets alignés et deux groupes de couleur distincts.
+Pour une imprimante multimatériau, le livrable principal est **un fichier 3MF par bac** contenant le corps et le fond dans le même fichier, avec deux objets alignés et deux groupes de couleur distincts. Les fichiers sont placés directement dans **`TPU/`**, au même niveau que **`stl/`** pour la version normale. Aucun STL TPU n’est généré ou conservé.
 
 ## Cotes de l’insert et du logement
 
@@ -15,49 +15,45 @@ Pour une imprimante multimatériau, le livrable principal est **un fichier 3MF p
 
 ## Fichiers par bac
 
-Chaque bac possède **un fichier 3MF multimatériau autonome** :
+Chaque bac possède **un fichier 3MF multimatériau autonome directement dans `TPU/`** :
 
-- `3mf/<reference>.3mf` : fichier à importer pour l’impression multimatériau ;
+- `<reference>.3mf` : fichier à importer pour l’impression multimatériau ;
 - il contient les objets alignés `<reference>_corps_rigide` et `<reference>_fond_interieur_tpu`, avec deux groupes de couleur séparés ;
-- les paires `stl/<reference>_corps.stl` et `stl/<reference>_fond_tpu.stl` sont conservées uniquement comme fichiers de secours pour une impression séparée.
+- aucun STL TPU n’est généré ou conservé.
 
 | Référence | Fichier 3MF principal | Dimensions externes L × P × H (mm) |
 |---|---|---:|
-| `bac_220x140_h40` | `3mf/bac_220x140_h40.3mf` | 220 × 140 × 40 |
-| `bac_220x140_h60` | `3mf/bac_220x140_h60.3mf` | 220 × 140 × 60 |
-| `bac_220x140_h90` | `3mf/bac_220x140_h90.3mf` | 220 × 140 × 90 |
-| `bac_220x70_h40` | `3mf/bac_220x70_h40.3mf` | 220 × 70 × 40 |
-| `bac_220x70_h60` | `3mf/bac_220x70_h60.3mf` | 220 × 70 × 60 |
-| `bac_140x140_h40` | `3mf/bac_140x140_h40.3mf` | 140 × 140 × 40 |
-| `bac_140x140_h60` | `3mf/bac_140x140_h60.3mf` | 140 × 140 × 60 |
-| `bac_140x140_h80` | `3mf/bac_140x140_h80.3mf` | 140 × 140 × 80 |
-| `bac_120x140_h40` | `3mf/bac_120x140_h40.3mf` | 120 × 140 × 40 |
-| `bac_120x140_h60` | `3mf/bac_120x140_h60.3mf` | 120 × 140 × 60 |
-| `bac_120x70_h40` | `3mf/bac_120x70_h40.3mf` | 120 × 70 × 40 |
-| `bac_120x70_h60` | `3mf/bac_120x70_h60.3mf` | 120 × 70 × 60 |
-| `bac_70x70_h35` | `3mf/bac_70x70_h35.3mf` | 70 × 70 × 35 |
-| `bac_70x70_h50` | `3mf/bac_70x70_h50.3mf` | 70 × 70 × 50 |
-| `bac_220x160_h60` | `3mf/bac_220x160_h60.3mf` | 220 × 160 × 60 |
-| `bac_140x160_h60` | `3mf/bac_140x160_h60.3mf` | 140 × 160 × 60 |
-| `bac_143x160_h40` | `3mf/bac_143x160_h40.3mf` | 143 × 160 × 40 |
-| `bac_220x160_h90` | `3mf/bac_220x160_h90.3mf` | 220 × 160 × 90 |
-| `bac_140x160_h80` | `3mf/bac_140x160_h80.3mf` | 140 × 160 × 80 |
-| `bac_143x160_h60` | `3mf/bac_143x160_h60.3mf` | 143 × 160 × 60 |
+| `bac_220x140_h40` | `bac_220x140_h40.3mf` | 220 × 140 × 40 |
+| `bac_220x140_h60` | `bac_220x140_h60.3mf` | 220 × 140 × 60 |
+| `bac_220x140_h90` | `bac_220x140_h90.3mf` | 220 × 140 × 90 |
+| `bac_220x70_h40` | `bac_220x70_h40.3mf` | 220 × 70 × 40 |
+| `bac_220x70_h60` | `bac_220x70_h60.3mf` | 220 × 70 × 60 |
+| `bac_140x140_h40` | `bac_140x140_h40.3mf` | 140 × 140 × 40 |
+| `bac_140x140_h60` | `bac_140x140_h60.3mf` | 140 × 140 × 60 |
+| `bac_140x140_h80` | `bac_140x140_h80.3mf` | 140 × 140 × 80 |
+| `bac_120x140_h40` | `bac_120x140_h40.3mf` | 120 × 140 × 40 |
+| `bac_120x140_h60` | `bac_120x140_h60.3mf` | 120 × 140 × 60 |
+| `bac_120x70_h40` | `bac_120x70_h40.3mf` | 120 × 70 × 40 |
+| `bac_120x70_h60` | `bac_120x70_h60.3mf` | 120 × 70 × 60 |
+| `bac_70x70_h35` | `bac_70x70_h35.3mf` | 70 × 70 × 35 |
+| `bac_70x70_h50` | `bac_70x70_h50.3mf` | 70 × 70 × 50 |
+| `bac_220x160_h60` | `bac_220x160_h60.3mf` | 220 × 160 × 60 |
+| `bac_140x160_h60` | `bac_140x160_h60.3mf` | 140 × 160 × 60 |
+| `bac_143x160_h40` | `bac_143x160_h40.3mf` | 143 × 160 × 40 |
+| `bac_220x160_h90` | `bac_220x160_h90.3mf` | 220 × 160 × 90 |
+| `bac_140x160_h80` | `bac_140x160_h80.3mf` | 140 × 160 × 80 |
+| `bac_143x160_h60` | `bac_143x160_h60.3mf` | 143 × 160 × 60 |
 
 Le catalogue détaillé, avec les cotes de chaque logement et de chaque insert, est dans [`catalog.json`](catalog.json).
 
 ## Imprimer les deux matières ensemble
 
-1. Dans Snapmaker Orca, utilisez **File → Import → Import 3MF/STL…** et sélectionnez **un seul** fichier `3mf/<reference>.3mf`. N’utilisez pas **Open Project** : ce fichier générique ne contient pas les profils imprimante et processus de votre U1.
+1. Dans Snapmaker Orca, utilisez **File → Import → Import 3MF/STL…** et sélectionnez **un seul** fichier `TPU/<reference>.3mf`. N’utilisez pas **Open Project** : ce fichier générique ne contient pas les profils imprimante et processus de votre U1.
 2. Le fichier contient déjà les deux objets `*_corps_rigide` et `*_fond_interieur_tpu` dans le même build, alignés sur le plateau. Ne les séparez pas et ne les réorganisez pas indépendamment.
 3. Dans la liste des objets, vérifiez que les deux parties sont présentes et que deux filaments sont affectés. Les groupes de couleur bleu/orange distinguent le corps et le fond ; selon la version d’Orca, réaffectez manuellement le filament rigide au corps et le TPU au fond si nécessaire. Vérifiez aussi que les têtes et les filaments physiquement chargés correspondent aux affectations logicielles.
 4. Contrôlez l’aperçu couche par couche : le TPU doit apparaître **uniquement dans l’insert intérieur**, entre `z = 2.4` et `z = 4` mm, jamais sur le dessous ou les parois extérieures.
 
 L’adhésion entre un matériau rigide et le TPU peut être plus faible que l’adhésion entre deux matériaux rigides. Le logement assure ici le maintien mécanique de l’insert ; ne comptez pas uniquement sur une soudure chimique. Le comportement de l’import et des interfaces dans Orca doit être vérifié sur un petit bac avant la série.
-
-## Fichiers STL de secours — impression séparée
-
-Les paires de `stl/` ne sont pas le workflow multimatériau principal. Pour un essai séparé, imprimez le corps en PLA ou PETG et l’insert en TPU séparément, puis placez l’insert dans son logement. Comme le STL de l’insert est aligné à `z = 2.4` mm pour l’assemblage, utilisez **Drop to bed / Poser sur le plateau** pour l’impression séparée afin de le ramener à `z = 0` ; ne conservez pas ce décalage lors d’une impression seule. Cette méthode évite les changements de filament et permet de vérifier le jeu de montage. Si l’insert doit être immobilisé durablement, utilisez uniquement un adhésif compatible avec le TPU et le matériau du corps, après un essai sur une chute.
 
 ## Réglages TPU pour le Snapmaker U1
 
@@ -75,10 +71,10 @@ Le plan [`agencement.svg`](agencement.svg) conserve exactement l’implantation 
 Depuis le dossier `3d-models/besta-drawer-bins` :
 
 ```bash
-python3 generate_tpu.py --config config.json --out v2_tpu
+python3 generate_tpu.py --config config.json --out TPU
 ```
 
-Le script réutilise le catalogue et l’agencement de `config.json`. Il génère **20 fichiers 3MF principaux** et conserve les 40 STL séparés de secours. Il ne génère **aucun fichier de gabarit**. L’écriture et la réouverture des archives sont assurées par `three_mf_utils.py`, uniquement avec la bibliothèque standard Python.
+Le script réutilise le catalogue et l’agencement de `config.json`. Il génère **20 fichiers 3MF directement dans `TPU/`**, sans STL TPU et sans gabarit. L’écriture et la réouverture des archives sont assurées par `three_mf_utils.py`, uniquement avec la bibliothèque standard Python.
 
 ## Contrôle effectué
 

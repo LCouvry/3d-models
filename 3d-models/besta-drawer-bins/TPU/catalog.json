@@ -2,7 +2,7 @@
   "version": "2-tpu",
   "units": "mm",
   "primary_format": "3MF multimatériau",
-  "scope": "20 bacs avec fond intérieur TPU, aucun gabarit",
+  "scope": "20 bacs avec fond intérieur TPU dans TPU/*.3mf, aucun STL TPU ni gabarit",
   "drawer_measurement": {
     "measured_inner_width": 510.0,
     "measured_inner_depth": 325.0,
@@ -34,7 +34,7 @@
     "placements": [
       {
         "bin_id": "bac_220x160_h60",
-        "file": "3mf/bac_220x160_h60.3mf",
+        "file": "bac_220x160_h60.3mf",
         "row": 0,
         "column": 0,
         "width": 220.0,
@@ -43,13 +43,11 @@
         "suggested_use": "Câbles USB — agencement ajusté",
         "x": 1.5,
         "y": 1.5,
-        "body_file": "stl/bac_220x160_h60_corps.stl",
-        "insert_file": "stl/bac_220x160_h60_fond_tpu.stl",
-        "multimaterial_file": "3mf/bac_220x160_h60.3mf"
+        "multimaterial_file": "bac_220x160_h60.3mf"
       },
       {
         "bin_id": "bac_140x160_h60",
-        "file": "3mf/bac_140x160_h60.3mf",
+        "file": "bac_140x160_h60.3mf",
         "row": 0,
         "column": 1,
         "width": 140.0,
@@ -58,13 +56,11 @@
         "suggested_use": "Piles — agencement ajusté",
         "x": 223.5,
         "y": 1.5,
-        "body_file": "stl/bac_140x160_h60_corps.stl",
-        "insert_file": "stl/bac_140x160_h60_fond_tpu.stl",
-        "multimaterial_file": "3mf/bac_140x160_h60.3mf"
+        "multimaterial_file": "bac_140x160_h60.3mf"
       },
       {
         "bin_id": "bac_143x160_h40",
-        "file": "3mf/bac_143x160_h40.3mf",
+        "file": "bac_143x160_h40.3mf",
         "row": 0,
         "column": 2,
         "width": 143.0,
@@ -73,13 +69,11 @@
         "suggested_use": "Cartes et clés — agencement ajusté",
         "x": 365.5,
         "y": 1.5,
-        "body_file": "stl/bac_143x160_h40_corps.stl",
-        "insert_file": "stl/bac_143x160_h40_fond_tpu.stl",
-        "multimaterial_file": "3mf/bac_143x160_h40.3mf"
+        "multimaterial_file": "bac_143x160_h40.3mf"
       },
       {
         "bin_id": "bac_220x160_h90",
-        "file": "3mf/bac_220x160_h90.3mf",
+        "file": "bac_220x160_h90.3mf",
         "row": 1,
         "column": 0,
         "width": 220.0,
@@ -88,13 +82,11 @@
         "suggested_use": "Chargeurs — agencement ajusté",
         "x": 1.5,
         "y": 163.5,
-        "body_file": "stl/bac_220x160_h90_corps.stl",
-        "insert_file": "stl/bac_220x160_h90_fond_tpu.stl",
-        "multimaterial_file": "3mf/bac_220x160_h90.3mf"
+        "multimaterial_file": "bac_220x160_h90.3mf"
       },
       {
         "bin_id": "bac_140x160_h80",
-        "file": "3mf/bac_140x160_h80.3mf",
+        "file": "bac_140x160_h80.3mf",
         "row": 1,
         "column": 1,
         "width": 140.0,
@@ -103,13 +95,11 @@
         "suggested_use": "Divers A — agencement ajusté",
         "x": 223.5,
         "y": 163.5,
-        "body_file": "stl/bac_140x160_h80_corps.stl",
-        "insert_file": "stl/bac_140x160_h80_fond_tpu.stl",
-        "multimaterial_file": "3mf/bac_140x160_h80.3mf"
+        "multimaterial_file": "bac_140x160_h80.3mf"
       },
       {
         "bin_id": "bac_143x160_h60",
-        "file": "3mf/bac_143x160_h60.3mf",
+        "file": "bac_143x160_h60.3mf",
         "row": 1,
         "column": 2,
         "width": 143.0,
@@ -118,19 +108,15 @@
         "suggested_use": "Divers B — agencement ajusté",
         "x": 365.5,
         "y": 163.5,
-        "body_file": "stl/bac_143x160_h60_corps.stl",
-        "insert_file": "stl/bac_143x160_h60_fond_tpu.stl",
-        "multimaterial_file": "3mf/bac_143x160_h60.3mf"
+        "multimaterial_file": "bac_143x160_h60.3mf"
       }
     ]
   },
   "bins": [
     {
       "id": "bac_220x140_h40",
-      "file": "3mf/bac_220x140_h40.3mf",
-      "body_file": "stl/bac_220x140_h40_corps.stl",
-      "insert_file": "stl/bac_220x140_h40_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_220x140_h40.3mf",
+      "file": "bac_220x140_h40.3mf",
+      "multimaterial_file": "bac_220x140_h40.3mf",
       "external_dimensions_mm": [
         220.0,
         140.0,
@@ -160,10 +146,8 @@
     },
     {
       "id": "bac_220x140_h60",
-      "file": "3mf/bac_220x140_h60.3mf",
-      "body_file": "stl/bac_220x140_h60_corps.stl",
-      "insert_file": "stl/bac_220x140_h60_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_220x140_h60.3mf",
+      "file": "bac_220x140_h60.3mf",
+      "multimaterial_file": "bac_220x140_h60.3mf",
       "external_dimensions_mm": [
         220.0,
         140.0,
@@ -193,10 +177,8 @@
     },
     {
       "id": "bac_220x140_h90",
-      "file": "3mf/bac_220x140_h90.3mf",
-      "body_file": "stl/bac_220x140_h90_corps.stl",
-      "insert_file": "stl/bac_220x140_h90_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_220x140_h90.3mf",
+      "file": "bac_220x140_h90.3mf",
+      "multimaterial_file": "bac_220x140_h90.3mf",
       "external_dimensions_mm": [
         220.0,
         140.0,
@@ -226,10 +208,8 @@
     },
     {
       "id": "bac_220x70_h40",
-      "file": "3mf/bac_220x70_h40.3mf",
-      "body_file": "stl/bac_220x70_h40_corps.stl",
-      "insert_file": "stl/bac_220x70_h40_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_220x70_h40.3mf",
+      "file": "bac_220x70_h40.3mf",
+      "multimaterial_file": "bac_220x70_h40.3mf",
       "external_dimensions_mm": [
         220.0,
         70.0,
@@ -259,10 +239,8 @@
     },
     {
       "id": "bac_220x70_h60",
-      "file": "3mf/bac_220x70_h60.3mf",
-      "body_file": "stl/bac_220x70_h60_corps.stl",
-      "insert_file": "stl/bac_220x70_h60_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_220x70_h60.3mf",
+      "file": "bac_220x70_h60.3mf",
+      "multimaterial_file": "bac_220x70_h60.3mf",
       "external_dimensions_mm": [
         220.0,
         70.0,
@@ -292,10 +270,8 @@
     },
     {
       "id": "bac_140x140_h40",
-      "file": "3mf/bac_140x140_h40.3mf",
-      "body_file": "stl/bac_140x140_h40_corps.stl",
-      "insert_file": "stl/bac_140x140_h40_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_140x140_h40.3mf",
+      "file": "bac_140x140_h40.3mf",
+      "multimaterial_file": "bac_140x140_h40.3mf",
       "external_dimensions_mm": [
         140.0,
         140.0,
@@ -325,10 +301,8 @@
     },
     {
       "id": "bac_140x140_h60",
-      "file": "3mf/bac_140x140_h60.3mf",
-      "body_file": "stl/bac_140x140_h60_corps.stl",
-      "insert_file": "stl/bac_140x140_h60_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_140x140_h60.3mf",
+      "file": "bac_140x140_h60.3mf",
+      "multimaterial_file": "bac_140x140_h60.3mf",
       "external_dimensions_mm": [
         140.0,
         140.0,
@@ -358,10 +332,8 @@
     },
     {
       "id": "bac_140x140_h80",
-      "file": "3mf/bac_140x140_h80.3mf",
-      "body_file": "stl/bac_140x140_h80_corps.stl",
-      "insert_file": "stl/bac_140x140_h80_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_140x140_h80.3mf",
+      "file": "bac_140x140_h80.3mf",
+      "multimaterial_file": "bac_140x140_h80.3mf",
       "external_dimensions_mm": [
         140.0,
         140.0,
@@ -391,10 +363,8 @@
     },
     {
       "id": "bac_120x140_h40",
-      "file": "3mf/bac_120x140_h40.3mf",
-      "body_file": "stl/bac_120x140_h40_corps.stl",
-      "insert_file": "stl/bac_120x140_h40_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_120x140_h40.3mf",
+      "file": "bac_120x140_h40.3mf",
+      "multimaterial_file": "bac_120x140_h40.3mf",
       "external_dimensions_mm": [
         120.0,
         140.0,
@@ -424,10 +394,8 @@
     },
     {
       "id": "bac_120x140_h60",
-      "file": "3mf/bac_120x140_h60.3mf",
-      "body_file": "stl/bac_120x140_h60_corps.stl",
-      "insert_file": "stl/bac_120x140_h60_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_120x140_h60.3mf",
+      "file": "bac_120x140_h60.3mf",
+      "multimaterial_file": "bac_120x140_h60.3mf",
       "external_dimensions_mm": [
         120.0,
         140.0,
@@ -457,10 +425,8 @@
     },
     {
       "id": "bac_120x70_h40",
-      "file": "3mf/bac_120x70_h40.3mf",
-      "body_file": "stl/bac_120x70_h40_corps.stl",
-      "insert_file": "stl/bac_120x70_h40_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_120x70_h40.3mf",
+      "file": "bac_120x70_h40.3mf",
+      "multimaterial_file": "bac_120x70_h40.3mf",
       "external_dimensions_mm": [
         120.0,
         70.0,
@@ -490,10 +456,8 @@
     },
     {
       "id": "bac_120x70_h60",
-      "file": "3mf/bac_120x70_h60.3mf",
-      "body_file": "stl/bac_120x70_h60_corps.stl",
-      "insert_file": "stl/bac_120x70_h60_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_120x70_h60.3mf",
+      "file": "bac_120x70_h60.3mf",
+      "multimaterial_file": "bac_120x70_h60.3mf",
       "external_dimensions_mm": [
         120.0,
         70.0,
@@ -523,10 +487,8 @@
     },
     {
       "id": "bac_70x70_h35",
-      "file": "3mf/bac_70x70_h35.3mf",
-      "body_file": "stl/bac_70x70_h35_corps.stl",
-      "insert_file": "stl/bac_70x70_h35_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_70x70_h35.3mf",
+      "file": "bac_70x70_h35.3mf",
+      "multimaterial_file": "bac_70x70_h35.3mf",
       "external_dimensions_mm": [
         70.0,
         70.0,
@@ -556,10 +518,8 @@
     },
     {
       "id": "bac_70x70_h50",
-      "file": "3mf/bac_70x70_h50.3mf",
-      "body_file": "stl/bac_70x70_h50_corps.stl",
-      "insert_file": "stl/bac_70x70_h50_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_70x70_h50.3mf",
+      "file": "bac_70x70_h50.3mf",
+      "multimaterial_file": "bac_70x70_h50.3mf",
       "external_dimensions_mm": [
         70.0,
         70.0,
@@ -589,10 +549,8 @@
     },
     {
       "id": "bac_220x160_h60",
-      "file": "3mf/bac_220x160_h60.3mf",
-      "body_file": "stl/bac_220x160_h60_corps.stl",
-      "insert_file": "stl/bac_220x160_h60_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_220x160_h60.3mf",
+      "file": "bac_220x160_h60.3mf",
+      "multimaterial_file": "bac_220x160_h60.3mf",
       "external_dimensions_mm": [
         220.0,
         160.0,
@@ -622,10 +580,8 @@
     },
     {
       "id": "bac_140x160_h60",
-      "file": "3mf/bac_140x160_h60.3mf",
-      "body_file": "stl/bac_140x160_h60_corps.stl",
-      "insert_file": "stl/bac_140x160_h60_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_140x160_h60.3mf",
+      "file": "bac_140x160_h60.3mf",
+      "multimaterial_file": "bac_140x160_h60.3mf",
       "external_dimensions_mm": [
         140.0,
         160.0,
@@ -655,10 +611,8 @@
     },
     {
       "id": "bac_143x160_h40",
-      "file": "3mf/bac_143x160_h40.3mf",
-      "body_file": "stl/bac_143x160_h40_corps.stl",
-      "insert_file": "stl/bac_143x160_h40_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_143x160_h40.3mf",
+      "file": "bac_143x160_h40.3mf",
+      "multimaterial_file": "bac_143x160_h40.3mf",
       "external_dimensions_mm": [
         143.0,
         160.0,
@@ -688,10 +642,8 @@
     },
     {
       "id": "bac_220x160_h90",
-      "file": "3mf/bac_220x160_h90.3mf",
-      "body_file": "stl/bac_220x160_h90_corps.stl",
-      "insert_file": "stl/bac_220x160_h90_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_220x160_h90.3mf",
+      "file": "bac_220x160_h90.3mf",
+      "multimaterial_file": "bac_220x160_h90.3mf",
       "external_dimensions_mm": [
         220.0,
         160.0,
@@ -721,10 +673,8 @@
     },
     {
       "id": "bac_140x160_h80",
-      "file": "3mf/bac_140x160_h80.3mf",
-      "body_file": "stl/bac_140x160_h80_corps.stl",
-      "insert_file": "stl/bac_140x160_h80_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_140x160_h80.3mf",
+      "file": "bac_140x160_h80.3mf",
+      "multimaterial_file": "bac_140x160_h80.3mf",
       "external_dimensions_mm": [
         140.0,
         160.0,
@@ -754,10 +704,8 @@
     },
     {
       "id": "bac_143x160_h60",
-      "file": "3mf/bac_143x160_h60.3mf",
-      "body_file": "stl/bac_143x160_h60_corps.stl",
-      "insert_file": "stl/bac_143x160_h60_fond_tpu.stl",
-      "multimaterial_file": "3mf/bac_143x160_h60.3mf",
+      "file": "bac_143x160_h60.3mf",
+      "multimaterial_file": "bac_143x160_h60.3mf",
       "external_dimensions_mm": [
         143.0,
         160.0,
