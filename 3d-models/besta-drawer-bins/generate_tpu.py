@@ -4,7 +4,8 @@ import json
 import math
 from pathlib import Path
 
-from generate import generate_layout_svg, validate_config, validate_layout
+from generate import combination_readme_lines, generate_layout_svg, validate_config, validate_layout
+from layout_combinations import combination_summary, enumerate_combinations, generate_combination_svg
 from three_mf_utils import write_multimaterial_3mf
 from mesh_utils import (
     make_cup,
@@ -277,15 +278,21 @@ def generate_tpu_readme(config, specs, layout, validation):
         "## Agencement dans le tiroir",
         "",
     ])
+    lines.extend([
+        "Le plan [`agencement.svg`](agencement.svg) utilise les mêmes empreintes et les mêmes alternatives "
+        "que la version normale. Les hauteurs sont ignorées dans les combinaisons ; choisissez ensuite les références "
+        "3MF correspondant aux hauteurs souhaitées.",
+        "",
+    ])
+    lines.extend(combination_readme_lines(validation.get("combination_catalog")))
     if layout:
         lines.extend([
-            f"Le plan [`agencement.svg`](agencement.svg) conserve exactement l’implantation de la version 1 : "
-            f"contenu de **{number(layout['content_width'])} × {number(layout['content_depth'])} mm**, "
-            f"marge globale de **{number(layout['global_margin_width'])} mm en largeur** et "
-            f"**{number(layout['global_margin_depth'])} mm en profondeur**.",
+            f"Le plan recommandé conserve son implantation : contenu de **{number(layout['content_width'])} × "
+            f"{number(layout['content_depth'])} mm**, marge globale de **{number(layout['global_margin_width'])} mm "
+            f"en largeur** et **{number(layout['global_margin_depth'])} mm en profondeur**.",
             "",
         ])
-    else:
+    elif not validation.get("combination_catalog"):
         lines.extend(["Aucun agencement imposé n’est configuré.", ""])
     lines.extend([
         "## Régénérer cette version",
@@ -296,10 +303,10 @@ def generate_tpu_readme(config, specs, layout, validation):
         "python3 generate_tpu.py --config config.json --out TPU",
         "```",
         "",
-        "Le script réutilise le catalogue et l’agencement de `config.json`. Il génère "
-        f"**{len(specs)} fichiers 3MF directement dans `TPU/`**, sans STL TPU et sans gabarit. "
-        "L’écriture et la réouverture des archives sont assurées par `three_mf_utils.py`, "
-        "uniquement avec la bibliothèque standard Python.",
+        "Le script réutilise le catalogue, les gabarits et l’agencement de `config.json`. Il génère "
+        f"**{len(specs)} fichiers 3MF directement dans `TPU/`**, sans STL TPU et sans gabarit, ainsi que le SVG "
+        "des alternatives. L’écriture et la réouverture des archives sont assurées par `three_mf_utils.py` et "
+        "`layout_combinations.py`, uniquement avec la bibliothèque standard Python.",
         "",
         "## Contrôle effectué",
         "",
@@ -324,8 +331,10 @@ def main():
     parser.add_argument("--out", type=Path, default=Path(__file__).resolve().with_name("TPU"))
     args = parser.parse_args()
     config = json.loads(args.config.read_text(encoding="utf-8"))
-    bins, _ = validate_config(config)
+    bins, gauges = validate_config(config)
     layout = validate_layout(config, bins)
+    combinations = enumerate_combinations(config, gauges)
+    combination_catalog = combination_summary(combinations)
     specs = validate_tpu_config(config, bins)
     out = args.out.resolve()
     out.mkdir(parents=True, exist_ok=True)
@@ -402,6 +411,7 @@ def main():
         "tpu": config["tpu"],
         "rigid_floor_under_pocket_mm": float(config["geometry"]["floor"]),
         "layout": v2_layout,
+        "combination_catalog": combination_catalog,
         "bins": [catalog_entry(spec) for spec in specs],
     }
     validation = {
@@ -413,6 +423,7 @@ def main():
         "tpu": config["tpu"],
         "rigid_floor_under_pocket_mm": float(config["geometry"]["floor"]),
         "layout": v2_layout,
+        "combination_catalog": combination_catalog,
         "3mf_file_count": len(multimaterial_reports),
         "stl_file_count": 0,
         "gauge_files": 0,
@@ -431,7 +442,11 @@ def main():
     (out / "validation.json").write_text(
         json.dumps(validation, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
-    if v2_layout:
+    if combinations is not None:
+        (out / "agencement.svg").write_text(
+            generate_combination_svg(config, gauges, v2_layout, combinations), encoding="utf-8"
+        )
+    elif v2_layout:
         (out / "agencement.svg").write_text(generate_layout_svg(config, v2_layout), encoding="utf-8")
     (out / "README.md").write_text(
         generate_tpu_readme(config, specs, v2_layout, validation), encoding="utf-8"
@@ -449,6 +464,7 @@ def main():
             "width": v2_layout["global_margin_width"],
             "depth": v2_layout["global_margin_depth"],
         },
+        "combinations": None if combination_catalog is None else combination_catalog["combination_count"],
         "all_meshes_ok": validation["all_meshes_ok"],
     }, ensure_ascii=False, indent=2))
 

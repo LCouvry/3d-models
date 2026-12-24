@@ -2,7 +2,7 @@
   "version": "2-tpu",
   "units": "mm",
   "primary_format": "3MF multimatériau",
-  "scope": "20 bacs avec fond intérieur TPU dans TPU/*.3mf, aucun STL TPU ni gabarit",
+  "scope": "26 bacs avec fond intérieur TPU dans TPU/*.3mf, aucun STL TPU ni gabarit",
   "drawer_measurement": {
     "measured_inner_width": 510.0,
     "measured_inner_depth": 325.0,
@@ -109,6 +109,294 @@
         "x": 365.5,
         "y": 163.5,
         "multimaterial_file": "bac_143x160_h60.3mf"
+      }
+    ]
+  },
+  "combination_catalog": {
+    "file": "agencement.svg",
+    "gauge_type_count": 12,
+    "fill_mode": "exact_no_void",
+    "rule": "multi-ensembles de gabarits avec répétition, rangées horizontales sans rotation, hauteurs ignorées, une implantation canonique par combinaison",
+    "fit_rule": "pavage exact des empreintes rectangulaires sans vide interne, hors arrondis, avec marge globale de 2 à 3 mm",
+    "exact_no_void": true,
+    "height_independent": true,
+    "repetition_allowed": true,
+    "row_depth_rule": "profondeur maximale des gabarits de la rangée",
+    "rows_centered_horizontally": true,
+    "permutations_duplicated": false,
+    "edge_clearance_per_side_mm": 1.0,
+    "min_global_margin_mm": 2.0,
+    "max_global_margin_mm": 3.0,
+    "gap_mm": 2.0,
+    "min_item_count": 6,
+    "max_item_count": 8,
+    "combination_count": 10,
+    "by_total_gauge_count": {
+      "6": 1,
+      "7": 3,
+      "8": 6
+    },
+    "by_distinct_gauge_count": {
+      "3": 4,
+      "4": 3,
+      "5": 3
+    },
+    "selected_combinations": [
+      {
+        "id": "C00001",
+        "item_count": 6,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00002",
+        "item_count": 7,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_109x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00003",
+        "item_count": 7,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_70p5x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00004",
+        "item_count": 7,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_69x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00005",
+        "item_count": 8,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_143x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_109x160",
+            "quantity": 4
+          }
+        ]
+      },
+      {
+        "id": "C00006",
+        "item_count": 8,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_109x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_70p5x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00007",
+        "item_count": 8,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_109x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_69x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00008",
+        "item_count": 8,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_70p5x160",
+            "quantity": 4
+          }
+        ]
+      },
+      {
+        "id": "C00009",
+        "item_count": 8,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_70p5x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_69x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00010",
+        "item_count": 8,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_69x160",
+            "quantity": 4
+          }
+        ]
       }
     ]
   },
@@ -726,6 +1014,192 @@
       },
       "insert": {
         "width_mm": 136.1,
+        "depth_mm": 153.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_109x160_h60",
+      "file": "bac_109x160_h60.3mf",
+      "multimaterial_file": "bac_109x160_h60.3mf",
+      "external_dimensions_mm": [
+        109.0,
+        160.0,
+        60.0
+      ],
+      "suggested_use": "Câbles USB — moitié de bac_220x160_h60, jeu de 2 mm compensé",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 56.0,
+      "pocket": {
+        "width_mm": 102.60000000000001,
+        "depth_mm": 153.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 102.10000000000001,
+        "depth_mm": 153.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_109x160_h90",
+      "file": "bac_109x160_h90.3mf",
+      "multimaterial_file": "bac_109x160_h90.3mf",
+      "external_dimensions_mm": [
+        109.0,
+        160.0,
+        90.0
+      ],
+      "suggested_use": "Chargeurs — moitié de bac_220x160_h90, jeu de 2 mm compensé",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 86.0,
+      "pocket": {
+        "width_mm": 102.60000000000001,
+        "depth_mm": 153.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 102.10000000000001,
+        "depth_mm": 153.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_70p5x160_h40",
+      "file": "bac_70p5x160_h40.3mf",
+      "multimaterial_file": "bac_70p5x160_h40.3mf",
+      "external_dimensions_mm": [
+        70.5,
+        160.0,
+        40.0
+      ],
+      "suggested_use": "Cartes et clés — moitié de bac_143x160_h40, jeu de 2 mm compensé",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 36.0,
+      "pocket": {
+        "width_mm": 64.10000000000001,
+        "depth_mm": 153.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 63.60000000000001,
+        "depth_mm": 153.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_70p5x160_h60",
+      "file": "bac_70p5x160_h60.3mf",
+      "multimaterial_file": "bac_70p5x160_h60.3mf",
+      "external_dimensions_mm": [
+        70.5,
+        160.0,
+        60.0
+      ],
+      "suggested_use": "Divers B — moitié de bac_143x160_h60, jeu de 2 mm compensé",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 56.0,
+      "pocket": {
+        "width_mm": 64.10000000000001,
+        "depth_mm": 153.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 63.60000000000001,
+        "depth_mm": 153.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_69x160_h60",
+      "file": "bac_69x160_h60.3mf",
+      "multimaterial_file": "bac_69x160_h60.3mf",
+      "external_dimensions_mm": [
+        69.0,
+        160.0,
+        60.0
+      ],
+      "suggested_use": "Piles — moitié de bac_140x160_h60, jeu de 2 mm compensé",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 56.0,
+      "pocket": {
+        "width_mm": 62.6,
+        "depth_mm": 153.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 62.1,
+        "depth_mm": 153.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_69x160_h80",
+      "file": "bac_69x160_h80.3mf",
+      "multimaterial_file": "bac_69x160_h80.3mf",
+      "external_dimensions_mm": [
+        69.0,
+        160.0,
+        80.0
+      ],
+      "suggested_use": "Divers A — moitié de bac_140x160_h80, jeu de 2 mm compensé",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 76.0,
+      "pocket": {
+        "width_mm": 62.6,
+        "depth_mm": 153.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 62.1,
         "depth_mm": 153.1,
         "corner_radius_mm": 2.55,
         "bottom_z_mm": 2.4,

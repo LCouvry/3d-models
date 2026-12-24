@@ -107,9 +107,11 @@
   },
   "combination_catalog": {
     "file": "agencement.svg",
-    "gauge_type_count": 9,
+    "gauge_type_count": 12,
+    "fill_mode": "exact_no_void",
     "rule": "multi-ensembles de gabarits avec répétition, rangées horizontales sans rotation, hauteurs ignorées, une implantation canonique par combinaison",
-    "fit_rule": "aucune marge globale maximale ; seul le dégagement minimal aux parois est imposé",
+    "fit_rule": "pavage exact des empreintes rectangulaires sans vide interne, hors arrondis, avec marge globale de 2 à 3 mm",
+    "exact_no_void": true,
     "height_independent": true,
     "repetition_allowed": true,
     "row_depth_rule": "profondeur maximale des gabarits de la rangée",
@@ -117,48 +119,279 @@
     "permutations_duplicated": false,
     "edge_clearance_per_side_mm": 1.0,
     "min_global_margin_mm": 2.0,
-    "max_global_margin_mm": null,
+    "max_global_margin_mm": 3.0,
     "gap_mm": 2.0,
-    "combination_count": 18810,
+    "min_item_count": 6,
+    "max_item_count": 8,
+    "combination_count": 10,
     "by_total_gauge_count": {
-      "1": 9,
-      "2": 45,
-      "3": 165,
-      "4": 495,
-      "5": 1197,
-      "6": 2207,
-      "7": 2491,
-      "8": 2224,
-      "9": 1861,
-      "10": 1704,
-      "11": 1555,
-      "12": 1351,
-      "13": 1125,
-      "14": 853,
-      "15": 593,
-      "16": 391,
-      "17": 228,
-      "18": 124,
-      "19": 63,
-      "20": 39,
-      "21": 26,
-      "22": 22,
-      "23": 15,
-      "24": 12,
-      "25": 7,
-      "26": 5,
-      "27": 2,
-      "28": 1
+      "6": 1,
+      "7": 3,
+      "8": 6
     },
     "by_distinct_gauge_count": {
-      "1": 86,
-      "2": 1175,
-      "3": 4758,
-      "4": 7302,
-      "5": 4577,
-      "6": 909,
-      "7": 3
-    }
+      "3": 4,
+      "4": 3,
+      "5": 3
+    },
+    "selected_combinations": [
+      {
+        "id": "C00001",
+        "item_count": 6,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00002",
+        "item_count": 7,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_109x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00003",
+        "item_count": 7,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_70p5x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00004",
+        "item_count": 7,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_69x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00005",
+        "item_count": 8,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_143x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_109x160",
+            "quantity": 4
+          }
+        ]
+      },
+      {
+        "id": "C00006",
+        "item_count": 8,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_109x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_70p5x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00007",
+        "item_count": 8,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_109x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_69x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00008",
+        "item_count": 8,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_70p5x160",
+            "quantity": 4
+          }
+        ]
+      },
+      {
+        "id": "C00009",
+        "item_count": 8,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_70p5x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_69x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00010",
+        "item_count": 8,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_69x160",
+            "quantity": 4
+          }
+        ]
+      }
+    ]
   },
   "files": [
     {
@@ -782,6 +1015,192 @@
       "id": "bac_143x160_h60"
     },
     {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5638731503906143,
+      "volume_mm3": 113675.98307538743,
+      "bounds_mm": {
+        "min": [
+          -54.5,
+          -80.0,
+          0.0
+        ],
+        "max": [
+          54.5,
+          80.0,
+          60.0
+        ]
+      },
+      "dimensions_mm": [
+        109.0,
+        160.0,
+        60.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_109x160_h60.stl",
+      "kind": "bac",
+      "id": "bac_109x160_h60"
+    },
+    {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5638731503906143,
+      "volume_mm3": 151121.25597288756,
+      "bounds_mm": {
+        "min": [
+          -54.5,
+          -80.0,
+          0.0
+        ],
+        "max": [
+          54.5,
+          80.0,
+          90.0
+        ]
+      },
+      "dimensions_mm": [
+        109.0,
+        160.0,
+        90.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_109x160_h90.stl",
+      "kind": "bac",
+      "id": "bac_109x160_h90"
+    },
+    {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5638731503906143,
+      "volume_mm3": 66979.98781038745,
+      "bounds_mm": {
+        "min": [
+          -35.25,
+          -80.0,
+          0.0
+        ],
+        "max": [
+          35.25,
+          80.0,
+          40.0
+        ]
+      },
+      "dimensions_mm": [
+        70.5,
+        160.0,
+        40.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_70p5x160_h40.stl",
+      "kind": "bac",
+      "id": "bac_70p5x160_h40"
+    },
+    {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5638731503906143,
+      "volume_mm3": 88247.50307538739,
+      "bounds_mm": {
+        "min": [
+          -35.25,
+          -80.0,
+          0.0
+        ],
+        "max": [
+          35.25,
+          80.0,
+          60.0
+        ]
+      },
+      "dimensions_mm": [
+        70.5,
+        160.0,
+        60.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_70p5x160_h60.stl",
+      "kind": "bac",
+      "id": "bac_70p5x160_h60"
+    },
+    {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5638731503906141,
+      "volume_mm3": 87256.78307538744,
+      "bounds_mm": {
+        "min": [
+          -34.5,
+          -80.0,
+          0.0
+        ],
+        "max": [
+          34.5,
+          80.0,
+          60.0
+        ]
+      },
+      "dimensions_mm": [
+        69.0,
+        160.0,
+        60.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_69x160_h60.stl",
+      "kind": "bac",
+      "id": "bac_69x160_h60"
+    },
+    {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5638731503906141,
+      "volume_mm3": 108380.29834038753,
+      "bounds_mm": {
+        "min": [
+          -34.5,
+          -80.0,
+          0.0
+        ],
+        "max": [
+          34.5,
+          80.0,
+          80.0
+        ]
+      },
+      "dimensions_mm": [
+        69.0,
+        160.0,
+        80.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_69x160_h80.stl",
+      "kind": "bac",
+      "id": "bac_69x160_h80"
+    },
+    {
       "vertices": 208,
       "triangles": 416,
       "watertight": true,
@@ -1036,6 +1455,68 @@
       "consistent_orientation": true,
       "connected_components": 1,
       "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5873678649902225,
+      "volume_mm3": 4663.74291767578,
+      "bounds_mm": {
+        "min": [
+          -54.5,
+          -80.0,
+          0.0
+        ],
+        "max": [
+          54.5,
+          80.0,
+          3.0
+        ]
+      },
+      "dimensions_mm": [
+        109.0,
+        160.0,
+        3.0
+      ],
+      "ok": true,
+      "file": "stl/gabarits/gabarit_109x160.stl",
+      "kind": "gabarit",
+      "id": "gabarit_109x160"
+    },
+    {
+      "vertices": 208,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5873678649902194,
+      "volume_mm3": 3970.742917675778,
+      "bounds_mm": {
+        "min": [
+          -35.25,
+          -80.0,
+          0.0
+        ],
+        "max": [
+          35.25,
+          80.0,
+          3.0
+        ]
+      },
+      "dimensions_mm": [
+        70.5,
+        160.0,
+        3.0
+      ],
+      "ok": true,
+      "file": "stl/gabarits/gabarit_70p5x160.stl",
+      "kind": "gabarit",
+      "id": "gabarit_70p5x160"
+    },
+    {
+      "vertices": 208,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
       "minimum_triangle_area_mm2": 0.5873678649902274,
       "volume_mm3": 2341.7429176757805,
       "bounds_mm": {
@@ -1059,6 +1540,37 @@
       "file": "stl/gabarits/gabarit_70x70.stl",
       "kind": "gabarit",
       "id": "gabarit_70x70"
+    },
+    {
+      "vertices": 208,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5873678649902194,
+      "volume_mm3": 3943.7429176757796,
+      "bounds_mm": {
+        "min": [
+          -34.5,
+          -80.0,
+          0.0
+        ],
+        "max": [
+          34.5,
+          80.0,
+          3.0
+        ]
+      },
+      "dimensions_mm": [
+        69.0,
+        160.0,
+        3.0
+      ],
+      "ok": true,
+      "file": "stl/gabarits/gabarit_69x160.stl",
+      "kind": "gabarit",
+      "id": "gabarit_69x160"
     }
   ]
 }

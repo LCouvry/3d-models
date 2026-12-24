@@ -13,6 +13,23 @@ def _has_clearance(value, minimum):
     return value >= minimum - TOLERANCE
 
 
+def _is_exact_no_void(chosen, patterns, depths, content_width, content_depth, drawer_width, drawer_depth, minimum_margin, maximum_margin):
+    margin_width = drawer_width - content_width
+    margin_depth = drawer_depth - content_depth
+    if not minimum_margin - TOLERANCE <= margin_width <= maximum_margin + TOLERANCE:
+        return False
+    if not minimum_margin - TOLERANCE <= margin_depth <= maximum_margin + TOLERANCE:
+        return False
+    for pattern_index in chosen:
+        counts, width, depth, _ = patterns[pattern_index]
+        if abs(width - content_width) > TOLERANCE:
+            return False
+        for gauge_index, amount in enumerate(counts):
+            if amount and abs(depths[gauge_index] - depth) > TOLERANCE:
+                return False
+    return True
+
+
 def _make_row_patterns(gauges, maximum_width, maximum_depth, gap):
     count = len(gauges)
     widths = [float(item["width"]) for item in gauges]
@@ -54,37 +71,81 @@ def enumerate_combinations(config, gauges):
     gap = float(config["composition"]["between_bins"])
     edge = float(config["composition"]["edge_clearance"])
     minimum_margin = 2 * edge
-    if gap < 0 or edge < 0:
+    fill_mode = settings.get("fill_mode", "any_fit")
+    if fill_mode not in ("any_fit", "exact_no_void"):
+        raise ValueError(f"Mode de combinaison inconnu : {fill_mode}")
+    maximum_margin = float(settings.get("max_global_margin", 3.0)) if fill_mode == "exact_no_void" else None
+    minimum_items = int(settings.get("min_items", 1))
+    maximum_items = settings.get("max_items")
+    maximum_items = int(maximum_items) if maximum_items is not None else None
+    if gap < 0 or edge < 0 or maximum_margin is not None and maximum_margin < minimum_margin:
         raise ValueError("Paramètres de combinaisons invalides")
+    if minimum_items < 1 or maximum_items is not None and maximum_items < minimum_items:
+        raise ValueError("Plage de nombre de gabarits invalide")
     maximum_content_width = drawer_width - minimum_margin
     maximum_content_depth = drawer_depth - minimum_margin
     if min(maximum_content_width, maximum_content_depth) <= 0:
         raise ValueError("Les dégagements doivent laisser une surface utile positive")
     count = len(gauges)
     widths = [float(item["width"]) for item in gauges]
+    depths = [float(item["depth"]) for item in gauges]
     patterns = _make_row_patterns(gauges, maximum_content_width, maximum_content_depth, gap)
+    if fill_mode == "exact_no_void":
+        minimum_content_width = drawer_width - maximum_margin
+        patterns = [
+            pattern
+            for pattern in patterns
+            if minimum_content_width - TOLERANCE <= pattern[1] <= maximum_content_width + TOLERANCE
+            and all(
+                not amount or abs(depths[index] - pattern[2]) <= TOLERANCE
+                for index, amount in enumerate(pattern[0])
+            )
+        ]
     if not patterns:
         return {
             "settings": {
                 "edge_clearance": edge,
                 "min_global_margin": minimum_margin,
+                "max_global_margin": maximum_margin,
                 "gap": gap,
+                "fill_mode": fill_mode,
+                "min_items": minimum_items,
+                "max_items": maximum_items,
             },
             "gauge_count": count,
+            "fill_mode": fill_mode,
             "rows": [],
             "combinations": [],
         }
     found = {}
 
     def visit(start, vector, chosen, content_width, content_depth):
-        if chosen:
+        item_count = sum(vector)
+        if maximum_items is not None and item_count > maximum_items:
+            return
+        if chosen and item_count >= minimum_items:
             margin_width = drawer_width - content_width
             margin_depth = drawer_depth - content_depth
             if _has_clearance(margin_width, minimum_margin) and _has_clearance(margin_depth, minimum_margin):
-                if vector not in found:
-                    found[vector] = chosen
+                if fill_mode == "any_fit" or _is_exact_no_void(
+                    chosen,
+                    patterns,
+                    depths,
+                    content_width,
+                    content_depth,
+                    drawer_width,
+                    drawer_depth,
+                    minimum_margin,
+                    maximum_margin,
+                ):
+                    if vector not in found:
+                        found[vector] = chosen
         for index in range(start, len(patterns)):
-            counts, width, depth, _ = patterns[index]
+            counts, width, depth, row_item_count = patterns[index]
+            if maximum_items is not None and item_count + row_item_count > maximum_items:
+                continue
+            if fill_mode == "exact_no_void" and chosen and abs(width - content_width) > TOLERANCE:
+                continue
             next_depth = depth if not chosen else content_depth + gap + depth
             if next_depth > maximum_content_depth + TOLERANCE:
                 continue
@@ -143,9 +204,14 @@ def enumerate_combinations(config, gauges):
         "settings": {
             "edge_clearance": edge,
             "min_global_margin": minimum_margin,
+            "max_global_margin": maximum_margin,
             "gap": gap,
+            "fill_mode": fill_mode,
+            "min_items": minimum_items,
+            "max_items": maximum_items,
         },
         "gauge_count": count,
+        "fill_mode": fill_mode,
         "rows": patterns,
         "combinations": combinations,
     }
@@ -155,6 +221,7 @@ def combination_summary(catalog):
     if catalog is None:
         return None
     combinations = catalog["combinations"]
+    exact_fill = catalog.get("fill_mode") == "exact_no_void"
     by_total_count = {}
     by_distinct_count = {}
     for combination in combinations:
@@ -162,11 +229,13 @@ def combination_summary(catalog):
         distinct = str(len(combination["gauge_indices"]))
         by_total_count[total] = by_total_count.get(total, 0) + 1
         by_distinct_count[distinct] = by_distinct_count.get(distinct, 0) + 1
-    return {
+    summary = {
         "file": "agencement.svg",
         "gauge_type_count": catalog["gauge_count"],
+        "fill_mode": catalog.get("fill_mode", "any_fit"),
         "rule": "multi-ensembles de gabarits avec répétition, rangées horizontales sans rotation, hauteurs ignorées, une implantation canonique par combinaison",
-        "fit_rule": "aucune marge globale maximale ; seul le dégagement minimal aux parois est imposé",
+        "fit_rule": f'pavage exact des empreintes rectangulaires sans vide interne, hors arrondis, avec marge globale de {fmt(catalog["settings"]["min_global_margin"])} à {fmt(catalog["settings"]["max_global_margin"])} mm' if exact_fill else "aucune marge globale maximale ; seul le dégagement minimal aux parois est imposé",
+        "exact_no_void": exact_fill,
         "height_independent": True,
         "repetition_allowed": True,
         "row_depth_rule": "profondeur maximale des gabarits de la rangée",
@@ -174,12 +243,34 @@ def combination_summary(catalog):
         "permutations_duplicated": False,
         "edge_clearance_per_side_mm": catalog["settings"]["edge_clearance"],
         "min_global_margin_mm": catalog["settings"]["min_global_margin"],
-        "max_global_margin_mm": None,
+        "max_global_margin_mm": catalog["settings"]["max_global_margin"],
         "gap_mm": catalog["settings"]["gap"],
+        "min_item_count": catalog["settings"]["min_items"],
+        "max_item_count": catalog["settings"]["max_items"],
         "combination_count": len(combinations),
         "by_total_gauge_count": by_total_count,
         "by_distinct_gauge_count": by_distinct_count,
     }
+    if exact_fill:
+        summary["selected_combinations"] = [
+            {
+                "id": combination["id"],
+                "item_count": combination["item_count"],
+                "content_width_mm": combination["content_width"],
+                "content_depth_mm": combination["content_depth"],
+                "global_margin_width_mm": combination["global_margin_width"],
+                "global_margin_depth_mm": combination["global_margin_depth"],
+                "gauges": [
+                    {
+                        "id": combination["gauge_ids"][position],
+                        "quantity": combination["gauge_counts"][gauge_index],
+                    }
+                    for position, gauge_index in enumerate(combination["gauge_indices"])
+                ],
+            }
+            for combination in combinations
+        ]
+    return summary
 
 
 def _recommended_plan(config, layout, gauges, origin_x, origin_y, scale):
@@ -229,6 +320,29 @@ def generate_combination_svg(config, gauges, layout, catalog):
     drawer_width = float(config["drawer"]["measured_inner_width"])
     drawer_depth = float(config["drawer"]["measured_inner_depth"])
     settings = catalog["settings"]
+    exact_fill = catalog.get("fill_mode") == "exact_no_void"
+    count_label = f"{len(combinations)} combinaison" + ("" if len(combinations) == 1 else "s")
+    item_range = (
+        f"de {settings['min_items']} à {settings['max_items']}"
+        if settings["max_items"] is not None
+        else f"d’au moins {settings['min_items']}"
+    )
+    if exact_fill:
+        svg_title = "BESTÅ — remplissage exact du tiroir par gabarits"
+        svg_description = f"{count_label} de gabarits avec répétition dans un tiroir de {fmt(drawer_width)} × {fmt(drawer_depth)} mm. Pavage exact des empreintes rectangulaires sans vide interne, hors arrondis. Les hauteurs sont ignorées."
+        svg_heading = "BESTÅ — remplissage exact du tiroir (vue de dessus)"
+        count_line = f"{count_label} avec répétition — {item_range} gabarits par plan — pavage exact, hauteurs ignorées."
+        margin_line = f"Marge globale : {fmt(settings['min_global_margin'])} à {fmt(settings['max_global_margin'])} mm. Pavage rectangulaire sans vide interne ; arrondis exclus du contrôle."
+        catalog_heading = "Combinaison remplissant complètement le tiroir" if len(combinations) == 1 else "Combinaisons remplissant complètement le tiroir"
+        catalog_note = "Pavage des empreintes rectangulaires ; les jeux configurés et les arrondis sont les seuls espaces non occupés."
+    else:
+        svg_title = "BESTÅ — combinaisons de gabarits"
+        svg_description = f"Combinaisons de gabarits avec répétition dans un tiroir de {fmt(drawer_width)} × {fmt(drawer_depth)} mm. Les hauteurs sont ignorées. Les codes 01 à {len(gauges):02d} sont définis dans la légende. Une implantation canonique est affichée par multi-ensemble ; les permutations ne sont pas dupliquées."
+        svg_heading = "BESTÅ — combinaisons de gabarits (vue de dessus)"
+        count_line = f"{count_label} avec répétition — {len(gauges)} empreintes — hauteurs ignorées."
+        margin_line = f"Dégagement aux parois : {fmt(settings['edge_clearance'])} mm par côté (marge globale minimale {fmt(settings['min_global_margin'])} mm), sans marge maximale. Une seule implantation canonique par multi-ensemble."
+        catalog_heading = "Catalogue des combinaisons de gabarits — mini-plans à l’échelle"
+        catalog_note = "Les cartes sont triées par nombre total de gabarits puis par ordre du catalogue. Les espaces blancs dans une rangée sont intentionnels."
     width = 1205
     legend_columns = 4
     legend_row_height = 25
@@ -246,8 +360,8 @@ def generate_combination_svg(config, gauges, layout, catalog):
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{width}" height="{svg_height}" viewBox="0 0 {width} {svg_height}">',
         '<rect width="100%" height="100%" fill="white"/>',
-        '<title>BESTÅ — combinaisons de gabarits</title>',
-        f'<desc>Combinaisons de gabarits avec répétition dans un tiroir de {fmt(drawer_width)} × {fmt(drawer_depth)} mm. Les hauteurs sont ignorées. Les codes 01 à {len(gauges):02d} sont définis dans la légende. Une implantation canonique est affichée par multi-ensemble ; les permutations ne sont pas dupliquées.</desc>',
+        f'<title>{escape(svg_title)}</title>',
+        f'<desc>{escape(svg_description)}</desc>',
         '<defs>',
         f'<g id="tiroir"><rect x="0" y="0" width="{fmt(drawer_width)}" height="{fmt(drawer_depth)}" fill="#FAFAFA" stroke="#333" stroke-width="1.5"/></g>',
     ]
@@ -276,11 +390,11 @@ def generate_combination_svg(config, gauges, layout, catalog):
         parts.append("</g>")
     parts.extend([
         '</defs>',
-        '<text x="20" y="28" font-family="sans-serif" font-size="18" font-weight="bold">BESTÅ — combinaisons de gabarits (vue de dessus)</text>',
+        f'<text x="20" y="28" font-family="sans-serif" font-size="18" font-weight="bold">{escape(svg_heading)}</text>',
         '<text x="20" y="50" font-family="sans-serif" font-size="11">Arrière du tiroir en haut — empreintes en millimètres — hauteurs ignorées</text>',
-        f'<text x="20" y="74" font-family="sans-serif" font-size="11">{len(combinations)} combinaisons avec répétition — {len(gauges)} empreintes — hauteurs ignorées.</text>',
+        f'<text x="20" y="74" font-family="sans-serif" font-size="11">{escape(count_line)}</text>',
         f'<text x="20" y="94" font-family="sans-serif" font-size="11">Rangées horizontales ; profondeur de rangée = profondeur maximale de ses gabarits ; rangées centrées ; jeu de {fmt(gap)} mm.</text>',
-        f'<text x="20" y="114" font-family="sans-serif" font-size="11">Dégagement aux parois : {fmt(settings["edge_clearance"])} mm par côté (marge globale minimale {fmt(settings["min_global_margin"])} mm), sans marge maximale. Une seule implantation canonique par multi-ensemble.</text>',
+        f'<text x="20" y="114" font-family="sans-serif" font-size="11">{escape(margin_line)}</text>',
         f'<text x="20" y="142" font-family="sans-serif" font-size="13" font-weight="bold">Légende des {len(gauges)} gabarits — hauteurs ignorées</text>',
     ])
     for index, item in enumerate(gauges):
@@ -305,9 +419,9 @@ def generate_combination_svg(config, gauges, layout, catalog):
             '<text x="480" y="425" font-family="sans-serif" font-size="11">Vérifiez la fermeture avec les objets avant d’imprimer la série.</text>',
         ])
     parts.extend([
-        f'<text x="20" y="{catalog_title_y}" font-family="sans-serif" font-size="13" font-weight="bold">Catalogue des combinaisons de gabarits — mini-plans à l’échelle</text>',
-        f'<text x="20" y="{catalog_title_y + 22}" font-family="sans-serif" font-size="11">Les identifiants C00001… permettent de repérer chaque carte ; survolez une carte pour afficher les empreintes et leurs quantités.</text>',
-        f'<text x="20" y="{catalog_title_y + 42}" font-family="sans-serif" font-size="11">Les cartes sont triées par nombre total de gabarits puis par ordre du catalogue. Les espaces blancs dans une rangée sont intentionnels.</text>',
+        f'<text x="20" y="{catalog_title_y}" font-family="sans-serif" font-size="13" font-weight="bold">{escape(catalog_heading)}</text>',
+        f'<text x="20" y="{catalog_title_y + 22}" font-family="sans-serif" font-size="11">Survolez une carte pour afficher les empreintes et leurs quantités.</text>',
+        f'<text x="20" y="{catalog_title_y + 42}" font-family="sans-serif" font-size="11">{escape(catalog_note)}</text>',
     ])
     card_scale = min((card_width - 20) / drawer_width, (card_height - 58) / drawer_depth)
     for index, combination in enumerate(combinations):

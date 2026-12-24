@@ -71,6 +71,18 @@ if (part == "bac_220x140_h40") {
   bin(140, 160, 80);
 } else if (part == "bac_143x160_h60") {
   bin(143, 160, 60);
+} else if (part == "bac_109x160_h60") {
+  bin(109, 160, 60);
+} else if (part == "bac_109x160_h90") {
+  bin(109, 160, 90);
+} else if (part == "bac_70p5x160_h40") {
+  bin(70.5, 160, 40);
+} else if (part == "bac_70p5x160_h60") {
+  bin(70.5, 160, 60);
+} else if (part == "bac_69x160_h60") {
+  bin(69, 160, 60);
+} else if (part == "bac_69x160_h80") {
+  bin(69, 160, 80);
 } else if (part == "gabarit_220x160") {
   ring_print(220, 160, 3, 3);
 } else if (part == "gabarit_220x140") {
@@ -87,6 +99,12 @@ if (part == "bac_220x140_h40") {
   ring_print(120, 140, 3, 3);
 } else if (part == "gabarit_120x70") {
   ring_print(120, 70, 3, 3);
+} else if (part == "gabarit_109x160") {
+  ring_print(109, 160, 3, 3);
+} else if (part == "gabarit_70p5x160") {
+  ring_print(70.5, 160, 3, 3);
 } else if (part == "gabarit_70x70") {
   ring_print(70, 70, 3, 3);
+} else if (part == "gabarit_69x160") {
+  ring_print(69, 160, 3, 3);
 }

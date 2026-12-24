@@ -331,6 +331,48 @@ def combination_readme_lines(summary):
         f"{count} {'gabarit' if count == '1' else 'gabarits'} : {summary['by_total_gauge_count'][count]}"
         for count in sorted(summary["by_total_gauge_count"], key=int)
     )
+    if summary.get("exact_no_void"):
+        count = summary["combination_count"]
+        noun = "combinaison" if count == 1 else "combinaisons"
+        verb = "remplit" if count == 1 else "remplissent"
+        item_range = (
+            f"{summary['min_item_count']} à {summary['max_item_count']}"
+            if summary["max_item_count"] is not None
+            else f"au moins {summary['min_item_count']}"
+        )
+        lines = [
+            "### Remplissage exact du tiroir",
+            "",
+            f"Le SVG contient **{count} {noun} de gabarits** qui {verb} complètement le tiroir, "
+            "avec répétition des empreintes et hauteurs ignorées.",
+            "",
+        ]
+        for selected in summary.get("selected_combinations", []):
+            quantities = ", ".join(
+                f"**{item['quantity']} × {item['id']}**"
+                for item in selected["gauges"]
+            )
+            lines.append(
+                f"- `{selected['id']}` : {quantities} ; contenu **{number(selected['content_width_mm'])} × "
+                f"{number(selected['content_depth_mm'])} mm**, marges globales **{number(selected['global_margin_width_mm'])} / "
+                f"{number(selected['global_margin_depth_mm'])} mm**."
+            )
+        lines.extend([
+            "",
+            "Le filtre impose :",
+            "",
+            f"- **{item_range} gabarits** par combinaison ;",
+            "- un **pavage exact des empreintes rectangulaires** : chaque rangée occupe toute la largeur du contenu "
+            "et chaque gabarit occupe toute la profondeur de sa rangée ;",
+            f"- une marge globale de **{number(summary['min_global_margin_mm'])} à {number(summary['max_global_margin_mm'])} mm** "
+            f"en largeur et en profondeur, avec **{number(summary['gap_mm'])} mm** entre les gabarits et les rangées ;",
+            "- aucun vide interne hors jeux configurés ; les **arrondis** ne sont pas comptés comme des vides ;",
+            "- une implantation canonique par multi-ensemble, sans doubler les permutations.",
+            "",
+            f"Répartition par nombre total d’exemplaires : {distribution}.",
+            "",
+        ])
+        return lines
     return [
         "### Catalogue de combinaisons de gabarits",
         "",
@@ -350,8 +392,9 @@ def combination_readme_lines(summary):
         "- une seule **implantation canonique** est affichée par multi-ensemble : les permutations et les autres implantations "
         "des mêmes quantités de gabarits ne sont pas dupliquées.",
         "",
-        f"Répartition par nombre total d’exemplaires : {distribution}. Tous les multi-ensembles non vides qui admettent "
-        "au moins une implantation respectant ces dégagements sont inclus ; ceux qui ne rentrent pas dans le tiroir sont exclus. "
+        f"Répartition par nombre total d’exemplaires : {distribution}. Tous les multi-ensembles non vides dans la plage "
+        "de nombre configurée qui admettent au moins une implantation respectant ces dégagements sont inclus ; "
+        "ceux qui ne rentrent pas dans le tiroir ou hors de cette plage sont exclus. "
         "Ce document long est prévu pour être parcouru avec le défilement et le zoom du visualiseur SVG.",
         "",
     ]
@@ -456,9 +499,11 @@ def generate_readme(config, bins, gauges, validation, layout=None, combination_c
         "OpenSCAD, changez la variable `part` pour sélectionner une référence avant l’export.",
         "",
         "La section `combination_catalog` de `config.json` active l’énumération des combinaisons de gabarits en rangées, "
-        "avec répétition et sans tenir compte des hauteurs. Elle est exponentielle avec le nombre d’empreintes : mettez "
-        "`enabled` à `false` pour retrouver uniquement le plan recommandé. Les combinaisons utilisent les dégagements de "
-        "`composition`, sans imposer de marge globale maximale.",
+        "avec répétition et sans tenir compte des hauteurs. Le mode `exact_no_void` ne conserve que les pavages exacts ; "
+        "`any_fit` conserve toutes les combinaisons qui rentrent dans les limites configurées. `enabled` à `false` "
+        "rétablit uniquement le plan recommandé. "
+        "Les dégagements viennent de `composition`, `max_global_margin` borne le mode exact et `min_items`/`max_items` "
+        "bornent le nombre de gabarits par combinaison.",
         "",
         "## Contrôle effectué",
         "",

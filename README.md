@@ -6,5 +6,5 @@ Les projets sont organisés dans le dossier `3d-models/`, avec un sous-dossier p
 
 ## Projets
 
-- [Bacs indépendants pour tiroir IKEA BESTÅ](3d-models/besta-drawer-bins/README.md) — 20 formats composables, 9 gabarits et un agencement ajusté aux mesures de 510 × 325 × 125 mm, avec deux rangées standardisées à 160 mm pour Snapmaker U1.
-- [Version TPU avec fond intérieur](3d-models/besta-drawer-bins/TPU/README.md) — 20 fichiers 3MF multimatériau directement dans `TPU/`, au même niveau que `stl/` pour la version normale ; chaque fichier contient le corps et le fond, sans STL TPU ni gabarit.
+- [Bacs indépendants pour tiroir IKEA BESTÅ](3d-models/besta-drawer-bins/README.md) — 26 formats composables, 12 gabarits et 10 alternatives de pavage exact de 6 à 8 bacs pour un tiroir de 510 × 325 × 125 mm, avec des versions divisées dans la largeur et le jeu de 2 mm compensé.
+- [Version TPU avec fond intérieur](3d-models/besta-drawer-bins/TPU/README.md) — 26 fichiers 3MF multimatériau directement dans `TPU/`, au même niveau que `stl/` pour la version normale ; chaque fichier contient le corps et le fond, sans STL TPU ni gabarit, avec le même catalogue de 10 agencements.
