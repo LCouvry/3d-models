@@ -1,6 +1,7 @@
 {
   "version": "2-tpu",
   "units": "mm",
+  "primary_format": "3MF multimatériau",
   "scope": "fonds intérieurs TPU uniquement ; surfaces extérieures rigides",
   "drawer_measurement": {
     "measured_inner_width": 510.0,
@@ -10,7 +11,9 @@
   "tpu": {
     "layer_thickness": 1.6,
     "pocket_ledge": 0.8,
-    "fit_clearance": 0.25
+    "fit_clearance": 0.25,
+    "rigid_color": "#4C78A8",
+    "tpu_color": "#F2A65A"
   },
   "rigid_floor_under_pocket_mm": 2.4,
   "layout": {
@@ -31,7 +34,7 @@
     "placements": [
       {
         "bin_id": "bac_220x160_h60",
-        "file": "stl/bac_220x160_h60_corps.stl",
+        "file": "3mf/bac_220x160_h60.3mf",
         "row": 0,
         "column": 0,
         "width": 220.0,
@@ -40,11 +43,13 @@
         "suggested_use": "Câbles USB — agencement ajusté",
         "x": 1.5,
         "y": 1.5,
-        "insert_file": "stl/bac_220x160_h60_fond_tpu.stl"
+        "body_file": "stl/bac_220x160_h60_corps.stl",
+        "insert_file": "stl/bac_220x160_h60_fond_tpu.stl",
+        "multimaterial_file": "3mf/bac_220x160_h60.3mf"
       },
       {
         "bin_id": "bac_140x160_h60",
-        "file": "stl/bac_140x160_h60_corps.stl",
+        "file": "3mf/bac_140x160_h60.3mf",
         "row": 0,
         "column": 1,
         "width": 140.0,
@@ -53,11 +58,13 @@
         "suggested_use": "Piles — agencement ajusté",
         "x": 223.5,
         "y": 1.5,
-        "insert_file": "stl/bac_140x160_h60_fond_tpu.stl"
+        "body_file": "stl/bac_140x160_h60_corps.stl",
+        "insert_file": "stl/bac_140x160_h60_fond_tpu.stl",
+        "multimaterial_file": "3mf/bac_140x160_h60.3mf"
       },
       {
         "bin_id": "bac_143x160_h40",
-        "file": "stl/bac_143x160_h40_corps.stl",
+        "file": "3mf/bac_143x160_h40.3mf",
         "row": 0,
         "column": 2,
         "width": 143.0,
@@ -66,11 +73,13 @@
         "suggested_use": "Cartes et clés — agencement ajusté",
         "x": 365.5,
         "y": 1.5,
-        "insert_file": "stl/bac_143x160_h40_fond_tpu.stl"
+        "body_file": "stl/bac_143x160_h40_corps.stl",
+        "insert_file": "stl/bac_143x160_h40_fond_tpu.stl",
+        "multimaterial_file": "3mf/bac_143x160_h40.3mf"
       },
       {
         "bin_id": "bac_220x160_h90",
-        "file": "stl/bac_220x160_h90_corps.stl",
+        "file": "3mf/bac_220x160_h90.3mf",
         "row": 1,
         "column": 0,
         "width": 220.0,
@@ -79,11 +88,13 @@
         "suggested_use": "Chargeurs — agencement ajusté",
         "x": 1.5,
         "y": 163.5,
-        "insert_file": "stl/bac_220x160_h90_fond_tpu.stl"
+        "body_file": "stl/bac_220x160_h90_corps.stl",
+        "insert_file": "stl/bac_220x160_h90_fond_tpu.stl",
+        "multimaterial_file": "3mf/bac_220x160_h90.3mf"
       },
       {
         "bin_id": "bac_140x160_h80",
-        "file": "stl/bac_140x160_h80_corps.stl",
+        "file": "3mf/bac_140x160_h80.3mf",
         "row": 1,
         "column": 1,
         "width": 140.0,
@@ -92,11 +103,13 @@
         "suggested_use": "Divers A — agencement ajusté",
         "x": 223.5,
         "y": 163.5,
-        "insert_file": "stl/bac_140x160_h80_fond_tpu.stl"
+        "body_file": "stl/bac_140x160_h80_corps.stl",
+        "insert_file": "stl/bac_140x160_h80_fond_tpu.stl",
+        "multimaterial_file": "3mf/bac_140x160_h80.3mf"
       },
       {
         "bin_id": "bac_143x160_h60",
-        "file": "stl/bac_143x160_h60_corps.stl",
+        "file": "3mf/bac_143x160_h60.3mf",
         "row": 1,
         "column": 2,
         "width": 143.0,
@@ -105,10 +118,13 @@
         "suggested_use": "Divers B — agencement ajusté",
         "x": 365.5,
         "y": 163.5,
-        "insert_file": "stl/bac_143x160_h60_fond_tpu.stl"
+        "body_file": "stl/bac_143x160_h60_corps.stl",
+        "insert_file": "stl/bac_143x160_h60_fond_tpu.stl",
+        "multimaterial_file": "3mf/bac_143x160_h60.3mf"
       }
     ]
   },
+  "3mf_file_count": 20,
   "stl_files": 40,
   "gauge_files": 0,
   "files": [
@@ -1353,11 +1369,1715 @@
       "id": "bac_143x160_h60"
     }
   ],
+  "multimaterial_reports": [
+    {
+      "file": "3mf/bac_220x140_h40.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_220x140_h40_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              225.0,
+              145.0,
+              40.0
+            ]
+          },
+          "dimensions_mm": [
+            220.0,
+            140.0,
+            40.0
+          ],
+          "volume_mm3": 138085.9703040147,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_220x140_h40_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              221.55,
+              141.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            213.10000000000002,
+            133.10000000000002,
+            1.6
+          ],
+          "volume_mm3": 45372.751868097715,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        115.0,
+        75.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_220x140_h40"
+    },
+    {
+      "file": "3mf/bac_220x140_h60.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_220x140_h60_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              225.0,
+              145.0,
+              60.0
+            ]
+          },
+          "dimensions_mm": [
+            220.0,
+            140.0,
+            60.0
+          ],
+          "volume_mm3": 171785.48556902763,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_220x140_h60_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              221.55,
+              141.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            213.10000000000002,
+            133.10000000000002,
+            1.6
+          ],
+          "volume_mm3": 45372.751868097715,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        115.0,
+        75.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_220x140_h60"
+    },
+    {
+      "file": "3mf/bac_220x140_h90.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_220x140_h90_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              225.0,
+              145.0,
+              90.0
+            ]
+          },
+          "dimensions_mm": [
+            220.0,
+            140.0,
+            90.0
+          ],
+          "volume_mm3": 222334.75846654756,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_220x140_h90_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              221.55,
+              141.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            213.10000000000002,
+            133.10000000000002,
+            1.6
+          ],
+          "volume_mm3": 45372.751868097715,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        115.0,
+        75.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_220x140_h90"
+    },
+    {
+      "file": "3mf/bac_220x70_h40.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_220x70_h40_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              225.0,
+              75.0,
+              40.0
+            ]
+          },
+          "dimensions_mm": [
+            220.0,
+            70.0,
+            40.0
+          ],
+          "volume_mm3": 88313.1703040145,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_220x70_h40_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              221.55,
+              71.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            213.10000000000002,
+            63.099999999999994,
+            1.6
+          ],
+          "volume_mm3": 21505.55186809774,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        115.0,
+        40.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_220x70_h40"
+    },
+    {
+      "file": "3mf/bac_220x70_h60.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_220x70_h60_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              225.0,
+              75.0,
+              60.0
+            ]
+          },
+          "dimensions_mm": [
+            220.0,
+            70.0,
+            60.0
+          ],
+          "volume_mm3": 115292.6855690277,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_220x70_h60_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              221.55,
+              71.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            213.10000000000002,
+            63.099999999999994,
+            1.6
+          ],
+          "volume_mm3": 21505.55186809774,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        115.0,
+        40.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_220x70_h60"
+    },
+    {
+      "file": "3mf/bac_140x140_h40.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_140x140_h40_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              145.0,
+              145.0,
+              40.0
+            ]
+          },
+          "dimensions_mm": [
+            140.0,
+            140.0,
+            40.0
+          ],
+          "volume_mm3": 96562.77030401454,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_140x140_h40_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              141.55,
+              141.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            133.10000000000002,
+            133.10000000000002,
+            1.6
+          ],
+          "volume_mm3": 28335.95186809774,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        75.0,
+        75.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_140x140_h40"
+    },
+    {
+      "file": "3mf/bac_140x140_h60.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_140x140_h60_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              145.0,
+              145.0,
+              60.0
+            ]
+          },
+          "dimensions_mm": [
+            140.0,
+            140.0,
+            60.0
+          ],
+          "volume_mm3": 122582.28556902774,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_140x140_h60_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              141.55,
+              141.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            133.10000000000002,
+            133.10000000000002,
+            1.6
+          ],
+          "volume_mm3": 28335.95186809774,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        75.0,
+        75.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_140x140_h60"
+    },
+    {
+      "file": "3mf/bac_140x140_h80.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_140x140_h80_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              145.0,
+              145.0,
+              80.0
+            ]
+          },
+          "dimensions_mm": [
+            140.0,
+            140.0,
+            80.0
+          ],
+          "volume_mm3": 148601.80083404077,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_140x140_h80_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              141.55,
+              141.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            133.10000000000002,
+            133.10000000000002,
+            1.6
+          ],
+          "volume_mm3": 28335.95186809774,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        75.0,
+        75.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_140x140_h80"
+    },
+    {
+      "file": "3mf/bac_120x140_h40.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_120x140_h40_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              125.0,
+              145.0,
+              40.0
+            ]
+          },
+          "dimensions_mm": [
+            120.0,
+            140.0,
+            40.0
+          ],
+          "volume_mm3": 86181.97030401476,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_120x140_h40_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              121.55,
+              141.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            113.1,
+            133.10000000000002,
+            1.6
+          ],
+          "volume_mm3": 24076.751868097734,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        65.0,
+        75.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_120x140_h40"
+    },
+    {
+      "file": "3mf/bac_120x140_h60.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_120x140_h60_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              125.0,
+              145.0,
+              60.0
+            ]
+          },
+          "dimensions_mm": [
+            120.0,
+            140.0,
+            60.0
+          ],
+          "volume_mm3": 110281.48556902786,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_120x140_h60_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              121.55,
+              141.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            113.1,
+            133.10000000000002,
+            1.6
+          ],
+          "volume_mm3": 24076.751868097734,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        65.0,
+        75.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_120x140_h60"
+    },
+    {
+      "file": "3mf/bac_120x70_h40.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_120x70_h40_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              125.0,
+              75.0,
+              40.0
+            ]
+          },
+          "dimensions_mm": [
+            120.0,
+            70.0,
+            40.0
+          ],
+          "volume_mm3": 53209.170304014704,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_120x70_h40_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              121.55,
+              71.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            113.1,
+            63.099999999999994,
+            1.6
+          ],
+          "volume_mm3": 11409.551868097726,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        65.0,
+        40.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_120x70_h40"
+    },
+    {
+      "file": "3mf/bac_120x70_h60.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_120x70_h60_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              125.0,
+              75.0,
+              60.0
+            ]
+          },
+          "dimensions_mm": [
+            120.0,
+            70.0,
+            60.0
+          ],
+          "volume_mm3": 70588.68556902776,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_120x70_h60_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              121.55,
+              71.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            113.1,
+            63.099999999999994,
+            1.6
+          ],
+          "volume_mm3": 11409.551868097726,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        65.0,
+        40.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_120x70_h60"
+    },
+    {
+      "file": "3mf/bac_70x70_h35.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_70x70_h35_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              75.0,
+              75.0,
+              35.0
+            ]
+          },
+          "dimensions_mm": [
+            70.0,
+            70.0,
+            35.0
+          ],
+          "volume_mm3": 32512.2914877615,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_70x70_h35_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              71.55,
+              71.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            63.099999999999994,
+            63.099999999999994,
+            1.6
+          ],
+          "volume_mm3": 6361.551868097724,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        40.0,
+        40.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_70x70_h35"
+    },
+    {
+      "file": "3mf/bac_70x70_h50.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_70x70_h50_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              75.0,
+              75.0,
+              50.0
+            ]
+          },
+          "dimensions_mm": [
+            70.0,
+            70.0,
+            50.0
+          ],
+          "volume_mm3": 41946.92793652134,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_70x70_h50_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              71.55,
+              71.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            63.099999999999994,
+            63.099999999999994,
+            1.6
+          ],
+          "volume_mm3": 6361.551868097724,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        40.0,
+        40.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_70x70_h50"
+    },
+    {
+      "file": "3mf/bac_220x160_h60.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_220x160_h60_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              225.0,
+              165.0,
+              60.0
+            ]
+          },
+          "dimensions_mm": [
+            220.0,
+            160.0,
+            60.0
+          ],
+          "volume_mm3": 187926.285569028,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_220x160_h60_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              221.55,
+              161.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            213.10000000000002,
+            153.10000000000002,
+            1.6
+          ],
+          "volume_mm3": 52191.951868097734,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        115.0,
+        85.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_220x160_h60"
+    },
+    {
+      "file": "3mf/bac_140x160_h60.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_140x160_h60_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              145.0,
+              165.0,
+              60.0
+            ]
+          },
+          "dimensions_mm": [
+            140.0,
+            160.0,
+            60.0
+          ],
+          "volume_mm3": 134883.08556902775,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_140x160_h60_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              141.55,
+              161.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            133.10000000000002,
+            153.10000000000002,
+            1.6
+          ],
+          "volume_mm3": 32595.151868097724,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        75.0,
+        85.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_140x160_h60"
+    },
+    {
+      "file": "3mf/bac_143x160_h40.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_143x160_h40_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              148.0,
+              165.0,
+              40.0
+            ]
+          },
+          "dimensions_mm": [
+            143.0,
+            160.0,
+            40.0
+          ],
+          "volume_mm3": 108644.69030401472,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_143x160_h40_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              144.55,
+              161.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            136.10000000000002,
+            153.10000000000002,
+            1.6
+          ],
+          "volume_mm3": 33330.031868097714,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        76.5,
+        85.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_143x160_h40"
+    },
+    {
+      "file": "3mf/bac_220x160_h90.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_220x160_h90_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              225.0,
+              165.0,
+              90.0
+            ]
+          },
+          "dimensions_mm": [
+            220.0,
+            160.0,
+            90.0
+          ],
+          "volume_mm3": 241355.5584665478,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_220x160_h90_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              221.55,
+              161.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            213.10000000000002,
+            153.10000000000002,
+            1.6
+          ],
+          "volume_mm3": 52191.951868097734,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        115.0,
+        85.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_220x160_h90"
+    },
+    {
+      "file": "3mf/bac_140x160_h80.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_140x160_h80_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              145.0,
+              165.0,
+              80.0
+            ]
+          },
+          "dimensions_mm": [
+            140.0,
+            160.0,
+            80.0
+          ],
+          "volume_mm3": 162822.6008340408,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_140x160_h80_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              141.55,
+              161.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            133.10000000000002,
+            153.10000000000002,
+            1.6
+          ],
+          "volume_mm3": 32595.151868097724,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        75.0,
+        85.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_140x160_h80"
+    },
+    {
+      "file": "3mf/bac_143x160_h60.3mf",
+      "format": "3MF",
+      "unit": "millimeter",
+      "build_items": 2,
+      "objects": [
+        {
+          "id": 3,
+          "name": "bac_143x160_h60_corps_rigide",
+          "color_group_id": 1,
+          "color": "#4C78A8",
+          "role": "corps_rigide",
+          "vertices": 314,
+          "triangles": 624,
+          "bounds_mm": {
+            "min": [
+              5.0,
+              5.0,
+              0.0
+            ],
+            "max": [
+              148.0,
+              165.0,
+              60.0
+            ]
+          },
+          "dimensions_mm": [
+            143.0,
+            160.0,
+            60.0
+          ],
+          "volume_mm3": 136872.20556902757,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        },
+        {
+          "id": 4,
+          "name": "bac_143x160_h60_fond_interieur_tpu",
+          "color_group_id": 2,
+          "color": "#F2A65A",
+          "role": "fond_interieur_tpu",
+          "vertices": 106,
+          "triangles": 208,
+          "bounds_mm": {
+            "min": [
+              8.45,
+              8.45,
+              2.4
+            ],
+            "max": [
+              144.55,
+              161.55,
+              4.0
+            ]
+          },
+          "dimensions_mm": [
+            136.10000000000002,
+            153.10000000000002,
+            1.6
+          ],
+          "volume_mm3": 33330.031868097714,
+          "watertight": true,
+          "consistent_orientation": true,
+          "connected_components": 1,
+          "positive_volume": true,
+          "mesh_ok": true
+        }
+      ],
+      "entries": [
+        "3D/3dmodel.model",
+        "[Content_Types].xml",
+        "_rels/.rels"
+      ],
+      "offset_mm": [
+        76.5,
+        85.0,
+        0.0
+      ],
+      "errors": [],
+      "ok": true,
+      "id": "bac_143x160_h60"
+    }
+  ],
   "assemblies": [
     {
       "id": "bac_220x140_h40",
+      "file": "3mf/bac_220x140_h40.3mf",
       "body_file": "stl/bac_220x140_h40_corps.stl",
       "insert_file": "stl/bac_220x140_h40_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_220x140_h40.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1371,8 +3091,10 @@
     },
     {
       "id": "bac_220x140_h60",
+      "file": "3mf/bac_220x140_h60.3mf",
       "body_file": "stl/bac_220x140_h60_corps.stl",
       "insert_file": "stl/bac_220x140_h60_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_220x140_h60.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1386,8 +3108,10 @@
     },
     {
       "id": "bac_220x140_h90",
+      "file": "3mf/bac_220x140_h90.3mf",
       "body_file": "stl/bac_220x140_h90_corps.stl",
       "insert_file": "stl/bac_220x140_h90_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_220x140_h90.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1401,8 +3125,10 @@
     },
     {
       "id": "bac_220x70_h40",
+      "file": "3mf/bac_220x70_h40.3mf",
       "body_file": "stl/bac_220x70_h40_corps.stl",
       "insert_file": "stl/bac_220x70_h40_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_220x70_h40.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1416,8 +3142,10 @@
     },
     {
       "id": "bac_220x70_h60",
+      "file": "3mf/bac_220x70_h60.3mf",
       "body_file": "stl/bac_220x70_h60_corps.stl",
       "insert_file": "stl/bac_220x70_h60_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_220x70_h60.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1431,8 +3159,10 @@
     },
     {
       "id": "bac_140x140_h40",
+      "file": "3mf/bac_140x140_h40.3mf",
       "body_file": "stl/bac_140x140_h40_corps.stl",
       "insert_file": "stl/bac_140x140_h40_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_140x140_h40.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1446,8 +3176,10 @@
     },
     {
       "id": "bac_140x140_h60",
+      "file": "3mf/bac_140x140_h60.3mf",
       "body_file": "stl/bac_140x140_h60_corps.stl",
       "insert_file": "stl/bac_140x140_h60_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_140x140_h60.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1461,8 +3193,10 @@
     },
     {
       "id": "bac_140x140_h80",
+      "file": "3mf/bac_140x140_h80.3mf",
       "body_file": "stl/bac_140x140_h80_corps.stl",
       "insert_file": "stl/bac_140x140_h80_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_140x140_h80.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1476,8 +3210,10 @@
     },
     {
       "id": "bac_120x140_h40",
+      "file": "3mf/bac_120x140_h40.3mf",
       "body_file": "stl/bac_120x140_h40_corps.stl",
       "insert_file": "stl/bac_120x140_h40_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_120x140_h40.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1491,8 +3227,10 @@
     },
     {
       "id": "bac_120x140_h60",
+      "file": "3mf/bac_120x140_h60.3mf",
       "body_file": "stl/bac_120x140_h60_corps.stl",
       "insert_file": "stl/bac_120x140_h60_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_120x140_h60.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1506,8 +3244,10 @@
     },
     {
       "id": "bac_120x70_h40",
+      "file": "3mf/bac_120x70_h40.3mf",
       "body_file": "stl/bac_120x70_h40_corps.stl",
       "insert_file": "stl/bac_120x70_h40_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_120x70_h40.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1521,8 +3261,10 @@
     },
     {
       "id": "bac_120x70_h60",
+      "file": "3mf/bac_120x70_h60.3mf",
       "body_file": "stl/bac_120x70_h60_corps.stl",
       "insert_file": "stl/bac_120x70_h60_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_120x70_h60.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1536,8 +3278,10 @@
     },
     {
       "id": "bac_70x70_h35",
+      "file": "3mf/bac_70x70_h35.3mf",
       "body_file": "stl/bac_70x70_h35_corps.stl",
       "insert_file": "stl/bac_70x70_h35_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_70x70_h35.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1551,8 +3295,10 @@
     },
     {
       "id": "bac_70x70_h50",
+      "file": "3mf/bac_70x70_h50.3mf",
       "body_file": "stl/bac_70x70_h50_corps.stl",
       "insert_file": "stl/bac_70x70_h50_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_70x70_h50.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1566,8 +3312,10 @@
     },
     {
       "id": "bac_220x160_h60",
+      "file": "3mf/bac_220x160_h60.3mf",
       "body_file": "stl/bac_220x160_h60_corps.stl",
       "insert_file": "stl/bac_220x160_h60_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_220x160_h60.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1581,8 +3329,10 @@
     },
     {
       "id": "bac_140x160_h60",
+      "file": "3mf/bac_140x160_h60.3mf",
       "body_file": "stl/bac_140x160_h60_corps.stl",
       "insert_file": "stl/bac_140x160_h60_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_140x160_h60.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1596,8 +3346,10 @@
     },
     {
       "id": "bac_143x160_h40",
+      "file": "3mf/bac_143x160_h40.3mf",
       "body_file": "stl/bac_143x160_h40_corps.stl",
       "insert_file": "stl/bac_143x160_h40_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_143x160_h40.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1611,8 +3363,10 @@
     },
     {
       "id": "bac_220x160_h90",
+      "file": "3mf/bac_220x160_h90.3mf",
       "body_file": "stl/bac_220x160_h90_corps.stl",
       "insert_file": "stl/bac_220x160_h90_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_220x160_h90.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1626,8 +3380,10 @@
     },
     {
       "id": "bac_140x160_h80",
+      "file": "3mf/bac_140x160_h80.3mf",
       "body_file": "stl/bac_140x160_h80_corps.stl",
       "insert_file": "stl/bac_140x160_h80_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_140x160_h80.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1641,8 +3397,10 @@
     },
     {
       "id": "bac_143x160_h60",
+      "file": "3mf/bac_143x160_h60.3mf",
       "body_file": "stl/bac_143x160_h60_corps.stl",
       "insert_file": "stl/bac_143x160_h60_fond_tpu.stl",
+      "multimaterial_file": "3mf/bac_143x160_h60.3mf",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,

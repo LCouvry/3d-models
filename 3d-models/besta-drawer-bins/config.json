@@ -38,7 +38,9 @@
   "tpu": {
     "layer_thickness": 1.6,
     "pocket_ledge": 0.8,
-    "fit_clearance": 0.25
+    "fit_clearance": 0.25,
+    "rigid_color": "#4C78A8",
+    "tpu_color": "#F2A65A"
   },
   "default_part": "bac_220x140_h60",
   "bins": [
