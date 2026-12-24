@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="1345" viewBox="0 0 920 1345">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="25" font-family="sans-serif" font-size="17" font-weight="bold">Bibliothèque de bacs indépendants — BESTÅ / Snapmaker U1</text>
+<text x="20" y="45" font-family="sans-serif" font-size="11">Chaque référence est un STL autonome. Ce catalogue n’impose aucune implantation dans le tiroir.</text>
+<rect x="20" y="65" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="35.357" y="100" width="94.286" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="145" y="95" font-family="sans-serif" font-size="12" font-weight="bold">bac_220x140_h40</text>
+<text x="145" y="115" font-family="sans-serif" font-size="11">220 × 140 × 40 mm</text>
+<text x="145" y="137" font-family="sans-serif" font-size="10">Câbles plats, cartes, diver…</text>
+<text x="35" y="177" font-family="monospace" font-size="9">stl/bacs/bac_220x140_h40.stl</text>
+<rect x="315" y="65" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="330.357" y="100" width="94.286" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="440" y="95" font-family="sans-serif" font-size="12" font-weight="bold">bac_220x140_h60</text>
+<text x="440" y="115" font-family="sans-serif" font-size="11">220 × 140 × 60 mm</text>
+<text x="440" y="137" font-family="sans-serif" font-size="10">Câbles USB enroulés, access…</text>
+<text x="330" y="177" font-family="monospace" font-size="9">stl/bacs/bac_220x140_h60.stl</text>
+<rect x="610" y="65" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="625.357" y="100" width="94.286" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="735" y="95" font-family="sans-serif" font-size="12" font-weight="bold">bac_220x140_h90</text>
+<text x="735" y="115" font-family="sans-serif" font-size="11">220 × 140 × 90 mm</text>
+<text x="735" y="137" font-family="sans-serif" font-size="10">Chargeurs et blocs volumineux</text>
+<text x="625" y="177" font-family="monospace" font-size="9">stl/bacs/bac_220x140_h90.stl</text>
+<rect x="20" y="205" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="35" y="254.886" width="95" height="30.227" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="145" y="235" font-family="sans-serif" font-size="12" font-weight="bold">bac_220x70_h40</text>
+<text x="145" y="255" font-family="sans-serif" font-size="11">220 × 70 × 40 mm</text>
+<text x="145" y="277" font-family="sans-serif" font-size="10">Câbles à plat, télécommandes</text>
+<text x="35" y="317" font-family="monospace" font-size="9">stl/bacs/bac_220x70_h40.stl</text>
+<rect x="315" y="205" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="330" y="254.886" width="95" height="30.227" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="440" y="235" font-family="sans-serif" font-size="12" font-weight="bold">bac_220x70_h60</text>
+<text x="440" y="255" font-family="sans-serif" font-size="11">220 × 70 × 60 mm</text>
+<text x="440" y="277" font-family="sans-serif" font-size="10">Accessoires longs</text>
+<text x="330" y="317" font-family="monospace" font-size="9">stl/bacs/bac_220x70_h60.stl</text>
+<rect x="610" y="205" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="642.5" y="240" width="60" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="735" y="235" font-family="sans-serif" font-size="12" font-weight="bold">bac_140x140_h40</text>
+<text x="735" y="255" font-family="sans-serif" font-size="11">140 × 140 × 40 mm</text>
+<text x="735" y="277" font-family="sans-serif" font-size="10">Cartes et petits objets</text>
+<text x="625" y="317" font-family="monospace" font-size="9">stl/bacs/bac_140x140_h40.stl</text>
+<rect x="20" y="345" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="52.5" y="380" width="60" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="145" y="375" font-family="sans-serif" font-size="12" font-weight="bold">bac_140x140_h60</text>
+<text x="145" y="395" font-family="sans-serif" font-size="11">140 × 140 × 60 mm</text>
+<text x="145" y="417" font-family="sans-serif" font-size="10">Divers</text>
+<text x="35" y="457" font-family="monospace" font-size="9">stl/bacs/bac_140x140_h60.stl</text>
+<rect x="315" y="345" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="347.5" y="380" width="60" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="440" y="375" font-family="sans-serif" font-size="12" font-weight="bold">bac_140x140_h80</text>
+<text x="440" y="395" font-family="sans-serif" font-size="11">140 × 140 × 80 mm</text>
+<text x="440" y="417" font-family="sans-serif" font-size="10">Chargeurs compacts, objets …</text>
+<text x="330" y="457" font-family="monospace" font-size="9">stl/bacs/bac_140x140_h80.stl</text>
+<rect x="610" y="345" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="646.786" y="380" width="51.429" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="735" y="375" font-family="sans-serif" font-size="12" font-weight="bold">bac_120x140_h40</text>
+<text x="735" y="395" font-family="sans-serif" font-size="11">120 × 140 × 40 mm</text>
+<text x="735" y="417" font-family="sans-serif" font-size="10">Cartes à plat, clés</text>
+<text x="625" y="457" font-family="monospace" font-size="9">stl/bacs/bac_120x140_h40.stl</text>
+<rect x="20" y="485" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="56.786" y="520" width="51.429" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="145" y="515" font-family="sans-serif" font-size="12" font-weight="bold">bac_120x140_h60</text>
+<text x="145" y="535" font-family="sans-serif" font-size="11">120 × 140 × 60 mm</text>
+<text x="145" y="557" font-family="sans-serif" font-size="10">Piles et petits accessoires</text>
+<text x="35" y="597" font-family="monospace" font-size="9">stl/bacs/bac_120x140_h60.stl</text>
+<rect x="315" y="485" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="330" y="522.292" width="95" height="55.417" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="440" y="515" font-family="sans-serif" font-size="12" font-weight="bold">bac_120x70_h40</text>
+<text x="440" y="535" font-family="sans-serif" font-size="11">120 × 70 × 40 mm</text>
+<text x="440" y="557" font-family="sans-serif" font-size="10">Piles AA/AAA couchées, clés</text>
+<text x="330" y="597" font-family="monospace" font-size="9">stl/bacs/bac_120x70_h40.stl</text>
+<rect x="610" y="485" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="625" y="522.292" width="95" height="55.417" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="735" y="515" font-family="sans-serif" font-size="12" font-weight="bold">bac_120x70_h60</text>
+<text x="735" y="535" font-family="sans-serif" font-size="11">120 × 70 × 60 mm</text>
+<text x="735" y="557" font-family="sans-serif" font-size="10">Petits chargeurs, divers</text>
+<text x="625" y="597" font-family="monospace" font-size="9">stl/bacs/bac_120x70_h60.stl</text>
+<rect x="20" y="625" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="52.5" y="660" width="60" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="145" y="655" font-family="sans-serif" font-size="12" font-weight="bold">bac_70x70_h35</text>
+<text x="145" y="675" font-family="sans-serif" font-size="11">70 × 70 × 35 mm</text>
+<text x="145" y="697" font-family="sans-serif" font-size="10">Piles bouton, petits objets</text>
+<text x="35" y="737" font-family="monospace" font-size="9">stl/bacs/bac_70x70_h35.stl</text>
+<rect x="315" y="625" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="347.5" y="660" width="60" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="440" y="655" font-family="sans-serif" font-size="12" font-weight="bold">bac_70x70_h50</text>
+<text x="440" y="675" font-family="sans-serif" font-size="11">70 × 70 × 50 mm</text>
+<text x="440" y="697" font-family="sans-serif" font-size="10">Clés, adaptateurs, vrac</text>
+<text x="330" y="737" font-family="monospace" font-size="9">stl/bacs/bac_70x70_h50.stl</text>
+<rect x="610" y="625" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="631.25" y="660" width="82.5" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="735" y="655" font-family="sans-serif" font-size="12" font-weight="bold">bac_220x160_h60</text>
+<text x="735" y="675" font-family="sans-serif" font-size="11">220 × 160 × 60 mm</text>
+<text x="735" y="697" font-family="sans-serif" font-size="10">Câbles USB — agencement ajusté</text>
+<text x="625" y="737" font-family="monospace" font-size="9">stl/bacs/bac_220x160_h60.stl</text>
+<rect x="20" y="765" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="56.25" y="800" width="52.5" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="145" y="795" font-family="sans-serif" font-size="12" font-weight="bold">bac_140x160_h60</text>
+<text x="145" y="815" font-family="sans-serif" font-size="11">140 × 160 × 60 mm</text>
+<text x="145" y="837" font-family="sans-serif" font-size="10">Piles — agencement ajusté</text>
+<text x="35" y="877" font-family="monospace" font-size="9">stl/bacs/bac_140x160_h60.stl</text>
+<rect x="315" y="765" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="350.688" y="800" width="53.625" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="440" y="795" font-family="sans-serif" font-size="12" font-weight="bold">bac_143x160_h40</text>
+<text x="440" y="815" font-family="sans-serif" font-size="11">143 × 160 × 40 mm</text>
+<text x="440" y="837" font-family="sans-serif" font-size="10">Cartes et clés — agencement…</text>
+<text x="330" y="877" font-family="monospace" font-size="9">stl/bacs/bac_143x160_h40.stl</text>
+<rect x="610" y="765" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="631.25" y="800" width="82.5" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="735" y="795" font-family="sans-serif" font-size="12" font-weight="bold">bac_220x160_h90</text>
+<text x="735" y="815" font-family="sans-serif" font-size="11">220 × 160 × 90 mm</text>
+<text x="735" y="837" font-family="sans-serif" font-size="10">Chargeurs — agencement ajusté</text>
+<text x="625" y="877" font-family="monospace" font-size="9">stl/bacs/bac_220x160_h90.stl</text>
+<rect x="20" y="905" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="56.25" y="940" width="52.5" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="145" y="935" font-family="sans-serif" font-size="12" font-weight="bold">bac_140x160_h80</text>
+<text x="145" y="955" font-family="sans-serif" font-size="11">140 × 160 × 80 mm</text>
+<text x="145" y="977" font-family="sans-serif" font-size="10">Divers A — agencement ajusté</text>
+<text x="35" y="1017" font-family="monospace" font-size="9">stl/bacs/bac_140x160_h80.stl</text>
+<rect x="315" y="905" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="350.688" y="940" width="53.625" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="440" y="935" font-family="sans-serif" font-size="12" font-weight="bold">bac_143x160_h60</text>
+<text x="440" y="955" font-family="sans-serif" font-size="11">143 × 160 × 60 mm</text>
+<text x="440" y="977" font-family="sans-serif" font-size="10">Divers B — agencement ajusté</text>
+<text x="330" y="1017" font-family="monospace" font-size="9">stl/bacs/bac_143x160_h60.stl</text>
+<rect x="610" y="905" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="652.062" y="940" width="40.875" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="735" y="935" font-family="sans-serif" font-size="12" font-weight="bold">bac_109x160_h60</text>
+<text x="735" y="955" font-family="sans-serif" font-size="11">109 × 160 × 60 mm</text>
+<text x="735" y="977" font-family="sans-serif" font-size="10">Câbles USB — moitié de bac_…</text>
+<text x="625" y="1017" font-family="monospace" font-size="9">stl/bacs/bac_109x160_h60.stl</text>
+<rect x="20" y="1045" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="62.062" y="1080" width="40.875" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="145" y="1075" font-family="sans-serif" font-size="12" font-weight="bold">bac_109x160_h90</text>
+<text x="145" y="1095" font-family="sans-serif" font-size="11">109 × 160 × 90 mm</text>
+<text x="145" y="1117" font-family="sans-serif" font-size="10">Chargeurs — moitié de bac_2…</text>
+<text x="35" y="1157" font-family="monospace" font-size="9">stl/bacs/bac_109x160_h90.stl</text>
+<rect x="315" y="1045" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="364.281" y="1080" width="26.438" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="440" y="1075" font-family="sans-serif" font-size="12" font-weight="bold">bac_70p5x160_h40</text>
+<text x="440" y="1095" font-family="sans-serif" font-size="11">70.5 × 160 × 40 mm</text>
+<text x="440" y="1117" font-family="sans-serif" font-size="10">Cartes et clés — moitié de …</text>
+<text x="330" y="1157" font-family="monospace" font-size="9">stl/bacs/bac_70p5x160_h40.stl</text>
+<rect x="610" y="1045" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="659.281" y="1080" width="26.438" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="735" y="1075" font-family="sans-serif" font-size="12" font-weight="bold">bac_70p5x160_h60</text>
+<text x="735" y="1095" font-family="sans-serif" font-size="11">70.5 × 160 × 60 mm</text>
+<text x="735" y="1117" font-family="sans-serif" font-size="10">Divers B — moitié de bac_14…</text>
+<text x="625" y="1157" font-family="monospace" font-size="9">stl/bacs/bac_70p5x160_h60.stl</text>
+<rect x="20" y="1185" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="69.562" y="1220" width="25.875" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="145" y="1215" font-family="sans-serif" font-size="12" font-weight="bold">bac_69x160_h60</text>
+<text x="145" y="1235" font-family="sans-serif" font-size="11">69 × 160 × 60 mm</text>
+<text x="145" y="1257" font-family="sans-serif" font-size="10">Piles — moitié de bac_140x1…</text>
+<text x="35" y="1297" font-family="monospace" font-size="9">stl/bacs/bac_69x160_h60.stl</text>
+<rect x="315" y="1185" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
+<rect x="364.562" y="1220" width="25.875" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="440" y="1215" font-family="sans-serif" font-size="12" font-weight="bold">bac_69x160_h80</text>
+<text x="440" y="1235" font-family="sans-serif" font-size="11">69 × 160 × 80 mm</text>
+<text x="440" y="1257" font-family="sans-serif" font-size="10">Divers A — moitié de bac_14…</text>
+<text x="330" y="1297" font-family="monospace" font-size="9">stl/bacs/bac_69x160_h80.stl</text>
+</svg>

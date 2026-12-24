@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1205" height="1355" viewBox="0 0 1205 1355">
+<rect width="100%" height="100%" fill="white"/>
+<title>BESTÅ — remplissage exact du tiroir par gabarits</title>
+<desc>10 combinaisons de gabarits avec répétition dans un tiroir de 510 × 325 mm. Pavage exact des empreintes rectangulaires sans vide interne, hors arrondis. Les hauteurs sont ignorées.</desc>
+<defs>
+<g id="tiroir"><rect x="0" y="0" width="510" height="325" fill="#FAFAFA" stroke="#333" stroke-width="1.5"/></g>
+<g id="rangee-2">
+<rect x="0" y="0" width="140" height="160" rx="6" fill="#F7E1E8" stroke="#445" stroke-width="1.5"/>
+<text x="70" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">05</text>
+<rect x="142" y="0" width="109" height="160" rx="6" fill="#DCEAF7" stroke="#445" stroke-width="1.5"/>
+<text x="196.5" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">09</text>
+<rect x="253" y="0" width="109" height="160" rx="6" fill="#DCEAF7" stroke="#445" stroke-width="1.5"/>
+<text x="307.5" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">09</text>
+<rect x="364" y="0" width="70.5" height="160" rx="6" fill="#DFF2E1" stroke="#445" stroke-width="1.5"/>
+<text x="399.25" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">10</text>
+<rect x="436.5" y="0" width="70.5" height="160" rx="6" fill="#DFF2E1" stroke="#445" stroke-width="1.5"/>
+<text x="471.75" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">10</text>
+</g>
+<g id="rangee-3">
+<rect x="0" y="0" width="143" height="160" rx="6" fill="#E9E1F5" stroke="#445" stroke-width="1.5"/>
+<text x="71.5" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">04</text>
+<rect x="145" y="0" width="109" height="160" rx="6" fill="#DCEAF7" stroke="#445" stroke-width="1.5"/>
+<text x="199.5" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">09</text>
+<rect x="256" y="0" width="109" height="160" rx="6" fill="#DCEAF7" stroke="#445" stroke-width="1.5"/>
+<text x="310.5" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">09</text>
+<rect x="367" y="0" width="69" height="160" rx="6" fill="#E9E1F5" stroke="#445" stroke-width="1.5"/>
+<text x="401.5" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">12</text>
+<rect x="438" y="0" width="69" height="160" rx="6" fill="#E9E1F5" stroke="#445" stroke-width="1.5"/>
+<text x="472.5" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">12</text>
+</g>
+<g id="rangee-4">
+<rect x="0" y="0" width="143" height="160" rx="6" fill="#E9E1F5" stroke="#445" stroke-width="1.5"/>
+<text x="71.5" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">04</text>
+<rect x="145" y="0" width="140" height="160" rx="6" fill="#F7E1E8" stroke="#445" stroke-width="1.5"/>
+<text x="215" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">05</text>
+<rect x="287" y="0" width="109" height="160" rx="6" fill="#DCEAF7" stroke="#445" stroke-width="1.5"/>
+<text x="341.5" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">09</text>
+<rect x="398" y="0" width="109" height="160" rx="6" fill="#DCEAF7" stroke="#445" stroke-width="1.5"/>
+<text x="452.5" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">09</text>
+</g>
+<g id="rangee-6">
+<rect x="0" y="0" width="220" height="160" rx="6" fill="#DCEAF7" stroke="#445" stroke-width="1.5"/>
+<text x="110" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">01</text>
+<rect x="222" y="0" width="70.5" height="160" rx="6" fill="#DFF2E1" stroke="#445" stroke-width="1.5"/>
+<text x="257.25" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">10</text>
+<rect x="294.5" y="0" width="70.5" height="160" rx="6" fill="#DFF2E1" stroke="#445" stroke-width="1.5"/>
+<text x="329.75" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">10</text>
+<rect x="367" y="0" width="69" height="160" rx="6" fill="#E9E1F5" stroke="#445" stroke-width="1.5"/>
+<text x="401.5" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">12</text>
+<rect x="438" y="0" width="69" height="160" rx="6" fill="#E9E1F5" stroke="#445" stroke-width="1.5"/>
+<text x="472.5" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">12</text>
+</g>
+<g id="rangee-7">
+<rect x="0" y="0" width="220" height="160" rx="6" fill="#DCEAF7" stroke="#445" stroke-width="1.5"/>
+<text x="110" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">01</text>
+<rect x="222" y="0" width="140" height="160" rx="6" fill="#F7E1E8" stroke="#445" stroke-width="1.5"/>
+<text x="292" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">05</text>
+<rect x="364" y="0" width="70.5" height="160" rx="6" fill="#DFF2E1" stroke="#445" stroke-width="1.5"/>
+<text x="399.25" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">10</text>
+<rect x="436.5" y="0" width="70.5" height="160" rx="6" fill="#DFF2E1" stroke="#445" stroke-width="1.5"/>
+<text x="471.75" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">10</text>
+</g>
+<g id="rangee-8">
+<rect x="0" y="0" width="220" height="160" rx="6" fill="#DCEAF7" stroke="#445" stroke-width="1.5"/>
+<text x="110" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">01</text>
+<rect x="222" y="0" width="143" height="160" rx="6" fill="#E9E1F5" stroke="#445" stroke-width="1.5"/>
+<text x="293.5" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">04</text>
+<rect x="367" y="0" width="69" height="160" rx="6" fill="#E9E1F5" stroke="#445" stroke-width="1.5"/>
+<text x="401.5" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">12</text>
+<rect x="438" y="0" width="69" height="160" rx="6" fill="#E9E1F5" stroke="#445" stroke-width="1.5"/>
+<text x="472.5" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">12</text>
+</g>
+<g id="rangee-9">
+<rect x="0" y="0" width="220" height="160" rx="6" fill="#DCEAF7" stroke="#445" stroke-width="1.5"/>
+<text x="110" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">01</text>
+<rect x="222" y="0" width="143" height="160" rx="6" fill="#E9E1F5" stroke="#445" stroke-width="1.5"/>
+<text x="293.5" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">04</text>
+<rect x="367" y="0" width="140" height="160" rx="6" fill="#F7E1E8" stroke="#445" stroke-width="1.5"/>
+<text x="437" y="80" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#223">05</text>
+</g>
+</defs>
+<text x="20" y="28" font-family="sans-serif" font-size="18" font-weight="bold">BESTÅ — remplissage exact du tiroir (vue de dessus)</text>
+<text x="20" y="50" font-family="sans-serif" font-size="11">Arrière du tiroir en haut — empreintes en millimètres — hauteurs ignorées</text>
+<text x="20" y="74" font-family="sans-serif" font-size="11">10 combinaisons avec répétition — de 6 à 8 gabarits par plan — pavage exact, hauteurs ignorées.</text>
+<text x="20" y="94" font-family="sans-serif" font-size="11">Rangées horizontales ; profondeur de rangée = profondeur maximale de ses gabarits ; rangées centrées ; jeu de 2 mm.</text>
+<text x="20" y="114" font-family="sans-serif" font-size="11">Marge globale : 2 à 3 mm. Pavage rectangulaire sans vide interne ; arrondis exclus du contrôle.</text>
+<text x="20" y="142" font-family="sans-serif" font-size="13" font-weight="bold">Légende des 12 gabarits — hauteurs ignorées</text>
+<rect x="20" y="155" width="14" height="14" rx="3" fill="#DCEAF7" stroke="#667" stroke-width="0.7"/>
+<text x="42" y="166" font-family="sans-serif" font-size="10"><tspan font-weight="bold">01</tspan> — gabarit_220x160 · 220 × 160 mm</text>
+<rect x="315" y="155" width="14" height="14" rx="3" fill="#DFF2E1" stroke="#667" stroke-width="0.7"/>
+<text x="337" y="166" font-family="sans-serif" font-size="10"><tspan font-weight="bold">02</tspan> — gabarit_220x140 · 220 × 140 mm</text>
+<rect x="610" y="155" width="14" height="14" rx="3" fill="#FCE8D5" stroke="#667" stroke-width="0.7"/>
+<text x="632" y="166" font-family="sans-serif" font-size="10"><tspan font-weight="bold">03</tspan> — gabarit_220x70 · 220 × 70 mm</text>
+<rect x="905" y="155" width="14" height="14" rx="3" fill="#E9E1F5" stroke="#667" stroke-width="0.7"/>
+<text x="927" y="166" font-family="sans-serif" font-size="10"><tspan font-weight="bold">04</tspan> — gabarit_143x160 · 143 × 160 mm</text>
+<rect x="20" y="180" width="14" height="14" rx="3" fill="#F7E1E8" stroke="#667" stroke-width="0.7"/>
+<text x="42" y="191" font-family="sans-serif" font-size="10"><tspan font-weight="bold">05</tspan> — gabarit_140x160 · 140 × 160 mm</text>
+<rect x="315" y="180" width="14" height="14" rx="3" fill="#E2F1F0" stroke="#667" stroke-width="0.7"/>
+<text x="337" y="191" font-family="sans-serif" font-size="10"><tspan font-weight="bold">06</tspan> — gabarit_140x140 · 140 × 140 mm</text>
+<rect x="610" y="180" width="14" height="14" rx="3" fill="#F3E9D2" stroke="#667" stroke-width="0.7"/>
+<text x="632" y="191" font-family="sans-serif" font-size="10"><tspan font-weight="bold">07</tspan> — gabarit_120x140 · 120 × 140 mm</text>
+<rect x="905" y="180" width="14" height="14" rx="3" fill="#E8EDF2" stroke="#667" stroke-width="0.7"/>
+<text x="927" y="191" font-family="sans-serif" font-size="10"><tspan font-weight="bold">08</tspan> — gabarit_120x70 · 120 × 70 mm</text>
+<rect x="20" y="205" width="14" height="14" rx="3" fill="#DCEAF7" stroke="#667" stroke-width="0.7"/>
+<text x="42" y="216" font-family="sans-serif" font-size="10"><tspan font-weight="bold">09</tspan> — gabarit_109x160 · 109 × 160 mm</text>
+<rect x="315" y="205" width="14" height="14" rx="3" fill="#DFF2E1" stroke="#667" stroke-width="0.7"/>
+<text x="337" y="216" font-family="sans-serif" font-size="10"><tspan font-weight="bold">10</tspan> — gabarit_70p5x160 · 70.5 × 160 mm</text>
+<rect x="610" y="205" width="14" height="14" rx="3" fill="#FCE8D5" stroke="#667" stroke-width="0.7"/>
+<text x="632" y="216" font-family="sans-serif" font-size="10"><tspan font-weight="bold">11</tspan> — gabarit_70x70 · 70 × 70 mm</text>
+<rect x="905" y="205" width="14" height="14" rx="3" fill="#E9E1F5" stroke="#667" stroke-width="0.7"/>
+<text x="927" y="216" font-family="sans-serif" font-size="10"><tspan font-weight="bold">12</tspan> — gabarit_69x160 · 69 × 160 mm</text>
+<text x="20" y="315" font-family="sans-serif" font-size="13" font-weight="bold">Agencement recommandé — empreintes (rappel)</text>
+<g transform="translate(70 340) scale(0.72)">
+<rect x="0" y="0" width="510" height="325" fill="#FAFAFA" stroke="#333" stroke-width="1.5"/>
+<rect x="1.5" y="1.5" width="220" height="160" rx="6" fill="#DCEAF7" stroke="#445" stroke-width="1"/>
+<text x="111.5" y="73.5" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold">01</text>
+<text x="111.5" y="91.5" text-anchor="middle" font-family="sans-serif" font-size="10">220 × 160 mm</text>
+<rect x="223.5" y="1.5" width="140" height="160" rx="6" fill="#F7E1E8" stroke="#445" stroke-width="1"/>
+<text x="293.5" y="73.5" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold">05</text>
+<text x="293.5" y="91.5" text-anchor="middle" font-family="sans-serif" font-size="10">140 × 160 mm</text>
+<rect x="365.5" y="1.5" width="143" height="160" rx="6" fill="#E9E1F5" stroke="#445" stroke-width="1"/>
+<text x="437" y="73.5" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold">04</text>
+<text x="437" y="91.5" text-anchor="middle" font-family="sans-serif" font-size="10">143 × 160 mm</text>
+<rect x="1.5" y="163.5" width="220" height="160" rx="6" fill="#DCEAF7" stroke="#445" stroke-width="1"/>
+<text x="111.5" y="235.5" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold">01</text>
+<text x="111.5" y="253.5" text-anchor="middle" font-family="sans-serif" font-size="10">220 × 160 mm</text>
+<rect x="223.5" y="163.5" width="140" height="160" rx="6" fill="#F7E1E8" stroke="#445" stroke-width="1"/>
+<text x="293.5" y="235.5" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold">05</text>
+<text x="293.5" y="253.5" text-anchor="middle" font-family="sans-serif" font-size="10">140 × 160 mm</text>
+<rect x="365.5" y="163.5" width="143" height="160" rx="6" fill="#E9E1F5" stroke="#445" stroke-width="1"/>
+<text x="437" y="235.5" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold">04</text>
+<text x="437" y="253.5" text-anchor="middle" font-family="sans-serif" font-size="10">143 × 160 mm</text>
+</g>
+<text x="480" y="365" font-family="sans-serif" font-size="11">Contenu : 507 × 322 mm, jeux inclus.</text>
+<text x="480" y="385" font-family="sans-serif" font-size="11">Marges globales : 3 mm en largeur et 3 mm en profondeur.</text>
+<text x="480" y="405" font-family="sans-serif" font-size="11">Jeu entre les gabarits : 2 mm. Hauteurs ignorées dans le catalogue.</text>
+<text x="480" y="425" font-family="sans-serif" font-size="11">Vérifiez la fermeture avec les objets avant d’imprimer la série.</text>
+<text x="20" y="640" font-family="sans-serif" font-size="13" font-weight="bold">Combinaisons remplissant complètement le tiroir</text>
+<text x="20" y="662" font-family="sans-serif" font-size="11">Survolez une carte pour afficher les empreintes et leurs quantités.</text>
+<text x="20" y="682" font-family="sans-serif" font-size="11">Pavage des empreintes rectangulaires ; les jeux configurés et les arrondis sont les seuls espaces non occupés.</text>
+<g id="combinaison-00001" transform="translate(20 710)">
+<title>C00001 — gabarit_220x160 ×2, gabarit_143x160 ×2, gabarit_140x160 ×2</title>
+<rect x="0" y="0" width="280" height="190" rx="6" fill="#FFFFFF" stroke="#D5DDE5" stroke-width="1"/>
+<text x="10" y="18" font-family="sans-serif" font-size="11" font-weight="bold">C00001 · 6 gabarits</text>
+<use xlink:href="#tiroir" transform="translate(36.430769 30) scale(0.406154)"/>
+<use xlink:href="#rangee-9" transform="translate(37.04 30.609231) scale(0.406154)"/>
+<use xlink:href="#rangee-9" transform="translate(37.04 96.406154) scale(0.406154)"/>
+<text x="10" y="181" font-family="sans-serif" font-size="9">507 × 322 mm · marges 3 / 3 mm</text>
+</g>
+<g id="combinaison-00002" transform="translate(315 710)">
+<title>C00002 — gabarit_220x160, gabarit_143x160 ×2, gabarit_140x160 ×2, gabarit_109x160 ×2</title>
+<rect x="0" y="0" width="280" height="190" rx="6" fill="#FFFFFF" stroke="#D5DDE5" stroke-width="1"/>
+<text x="10" y="18" font-family="sans-serif" font-size="11" font-weight="bold">C00002 · 7 gabarits</text>
+<use xlink:href="#tiroir" transform="translate(36.430769 30) scale(0.406154)"/>
+<use xlink:href="#rangee-4" transform="translate(37.04 30.609231) scale(0.406154)"/>
+<use xlink:href="#rangee-9" transform="translate(37.04 96.406154) scale(0.406154)"/>
+<text x="10" y="181" font-family="sans-serif" font-size="9">507 × 322 mm · marges 3 / 3 mm</text>
+</g>
+<g id="combinaison-00003" transform="translate(610 710)">
+<title>C00003 — gabarit_220x160 ×2, gabarit_143x160, gabarit_140x160 ×2, gabarit_70p5x160 ×2</title>
+<rect x="0" y="0" width="280" height="190" rx="6" fill="#FFFFFF" stroke="#D5DDE5" stroke-width="1"/>
+<text x="10" y="18" font-family="sans-serif" font-size="11" font-weight="bold">C00003 · 7 gabarits</text>
+<use xlink:href="#tiroir" transform="translate(36.430769 30) scale(0.406154)"/>
+<use xlink:href="#rangee-7" transform="translate(37.04 30.609231) scale(0.406154)"/>
+<use xlink:href="#rangee-9" transform="translate(37.04 96.406154) scale(0.406154)"/>
+<text x="10" y="181" font-family="sans-serif" font-size="9">507 × 322 mm · marges 3 / 3 mm</text>
+</g>
+<g id="combinaison-00004" transform="translate(905 710)">
+<title>C00004 — gabarit_220x160 ×2, gabarit_143x160 ×2, gabarit_140x160, gabarit_69x160 ×2</title>
+<rect x="0" y="0" width="280" height="190" rx="6" fill="#FFFFFF" stroke="#D5DDE5" stroke-width="1"/>
+<text x="10" y="18" font-family="sans-serif" font-size="11" font-weight="bold">C00004 · 7 gabarits</text>
+<use xlink:href="#tiroir" transform="translate(36.430769 30) scale(0.406154)"/>
+<use xlink:href="#rangee-8" transform="translate(37.04 30.609231) scale(0.406154)"/>
+<use xlink:href="#rangee-9" transform="translate(37.04 96.406154) scale(0.406154)"/>
+<text x="10" y="181" font-family="sans-serif" font-size="9">507 × 322 mm · marges 3 / 3 mm</text>
+</g>
+<g id="combinaison-00005" transform="translate(20 915)">
+<title>C00005 — gabarit_143x160 ×2, gabarit_140x160 ×2, gabarit_109x160 ×4</title>
+<rect x="0" y="0" width="280" height="190" rx="6" fill="#FFFFFF" stroke="#D5DDE5" stroke-width="1"/>
+<text x="10" y="18" font-family="sans-serif" font-size="11" font-weight="bold">C00005 · 8 gabarits</text>
+<use xlink:href="#tiroir" transform="translate(36.430769 30) scale(0.406154)"/>
+<use xlink:href="#rangee-4" transform="translate(37.04 30.609231) scale(0.406154)"/>
+<use xlink:href="#rangee-4" transform="translate(37.04 96.406154) scale(0.406154)"/>
+<text x="10" y="181" font-family="sans-serif" font-size="9">507 × 322 mm · marges 3 / 3 mm</text>
+</g>
+<g id="combinaison-00006" transform="translate(315 915)">
+<title>C00006 — gabarit_220x160, gabarit_143x160, gabarit_140x160 ×2, gabarit_109x160 ×2, gabarit_70p5x160 ×2</title>
+<rect x="0" y="0" width="280" height="190" rx="6" fill="#FFFFFF" stroke="#D5DDE5" stroke-width="1"/>
+<text x="10" y="18" font-family="sans-serif" font-size="11" font-weight="bold">C00006 · 8 gabarits</text>
+<use xlink:href="#tiroir" transform="translate(36.430769 30) scale(0.406154)"/>
+<use xlink:href="#rangee-2" transform="translate(37.04 30.609231) scale(0.406154)"/>
+<use xlink:href="#rangee-9" transform="translate(37.04 96.406154) scale(0.406154)"/>
+<text x="10" y="181" font-family="sans-serif" font-size="9">507 × 322 mm · marges 3 / 3 mm</text>
+</g>
+<g id="combinaison-00007" transform="translate(610 915)">
+<title>C00007 — gabarit_220x160, gabarit_143x160 ×2, gabarit_140x160, gabarit_109x160 ×2, gabarit_69x160 ×2</title>
+<rect x="0" y="0" width="280" height="190" rx="6" fill="#FFFFFF" stroke="#D5DDE5" stroke-width="1"/>
+<text x="10" y="18" font-family="sans-serif" font-size="11" font-weight="bold">C00007 · 8 gabarits</text>
+<use xlink:href="#tiroir" transform="translate(36.430769 30) scale(0.406154)"/>
+<use xlink:href="#rangee-3" transform="translate(37.04 30.609231) scale(0.406154)"/>
+<use xlink:href="#rangee-9" transform="translate(37.04 96.406154) scale(0.406154)"/>
+<text x="10" y="181" font-family="sans-serif" font-size="9">507 × 322 mm · marges 3 / 3 mm</text>
+</g>
+<g id="combinaison-00008" transform="translate(905 915)">
+<title>C00008 — gabarit_220x160 ×2, gabarit_140x160 ×2, gabarit_70p5x160 ×4</title>
+<rect x="0" y="0" width="280" height="190" rx="6" fill="#FFFFFF" stroke="#D5DDE5" stroke-width="1"/>
+<text x="10" y="18" font-family="sans-serif" font-size="11" font-weight="bold">C00008 · 8 gabarits</text>
+<use xlink:href="#tiroir" transform="translate(36.430769 30) scale(0.406154)"/>
+<use xlink:href="#rangee-7" transform="translate(37.04 30.609231) scale(0.406154)"/>
+<use xlink:href="#rangee-7" transform="translate(37.04 96.406154) scale(0.406154)"/>
+<text x="10" y="181" font-family="sans-serif" font-size="9">507 × 322 mm · marges 3 / 3 mm</text>
+</g>
+<g id="combinaison-00009" transform="translate(20 1120)">
+<title>C00009 — gabarit_220x160 ×2, gabarit_143x160, gabarit_140x160, gabarit_70p5x160 ×2, gabarit_69x160 ×2</title>
+<rect x="0" y="0" width="280" height="190" rx="6" fill="#FFFFFF" stroke="#D5DDE5" stroke-width="1"/>
+<text x="10" y="18" font-family="sans-serif" font-size="11" font-weight="bold">C00009 · 8 gabarits</text>
+<use xlink:href="#tiroir" transform="translate(36.430769 30) scale(0.406154)"/>
+<use xlink:href="#rangee-6" transform="translate(37.04 30.609231) scale(0.406154)"/>
+<use xlink:href="#rangee-9" transform="translate(37.04 96.406154) scale(0.406154)"/>
+<text x="10" y="181" font-family="sans-serif" font-size="9">507 × 322 mm · marges 3 / 3 mm</text>
+</g>
+<g id="combinaison-00010" transform="translate(315 1120)">
+<title>C00010 — gabarit_220x160 ×2, gabarit_143x160 ×2, gabarit_69x160 ×4</title>
+<rect x="0" y="0" width="280" height="190" rx="6" fill="#FFFFFF" stroke="#D5DDE5" stroke-width="1"/>
+<text x="10" y="18" font-family="sans-serif" font-size="11" font-weight="bold">C00010 · 8 gabarits</text>
+<use xlink:href="#tiroir" transform="translate(36.430769 30) scale(0.406154)"/>
+<use xlink:href="#rangee-8" transform="translate(37.04 30.609231) scale(0.406154)"/>
+<use xlink:href="#rangee-8" transform="translate(37.04 96.406154) scale(0.406154)"/>
+<text x="10" y="181" font-family="sans-serif" font-size="9">507 × 322 mm · marges 3 / 3 mm</text>
+</g>
+</svg>

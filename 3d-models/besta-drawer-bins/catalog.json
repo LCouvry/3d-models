@@ -1,0 +1,697 @@
+{
+  "drawer_measurement": {
+    "measured_inner_width": 510.0,
+    "measured_inner_depth": 325.0,
+    "measured_inner_height": 125.0
+  },
+  "composition_clearance": {
+    "edge_clearance": 1.0,
+    "between_bins": 2.0
+  },
+  "layout": {
+    "gap": 2.0,
+    "column_widths": [
+      220.0,
+      140.0,
+      143.0
+    ],
+    "row_depths": [
+      160.0,
+      160.0
+    ],
+    "content_width": 507.0,
+    "content_depth": 322.0,
+    "global_margin_width": 3.0,
+    "global_margin_depth": 3.0,
+    "placements": [
+      {
+        "bin_id": "bac_220x160_h60",
+        "file": "stl/bacs/bac_220x160_h60.stl",
+        "row": 0,
+        "column": 0,
+        "width": 220.0,
+        "depth": 160.0,
+        "height": 60.0,
+        "suggested_use": "Câbles USB — agencement ajusté",
+        "x": 1.5,
+        "y": 1.5
+      },
+      {
+        "bin_id": "bac_140x160_h60",
+        "file": "stl/bacs/bac_140x160_h60.stl",
+        "row": 0,
+        "column": 1,
+        "width": 140.0,
+        "depth": 160.0,
+        "height": 60.0,
+        "suggested_use": "Piles — agencement ajusté",
+        "x": 223.5,
+        "y": 1.5
+      },
+      {
+        "bin_id": "bac_143x160_h40",
+        "file": "stl/bacs/bac_143x160_h40.stl",
+        "row": 0,
+        "column": 2,
+        "width": 143.0,
+        "depth": 160.0,
+        "height": 40.0,
+        "suggested_use": "Cartes et clés — agencement ajusté",
+        "x": 365.5,
+        "y": 1.5
+      },
+      {
+        "bin_id": "bac_220x160_h90",
+        "file": "stl/bacs/bac_220x160_h90.stl",
+        "row": 1,
+        "column": 0,
+        "width": 220.0,
+        "depth": 160.0,
+        "height": 90.0,
+        "suggested_use": "Chargeurs — agencement ajusté",
+        "x": 1.5,
+        "y": 163.5
+      },
+      {
+        "bin_id": "bac_140x160_h80",
+        "file": "stl/bacs/bac_140x160_h80.stl",
+        "row": 1,
+        "column": 1,
+        "width": 140.0,
+        "depth": 160.0,
+        "height": 80.0,
+        "suggested_use": "Divers A — agencement ajusté",
+        "x": 223.5,
+        "y": 163.5
+      },
+      {
+        "bin_id": "bac_143x160_h60",
+        "file": "stl/bacs/bac_143x160_h60.stl",
+        "row": 1,
+        "column": 2,
+        "width": 143.0,
+        "depth": 160.0,
+        "height": 60.0,
+        "suggested_use": "Divers B — agencement ajusté",
+        "x": 365.5,
+        "y": 163.5
+      }
+    ]
+  },
+  "combination_catalog": {
+    "file": "agencement.svg",
+    "gauge_type_count": 12,
+    "fill_mode": "exact_no_void",
+    "rule": "multi-ensembles de gabarits avec répétition, rangées horizontales sans rotation, hauteurs ignorées, une implantation canonique par combinaison",
+    "fit_rule": "pavage exact des empreintes rectangulaires sans vide interne, hors arrondis, avec marge globale de 2 à 3 mm",
+    "exact_no_void": true,
+    "height_independent": true,
+    "repetition_allowed": true,
+    "row_depth_rule": "profondeur maximale des gabarits de la rangée",
+    "rows_centered_horizontally": true,
+    "permutations_duplicated": false,
+    "edge_clearance_per_side_mm": 1.0,
+    "min_global_margin_mm": 2.0,
+    "max_global_margin_mm": 3.0,
+    "gap_mm": 2.0,
+    "min_item_count": 6,
+    "max_item_count": 8,
+    "combination_count": 10,
+    "by_total_gauge_count": {
+      "6": 1,
+      "7": 3,
+      "8": 6
+    },
+    "by_distinct_gauge_count": {
+      "3": 4,
+      "4": 3,
+      "5": 3
+    },
+    "selected_combinations": [
+      {
+        "id": "C00001",
+        "item_count": 6,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00002",
+        "item_count": 7,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_109x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00003",
+        "item_count": 7,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_70p5x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00004",
+        "item_count": 7,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_69x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00005",
+        "item_count": 8,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_143x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_109x160",
+            "quantity": 4
+          }
+        ]
+      },
+      {
+        "id": "C00006",
+        "item_count": 8,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_109x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_70p5x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00007",
+        "item_count": 8,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_109x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_69x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00008",
+        "item_count": 8,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_70p5x160",
+            "quantity": 4
+          }
+        ]
+      },
+      {
+        "id": "C00009",
+        "item_count": 8,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_140x160",
+            "quantity": 1
+          },
+          {
+            "id": "gabarit_70p5x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_69x160",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "C00010",
+        "item_count": 8,
+        "content_width_mm": 507.0,
+        "content_depth_mm": 322.0,
+        "global_margin_width_mm": 3.0,
+        "global_margin_depth_mm": 3.0,
+        "gauges": [
+          {
+            "id": "gabarit_220x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_143x160",
+            "quantity": 2
+          },
+          {
+            "id": "gabarit_69x160",
+            "quantity": 4
+          }
+        ]
+      }
+    ]
+  },
+  "bins": [
+    {
+      "id": "bac_220x140_h40",
+      "file": "stl/bacs/bac_220x140_h40.stl",
+      "width": 220.0,
+      "depth": 140.0,
+      "height": 40.0,
+      "suggested_use": "Câbles plats, cartes, divers bas"
+    },
+    {
+      "id": "bac_220x140_h60",
+      "file": "stl/bacs/bac_220x140_h60.stl",
+      "width": 220.0,
+      "depth": 140.0,
+      "height": 60.0,
+      "suggested_use": "Câbles USB enroulés, accessoires"
+    },
+    {
+      "id": "bac_220x140_h90",
+      "file": "stl/bacs/bac_220x140_h90.stl",
+      "width": 220.0,
+      "depth": 140.0,
+      "height": 90.0,
+      "suggested_use": "Chargeurs et blocs volumineux"
+    },
+    {
+      "id": "bac_220x70_h40",
+      "file": "stl/bacs/bac_220x70_h40.stl",
+      "width": 220.0,
+      "depth": 70.0,
+      "height": 40.0,
+      "suggested_use": "Câbles à plat, télécommandes"
+    },
+    {
+      "id": "bac_220x70_h60",
+      "file": "stl/bacs/bac_220x70_h60.stl",
+      "width": 220.0,
+      "depth": 70.0,
+      "height": 60.0,
+      "suggested_use": "Accessoires longs"
+    },
+    {
+      "id": "bac_140x140_h40",
+      "file": "stl/bacs/bac_140x140_h40.stl",
+      "width": 140.0,
+      "depth": 140.0,
+      "height": 40.0,
+      "suggested_use": "Cartes et petits objets"
+    },
+    {
+      "id": "bac_140x140_h60",
+      "file": "stl/bacs/bac_140x140_h60.stl",
+      "width": 140.0,
+      "depth": 140.0,
+      "height": 60.0,
+      "suggested_use": "Divers"
+    },
+    {
+      "id": "bac_140x140_h80",
+      "file": "stl/bacs/bac_140x140_h80.stl",
+      "width": 140.0,
+      "depth": 140.0,
+      "height": 80.0,
+      "suggested_use": "Chargeurs compacts, objets hauts"
+    },
+    {
+      "id": "bac_120x140_h40",
+      "file": "stl/bacs/bac_120x140_h40.stl",
+      "width": 120.0,
+      "depth": 140.0,
+      "height": 40.0,
+      "suggested_use": "Cartes à plat, clés"
+    },
+    {
+      "id": "bac_120x140_h60",
+      "file": "stl/bacs/bac_120x140_h60.stl",
+      "width": 120.0,
+      "depth": 140.0,
+      "height": 60.0,
+      "suggested_use": "Piles et petits accessoires"
+    },
+    {
+      "id": "bac_120x70_h40",
+      "file": "stl/bacs/bac_120x70_h40.stl",
+      "width": 120.0,
+      "depth": 70.0,
+      "height": 40.0,
+      "suggested_use": "Piles AA/AAA couchées, clés"
+    },
+    {
+      "id": "bac_120x70_h60",
+      "file": "stl/bacs/bac_120x70_h60.stl",
+      "width": 120.0,
+      "depth": 70.0,
+      "height": 60.0,
+      "suggested_use": "Petits chargeurs, divers"
+    },
+    {
+      "id": "bac_70x70_h35",
+      "file": "stl/bacs/bac_70x70_h35.stl",
+      "width": 70.0,
+      "depth": 70.0,
+      "height": 35.0,
+      "suggested_use": "Piles bouton, petits objets"
+    },
+    {
+      "id": "bac_70x70_h50",
+      "file": "stl/bacs/bac_70x70_h50.stl",
+      "width": 70.0,
+      "depth": 70.0,
+      "height": 50.0,
+      "suggested_use": "Clés, adaptateurs, vrac"
+    },
+    {
+      "id": "bac_220x160_h60",
+      "file": "stl/bacs/bac_220x160_h60.stl",
+      "width": 220.0,
+      "depth": 160.0,
+      "height": 60.0,
+      "suggested_use": "Câbles USB — agencement ajusté"
+    },
+    {
+      "id": "bac_140x160_h60",
+      "file": "stl/bacs/bac_140x160_h60.stl",
+      "width": 140.0,
+      "depth": 160.0,
+      "height": 60.0,
+      "suggested_use": "Piles — agencement ajusté"
+    },
+    {
+      "id": "bac_143x160_h40",
+      "file": "stl/bacs/bac_143x160_h40.stl",
+      "width": 143.0,
+      "depth": 160.0,
+      "height": 40.0,
+      "suggested_use": "Cartes et clés — agencement ajusté"
+    },
+    {
+      "id": "bac_220x160_h90",
+      "file": "stl/bacs/bac_220x160_h90.stl",
+      "width": 220.0,
+      "depth": 160.0,
+      "height": 90.0,
+      "suggested_use": "Chargeurs — agencement ajusté"
+    },
+    {
+      "id": "bac_140x160_h80",
+      "file": "stl/bacs/bac_140x160_h80.stl",
+      "width": 140.0,
+      "depth": 160.0,
+      "height": 80.0,
+      "suggested_use": "Divers A — agencement ajusté"
+    },
+    {
+      "id": "bac_143x160_h60",
+      "file": "stl/bacs/bac_143x160_h60.stl",
+      "width": 143.0,
+      "depth": 160.0,
+      "height": 60.0,
+      "suggested_use": "Divers B — agencement ajusté"
+    },
+    {
+      "id": "bac_109x160_h60",
+      "file": "stl/bacs/bac_109x160_h60.stl",
+      "width": 109.0,
+      "depth": 160.0,
+      "height": 60.0,
+      "suggested_use": "Câbles USB — moitié de bac_220x160_h60, jeu de 2 mm compensé"
+    },
+    {
+      "id": "bac_109x160_h90",
+      "file": "stl/bacs/bac_109x160_h90.stl",
+      "width": 109.0,
+      "depth": 160.0,
+      "height": 90.0,
+      "suggested_use": "Chargeurs — moitié de bac_220x160_h90, jeu de 2 mm compensé"
+    },
+    {
+      "id": "bac_70p5x160_h40",
+      "file": "stl/bacs/bac_70p5x160_h40.stl",
+      "width": 70.5,
+      "depth": 160.0,
+      "height": 40.0,
+      "suggested_use": "Cartes et clés — moitié de bac_143x160_h40, jeu de 2 mm compensé"
+    },
+    {
+      "id": "bac_70p5x160_h60",
+      "file": "stl/bacs/bac_70p5x160_h60.stl",
+      "width": 70.5,
+      "depth": 160.0,
+      "height": 60.0,
+      "suggested_use": "Divers B — moitié de bac_143x160_h60, jeu de 2 mm compensé"
+    },
+    {
+      "id": "bac_69x160_h60",
+      "file": "stl/bacs/bac_69x160_h60.stl",
+      "width": 69.0,
+      "depth": 160.0,
+      "height": 60.0,
+      "suggested_use": "Piles — moitié de bac_140x160_h60, jeu de 2 mm compensé"
+    },
+    {
+      "id": "bac_69x160_h80",
+      "file": "stl/bacs/bac_69x160_h80.stl",
+      "width": 69.0,
+      "depth": 160.0,
+      "height": 80.0,
+      "suggested_use": "Divers A — moitié de bac_140x160_h80, jeu de 2 mm compensé"
+    }
+  ],
+  "gauges": [
+    {
+      "id": "gabarit_220x160",
+      "width": 220.0,
+      "depth": 160.0,
+      "height": 3.0,
+      "ring_width": 3.0,
+      "file": "stl/gabarits/gabarit_220x160.stl"
+    },
+    {
+      "id": "gabarit_220x140",
+      "width": 220.0,
+      "depth": 140.0,
+      "height": 3.0,
+      "ring_width": 3.0,
+      "file": "stl/gabarits/gabarit_220x140.stl"
+    },
+    {
+      "id": "gabarit_220x70",
+      "width": 220.0,
+      "depth": 70.0,
+      "height": 3.0,
+      "ring_width": 3.0,
+      "file": "stl/gabarits/gabarit_220x70.stl"
+    },
+    {
+      "id": "gabarit_143x160",
+      "width": 143.0,
+      "depth": 160.0,
+      "height": 3.0,
+      "ring_width": 3.0,
+      "file": "stl/gabarits/gabarit_143x160.stl"
+    },
+    {
+      "id": "gabarit_140x160",
+      "width": 140.0,
+      "depth": 160.0,
+      "height": 3.0,
+      "ring_width": 3.0,
+      "file": "stl/gabarits/gabarit_140x160.stl"
+    },
+    {
+      "id": "gabarit_140x140",
+      "width": 140.0,
+      "depth": 140.0,
+      "height": 3.0,
+      "ring_width": 3.0,
+      "file": "stl/gabarits/gabarit_140x140.stl"
+    },
+    {
+      "id": "gabarit_120x140",
+      "width": 120.0,
+      "depth": 140.0,
+      "height": 3.0,
+      "ring_width": 3.0,
+      "file": "stl/gabarits/gabarit_120x140.stl"
+    },
+    {
+      "id": "gabarit_120x70",
+      "width": 120.0,
+      "depth": 70.0,
+      "height": 3.0,
+      "ring_width": 3.0,
+      "file": "stl/gabarits/gabarit_120x70.stl"
+    },
+    {
+      "id": "gabarit_109x160",
+      "width": 109.0,
+      "depth": 160.0,
+      "height": 3.0,
+      "ring_width": 3.0,
+      "file": "stl/gabarits/gabarit_109x160.stl"
+    },
+    {
+      "id": "gabarit_70p5x160",
+      "width": 70.5,
+      "depth": 160.0,
+      "height": 3.0,
+      "ring_width": 3.0,
+      "file": "stl/gabarits/gabarit_70p5x160.stl"
+    },
+    {
+      "id": "gabarit_70x70",
+      "width": 70.0,
+      "depth": 70.0,
+      "height": 3.0,
+      "ring_width": 3.0,
+      "file": "stl/gabarits/gabarit_70x70.stl"
+    },
+    {
+      "id": "gabarit_69x160",
+      "width": 69.0,
+      "depth": 160.0,
+      "height": 3.0,
+      "ring_width": 3.0,
+      "file": "stl/gabarits/gabarit_69x160.stl"
+    }
+  ]
+}
