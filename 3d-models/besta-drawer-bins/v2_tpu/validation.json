@@ -22,12 +22,12 @@
     ],
     "row_depths": [
       160.0,
-      161.0
+      160.0
     ],
     "content_width": 507.0,
-    "content_depth": 323.0,
+    "content_depth": 322.0,
     "global_margin_width": 3.0,
-    "global_margin_depth": 2.0,
+    "global_margin_depth": 3.0,
     "placements": [
       {
         "bin_id": "bac_220x160_h60",
@@ -39,7 +39,7 @@
         "height": 60.0,
         "suggested_use": "Câbles USB — agencement ajusté",
         "x": 1.5,
-        "y": 1.0,
+        "y": 1.5,
         "insert_file": "stl/bac_220x160_h60_fond_tpu.stl"
       },
       {
@@ -52,7 +52,7 @@
         "height": 60.0,
         "suggested_use": "Piles — agencement ajusté",
         "x": 223.5,
-        "y": 1.0,
+        "y": 1.5,
         "insert_file": "stl/bac_140x160_h60_fond_tpu.stl"
       },
       {
@@ -65,47 +65,47 @@
         "height": 40.0,
         "suggested_use": "Cartes et clés — agencement ajusté",
         "x": 365.5,
-        "y": 1.0,
+        "y": 1.5,
         "insert_file": "stl/bac_143x160_h40_fond_tpu.stl"
       },
       {
-        "bin_id": "bac_220x161_h90",
-        "file": "stl/bac_220x161_h90_corps.stl",
+        "bin_id": "bac_220x160_h90",
+        "file": "stl/bac_220x160_h90_corps.stl",
         "row": 1,
         "column": 0,
         "width": 220.0,
-        "depth": 161.0,
+        "depth": 160.0,
         "height": 90.0,
         "suggested_use": "Chargeurs — agencement ajusté",
         "x": 1.5,
-        "y": 163.0,
-        "insert_file": "stl/bac_220x161_h90_fond_tpu.stl"
+        "y": 163.5,
+        "insert_file": "stl/bac_220x160_h90_fond_tpu.stl"
       },
       {
-        "bin_id": "bac_140x161_h80",
-        "file": "stl/bac_140x161_h80_corps.stl",
+        "bin_id": "bac_140x160_h80",
+        "file": "stl/bac_140x160_h80_corps.stl",
         "row": 1,
         "column": 1,
         "width": 140.0,
-        "depth": 161.0,
+        "depth": 160.0,
         "height": 80.0,
         "suggested_use": "Divers A — agencement ajusté",
         "x": 223.5,
-        "y": 163.0,
-        "insert_file": "stl/bac_140x161_h80_fond_tpu.stl"
+        "y": 163.5,
+        "insert_file": "stl/bac_140x160_h80_fond_tpu.stl"
       },
       {
-        "bin_id": "bac_143x161_h60",
-        "file": "stl/bac_143x161_h60_corps.stl",
+        "bin_id": "bac_143x160_h60",
+        "file": "stl/bac_143x160_h60_corps.stl",
         "row": 1,
         "column": 2,
         "width": 143.0,
-        "depth": 161.0,
+        "depth": 160.0,
         "height": 60.0,
         "suggested_use": "Divers B — agencement ajusté",
         "x": 365.5,
-        "y": 163.0,
-        "insert_file": "stl/bac_143x161_h60_fond_tpu.stl"
+        "y": 163.5,
+        "insert_file": "stl/bac_143x160_h60_fond_tpu.stl"
       }
     ]
   },
@@ -1174,28 +1174,28 @@
       "connected_components": 1,
       "positive_volume": true,
       "minimum_triangle_area_mm2": 0.1461893352864533,
-      "volume_mm3": 242306.5984664876,
+      "volume_mm3": 241355.55846648754,
       "bounds_mm": {
         "min": [
           -110.0,
-          -80.5,
+          -80.0,
           0.0
         ],
         "max": [
           110.0,
-          80.5,
+          80.0,
           90.0
         ]
       },
       "dimensions_mm": [
         220.0,
-        161.0,
+        160.0,
         90.0
       ],
       "ok": true,
-      "file": "stl/bac_220x161_h90_corps.stl",
+      "file": "stl/bac_220x160_h90_corps.stl",
       "kind": "corps_rigide_v2",
-      "id": "bac_220x161_h90"
+      "id": "bac_220x160_h90"
     },
     {
       "vertices": 106,
@@ -1205,28 +1205,28 @@
       "connected_components": 1,
       "positive_volume": true,
       "minimum_triangle_area_mm2": 0.26684476725897893,
-      "volume_mm3": 52532.91186809259,
+      "volume_mm3": 52191.95186809257,
       "bounds_mm": {
         "min": [
           -106.55,
-          -77.05,
+          -76.55,
           2.4
         ],
         "max": [
           106.55,
-          77.05,
+          76.55,
           4.0
         ]
       },
       "dimensions_mm": [
         213.1,
-        154.1,
+        153.1,
         1.6
       ],
       "ok": true,
-      "file": "stl/bac_220x161_h90_fond_tpu.stl",
+      "file": "stl/bac_220x160_h90_fond_tpu.stl",
       "kind": "fond_interieur_tpu_v2",
-      "id": "bac_220x161_h90"
+      "id": "bac_220x160_h90"
     },
     {
       "vertices": 314,
@@ -1236,28 +1236,28 @@
       "connected_components": 1,
       "positive_volume": true,
       "minimum_triangle_area_mm2": 0.14618933528645076,
-      "volume_mm3": 163533.64083398742,
+      "volume_mm3": 162822.6008339874,
       "bounds_mm": {
         "min": [
           -70.0,
-          -80.5,
+          -80.0,
           0.0
         ],
         "max": [
           70.0,
-          80.5,
+          80.0,
           80.0
         ]
       },
       "dimensions_mm": [
         140.0,
-        161.0,
+        160.0,
         80.0
       ],
       "ok": true,
-      "file": "stl/bac_140x161_h80_corps.stl",
+      "file": "stl/bac_140x160_h80_corps.stl",
       "kind": "corps_rigide_v2",
-      "id": "bac_140x161_h80"
+      "id": "bac_140x160_h80"
     },
     {
       "vertices": 106,
@@ -1267,28 +1267,28 @@
       "connected_components": 1,
       "positive_volume": true,
       "minimum_triangle_area_mm2": 0.26684476725897893,
-      "volume_mm3": 32808.11186809255,
+      "volume_mm3": 32595.151868092573,
       "bounds_mm": {
         "min": [
           -66.55,
-          -77.05,
+          -76.55,
           2.4
         ],
         "max": [
           66.55,
-          77.05,
+          76.55,
           4.0
         ]
       },
       "dimensions_mm": [
         133.1,
-        154.1,
+        153.1,
         1.6
       ],
       "ok": true,
-      "file": "stl/bac_140x161_h80_fond_tpu.stl",
+      "file": "stl/bac_140x160_h80_fond_tpu.stl",
       "kind": "fond_interieur_tpu_v2",
-      "id": "bac_140x161_h80"
+      "id": "bac_140x160_h80"
     },
     {
       "vertices": 314,
@@ -1298,28 +1298,28 @@
       "connected_components": 1,
       "positive_volume": true,
       "minimum_triangle_area_mm2": 0.1461893352864533,
-      "volume_mm3": 137494.4455689874,
+      "volume_mm3": 136872.20556898712,
       "bounds_mm": {
         "min": [
           -71.5,
-          -80.5,
+          -80.0,
           0.0
         ],
         "max": [
           71.5,
-          80.5,
+          80.0,
           60.0
         ]
       },
       "dimensions_mm": [
         143.0,
-        161.0,
+        160.0,
         60.0
       ],
       "ok": true,
-      "file": "stl/bac_143x161_h60_corps.stl",
+      "file": "stl/bac_143x160_h60_corps.stl",
       "kind": "corps_rigide_v2",
-      "id": "bac_143x161_h60"
+      "id": "bac_143x160_h60"
     },
     {
       "vertices": 106,
@@ -1329,28 +1329,28 @@
       "connected_components": 1,
       "positive_volume": true,
       "minimum_triangle_area_mm2": 0.26684476725897893,
-      "volume_mm3": 33547.791868092565,
+      "volume_mm3": 33330.03186809259,
       "bounds_mm": {
         "min": [
           -68.05,
-          -77.05,
+          -76.55,
           2.4
         ],
         "max": [
           68.05,
-          77.05,
+          76.55,
           4.0
         ]
       },
       "dimensions_mm": [
         136.1,
-        154.1,
+        153.1,
         1.6
       ],
       "ok": true,
-      "file": "stl/bac_143x161_h60_fond_tpu.stl",
+      "file": "stl/bac_143x160_h60_fond_tpu.stl",
       "kind": "fond_interieur_tpu_v2",
-      "id": "bac_143x161_h60"
+      "id": "bac_143x160_h60"
     }
   ],
   "assemblies": [
@@ -1610,9 +1610,9 @@
       "ok": true
     },
     {
-      "id": "bac_220x161_h90",
-      "body_file": "stl/bac_220x161_h90_corps.stl",
-      "insert_file": "stl/bac_220x161_h90_fond_tpu.stl",
+      "id": "bac_220x160_h90",
+      "body_file": "stl/bac_220x160_h90_corps.stl",
+      "insert_file": "stl/bac_220x160_h90_fond_tpu.stl",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1625,9 +1625,9 @@
       "ok": true
     },
     {
-      "id": "bac_140x161_h80",
-      "body_file": "stl/bac_140x161_h80_corps.stl",
-      "insert_file": "stl/bac_140x161_h80_fond_tpu.stl",
+      "id": "bac_140x160_h80",
+      "body_file": "stl/bac_140x160_h80_corps.stl",
+      "insert_file": "stl/bac_140x160_h80_fond_tpu.stl",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,
@@ -1640,9 +1640,9 @@
       "ok": true
     },
     {
-      "id": "bac_143x161_h60",
-      "body_file": "stl/bac_143x161_h60_corps.stl",
-      "insert_file": "stl/bac_143x161_h60_fond_tpu.stl",
+      "id": "bac_143x160_h60",
+      "body_file": "stl/bac_143x160_h60_corps.stl",
+      "insert_file": "stl/bac_143x160_h60_fond_tpu.stl",
       "checks": {
         "external_dimensions_unchanged": true,
         "insert_bottom_at_pocket_bottom": true,

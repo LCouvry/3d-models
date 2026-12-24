@@ -105,21 +105,21 @@
 <text x="440" y="837" font-family="sans-serif" font-size="10">Cartes et clés — agencement…</text>
 <text x="330" y="877" font-family="monospace" font-size="9">stl/bacs/bac_143x160_h40.stl</text>
 <rect x="610" y="765" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
-<rect x="631.506" y="800" width="81.988" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
-<text x="735" y="795" font-family="sans-serif" font-size="12" font-weight="bold">bac_220x161_h90</text>
-<text x="735" y="815" font-family="sans-serif" font-size="11">220 × 161 × 90 mm</text>
+<rect x="631.25" y="800" width="82.5" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="735" y="795" font-family="sans-serif" font-size="12" font-weight="bold">bac_220x160_h90</text>
+<text x="735" y="815" font-family="sans-serif" font-size="11">220 × 160 × 90 mm</text>
 <text x="735" y="837" font-family="sans-serif" font-size="10">Chargeurs — agencement ajusté</text>
-<text x="625" y="877" font-family="monospace" font-size="9">stl/bacs/bac_220x161_h90.stl</text>
+<text x="625" y="877" font-family="monospace" font-size="9">stl/bacs/bac_220x160_h90.stl</text>
 <rect x="20" y="905" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
-<rect x="56.413" y="940" width="52.174" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
-<text x="145" y="935" font-family="sans-serif" font-size="12" font-weight="bold">bac_140x161_h80</text>
-<text x="145" y="955" font-family="sans-serif" font-size="11">140 × 161 × 80 mm</text>
+<rect x="56.25" y="940" width="52.5" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="145" y="935" font-family="sans-serif" font-size="12" font-weight="bold">bac_140x160_h80</text>
+<text x="145" y="955" font-family="sans-serif" font-size="11">140 × 160 × 80 mm</text>
 <text x="145" y="977" font-family="sans-serif" font-size="10">Divers A — agencement ajusté</text>
-<text x="35" y="1017" font-family="monospace" font-size="9">stl/bacs/bac_140x161_h80.stl</text>
+<text x="35" y="1017" font-family="monospace" font-size="9">stl/bacs/bac_140x160_h80.stl</text>
 <rect x="315" y="905" width="280" height="125" rx="8" fill="#F7F9FB" stroke="#CCD5DD"/>
-<rect x="350.854" y="940" width="53.292" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
-<text x="440" y="935" font-family="sans-serif" font-size="12" font-weight="bold">bac_143x161_h60</text>
-<text x="440" y="955" font-family="sans-serif" font-size="11">143 × 161 × 60 mm</text>
+<rect x="350.688" y="940" width="53.625" height="60" rx="5" fill="#DCEAF7" stroke="#46748E" stroke-width="1.5"/>
+<text x="440" y="935" font-family="sans-serif" font-size="12" font-weight="bold">bac_143x160_h60</text>
+<text x="440" y="955" font-family="sans-serif" font-size="11">143 × 160 × 60 mm</text>
 <text x="440" y="977" font-family="sans-serif" font-size="10">Divers B — agencement ajusté</text>
-<text x="330" y="1017" font-family="monospace" font-size="9">stl/bacs/bac_143x161_h60.stl</text>
+<text x="330" y="1017" font-family="monospace" font-size="9">stl/bacs/bac_143x160_h60.stl</text>
 </svg>

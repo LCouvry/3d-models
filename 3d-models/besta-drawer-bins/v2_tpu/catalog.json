@@ -22,12 +22,12 @@
     ],
     "row_depths": [
       160.0,
-      161.0
+      160.0
     ],
     "content_width": 507.0,
-    "content_depth": 323.0,
+    "content_depth": 322.0,
     "global_margin_width": 3.0,
-    "global_margin_depth": 2.0,
+    "global_margin_depth": 3.0,
     "placements": [
       {
         "bin_id": "bac_220x160_h60",
@@ -39,7 +39,7 @@
         "height": 60.0,
         "suggested_use": "Câbles USB — agencement ajusté",
         "x": 1.5,
-        "y": 1.0,
+        "y": 1.5,
         "insert_file": "stl/bac_220x160_h60_fond_tpu.stl"
       },
       {
@@ -52,7 +52,7 @@
         "height": 60.0,
         "suggested_use": "Piles — agencement ajusté",
         "x": 223.5,
-        "y": 1.0,
+        "y": 1.5,
         "insert_file": "stl/bac_140x160_h60_fond_tpu.stl"
       },
       {
@@ -65,47 +65,47 @@
         "height": 40.0,
         "suggested_use": "Cartes et clés — agencement ajusté",
         "x": 365.5,
-        "y": 1.0,
+        "y": 1.5,
         "insert_file": "stl/bac_143x160_h40_fond_tpu.stl"
       },
       {
-        "bin_id": "bac_220x161_h90",
-        "file": "stl/bac_220x161_h90_corps.stl",
+        "bin_id": "bac_220x160_h90",
+        "file": "stl/bac_220x160_h90_corps.stl",
         "row": 1,
         "column": 0,
         "width": 220.0,
-        "depth": 161.0,
+        "depth": 160.0,
         "height": 90.0,
         "suggested_use": "Chargeurs — agencement ajusté",
         "x": 1.5,
-        "y": 163.0,
-        "insert_file": "stl/bac_220x161_h90_fond_tpu.stl"
+        "y": 163.5,
+        "insert_file": "stl/bac_220x160_h90_fond_tpu.stl"
       },
       {
-        "bin_id": "bac_140x161_h80",
-        "file": "stl/bac_140x161_h80_corps.stl",
+        "bin_id": "bac_140x160_h80",
+        "file": "stl/bac_140x160_h80_corps.stl",
         "row": 1,
         "column": 1,
         "width": 140.0,
-        "depth": 161.0,
+        "depth": 160.0,
         "height": 80.0,
         "suggested_use": "Divers A — agencement ajusté",
         "x": 223.5,
-        "y": 163.0,
-        "insert_file": "stl/bac_140x161_h80_fond_tpu.stl"
+        "y": 163.5,
+        "insert_file": "stl/bac_140x160_h80_fond_tpu.stl"
       },
       {
-        "bin_id": "bac_143x161_h60",
-        "file": "stl/bac_143x161_h60_corps.stl",
+        "bin_id": "bac_143x160_h60",
+        "file": "stl/bac_143x160_h60_corps.stl",
         "row": 1,
         "column": 2,
         "width": 143.0,
-        "depth": 161.0,
+        "depth": 160.0,
         "height": 60.0,
         "suggested_use": "Divers B — agencement ajusté",
         "x": 365.5,
-        "y": 163.0,
-        "insert_file": "stl/bac_143x161_h60_fond_tpu.stl"
+        "y": 163.5,
+        "insert_file": "stl/bac_143x160_h60_fond_tpu.stl"
       }
     ]
   },
@@ -638,12 +638,12 @@
       }
     },
     {
-      "id": "bac_220x161_h90",
-      "body_file": "stl/bac_220x161_h90_corps.stl",
-      "insert_file": "stl/bac_220x161_h90_fond_tpu.stl",
+      "id": "bac_220x160_h90",
+      "body_file": "stl/bac_220x160_h90_corps.stl",
+      "insert_file": "stl/bac_220x160_h90_fond_tpu.stl",
       "external_dimensions_mm": [
         220.0,
-        161.0,
+        160.0,
         90.0
       ],
       "suggested_use": "Chargeurs — agencement ajusté",
@@ -653,7 +653,7 @@
       "usable_internal_height_mm": 86.0,
       "pocket": {
         "width_mm": 213.6,
-        "depth_mm": 154.6,
+        "depth_mm": 153.6,
         "corner_radius_mm": 2.8,
         "bottom_z_mm": 2.4,
         "top_z_mm": 4.0,
@@ -661,7 +661,7 @@
       },
       "insert": {
         "width_mm": 213.1,
-        "depth_mm": 154.1,
+        "depth_mm": 153.1,
         "corner_radius_mm": 2.55,
         "bottom_z_mm": 2.4,
         "top_z_mm": 4.0,
@@ -669,12 +669,12 @@
       }
     },
     {
-      "id": "bac_140x161_h80",
-      "body_file": "stl/bac_140x161_h80_corps.stl",
-      "insert_file": "stl/bac_140x161_h80_fond_tpu.stl",
+      "id": "bac_140x160_h80",
+      "body_file": "stl/bac_140x160_h80_corps.stl",
+      "insert_file": "stl/bac_140x160_h80_fond_tpu.stl",
       "external_dimensions_mm": [
         140.0,
-        161.0,
+        160.0,
         80.0
       ],
       "suggested_use": "Divers A — agencement ajusté",
@@ -684,7 +684,7 @@
       "usable_internal_height_mm": 76.0,
       "pocket": {
         "width_mm": 133.6,
-        "depth_mm": 154.6,
+        "depth_mm": 153.6,
         "corner_radius_mm": 2.8,
         "bottom_z_mm": 2.4,
         "top_z_mm": 4.0,
@@ -692,7 +692,7 @@
       },
       "insert": {
         "width_mm": 133.1,
-        "depth_mm": 154.1,
+        "depth_mm": 153.1,
         "corner_radius_mm": 2.55,
         "bottom_z_mm": 2.4,
         "top_z_mm": 4.0,
@@ -700,12 +700,12 @@
       }
     },
     {
-      "id": "bac_143x161_h60",
-      "body_file": "stl/bac_143x161_h60_corps.stl",
-      "insert_file": "stl/bac_143x161_h60_fond_tpu.stl",
+      "id": "bac_143x160_h60",
+      "body_file": "stl/bac_143x160_h60_corps.stl",
+      "insert_file": "stl/bac_143x160_h60_fond_tpu.stl",
       "external_dimensions_mm": [
         143.0,
-        161.0,
+        160.0,
         60.0
       ],
       "suggested_use": "Divers B — agencement ajusté",
@@ -715,7 +715,7 @@
       "usable_internal_height_mm": 56.0,
       "pocket": {
         "width_mm": 136.6,
-        "depth_mm": 154.6,
+        "depth_mm": 153.6,
         "corner_radius_mm": 2.8,
         "bottom_z_mm": 2.4,
         "top_z_mm": 4.0,
@@ -723,7 +723,7 @@
       },
       "insert": {
         "width_mm": 136.1,
-        "depth_mm": 154.1,
+        "depth_mm": 153.1,
         "corner_radius_mm": 2.55,
         "bottom_z_mm": 2.4,
         "top_z_mm": 4.0,

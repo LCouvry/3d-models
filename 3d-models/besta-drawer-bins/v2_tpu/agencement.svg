@@ -11,31 +11,31 @@
 <line x1="50" y1="65" x2="60" y2="65" stroke="#555"/>
 <line x1="50" y1="390" x2="60" y2="390" stroke="#555"/>
 <text x="35" y="227.5" text-anchor="middle" transform="rotate(-90 35 227.5)" font-family="sans-serif" font-size="11">Profondeur utile : 325 mm</text>
-<rect x="71.5" y="66" width="220" height="160" rx="6" fill="#DCEAF7" stroke="#445" stroke-width="1"/>
-<text x="181.5" y="132" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold">bac_220x160_h60</text>
-<text x="181.5" y="148" text-anchor="middle" font-family="sans-serif" font-size="9">220 × 160 × 60 mm</text>
-<text x="181.5" y="165" text-anchor="middle" font-family="sans-serif" font-size="9">Câbles USB</text>
-<rect x="293.5" y="66" width="140" height="160" rx="6" fill="#DFF2E1" stroke="#445" stroke-width="1"/>
-<text x="363.5" y="132" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold">bac_140x160_h60</text>
-<text x="363.5" y="148" text-anchor="middle" font-family="sans-serif" font-size="9">140 × 160 × 60 mm</text>
-<text x="363.5" y="165" text-anchor="middle" font-family="sans-serif" font-size="9">Piles</text>
-<rect x="435.5" y="66" width="143" height="160" rx="6" fill="#FCE8D5" stroke="#445" stroke-width="1"/>
-<text x="507" y="132" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold">bac_143x160_h40</text>
-<text x="507" y="148" text-anchor="middle" font-family="sans-serif" font-size="9">143 × 160 × 40 mm</text>
-<text x="507" y="165" text-anchor="middle" font-family="sans-serif" font-size="9">Cartes et clés</text>
-<rect x="71.5" y="228" width="220" height="161" rx="6" fill="#DCEAF7" stroke="#445" stroke-width="1"/>
-<text x="181.5" y="294.5" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold">bac_220x161_h90</text>
-<text x="181.5" y="310.5" text-anchor="middle" font-family="sans-serif" font-size="9">220 × 161 × 90 mm</text>
+<rect x="71.5" y="66.5" width="220" height="160" rx="6" fill="#DCEAF7" stroke="#445" stroke-width="1"/>
+<text x="181.5" y="132.5" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold">bac_220x160_h60</text>
+<text x="181.5" y="148.5" text-anchor="middle" font-family="sans-serif" font-size="9">220 × 160 × 60 mm</text>
+<text x="181.5" y="165.5" text-anchor="middle" font-family="sans-serif" font-size="9">Câbles USB</text>
+<rect x="293.5" y="66.5" width="140" height="160" rx="6" fill="#DFF2E1" stroke="#445" stroke-width="1"/>
+<text x="363.5" y="132.5" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold">bac_140x160_h60</text>
+<text x="363.5" y="148.5" text-anchor="middle" font-family="sans-serif" font-size="9">140 × 160 × 60 mm</text>
+<text x="363.5" y="165.5" text-anchor="middle" font-family="sans-serif" font-size="9">Piles</text>
+<rect x="435.5" y="66.5" width="143" height="160" rx="6" fill="#FCE8D5" stroke="#445" stroke-width="1"/>
+<text x="507" y="132.5" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold">bac_143x160_h40</text>
+<text x="507" y="148.5" text-anchor="middle" font-family="sans-serif" font-size="9">143 × 160 × 40 mm</text>
+<text x="507" y="165.5" text-anchor="middle" font-family="sans-serif" font-size="9">Cartes et clés</text>
+<rect x="71.5" y="228.5" width="220" height="160" rx="6" fill="#DCEAF7" stroke="#445" stroke-width="1"/>
+<text x="181.5" y="294.5" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold">bac_220x160_h90</text>
+<text x="181.5" y="310.5" text-anchor="middle" font-family="sans-serif" font-size="9">220 × 160 × 90 mm</text>
 <text x="181.5" y="327.5" text-anchor="middle" font-family="sans-serif" font-size="9">Chargeurs</text>
-<rect x="293.5" y="228" width="140" height="161" rx="6" fill="#DFF2E1" stroke="#445" stroke-width="1"/>
-<text x="363.5" y="294.5" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold">bac_140x161_h80</text>
-<text x="363.5" y="310.5" text-anchor="middle" font-family="sans-serif" font-size="9">140 × 161 × 80 mm</text>
+<rect x="293.5" y="228.5" width="140" height="160" rx="6" fill="#DFF2E1" stroke="#445" stroke-width="1"/>
+<text x="363.5" y="294.5" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold">bac_140x160_h80</text>
+<text x="363.5" y="310.5" text-anchor="middle" font-family="sans-serif" font-size="9">140 × 160 × 80 mm</text>
 <text x="363.5" y="327.5" text-anchor="middle" font-family="sans-serif" font-size="9">Divers A</text>
-<rect x="435.5" y="228" width="143" height="161" rx="6" fill="#FCE8D5" stroke="#445" stroke-width="1"/>
-<text x="507" y="294.5" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold">bac_143x161_h60</text>
-<text x="507" y="310.5" text-anchor="middle" font-family="sans-serif" font-size="9">143 × 161 × 60 mm</text>
+<rect x="435.5" y="228.5" width="143" height="160" rx="6" fill="#FCE8D5" stroke="#445" stroke-width="1"/>
+<text x="507" y="294.5" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold">bac_143x160_h60</text>
+<text x="507" y="310.5" text-anchor="middle" font-family="sans-serif" font-size="9">143 × 160 × 60 mm</text>
 <text x="507" y="327.5" text-anchor="middle" font-family="sans-serif" font-size="9">Divers B</text>
-<text x="70" y="420" font-family="sans-serif" font-size="11">Marges globales : largeur 3 mm (1.5 mm/côté) ; profondeur 2 mm (1 mm/côté).</text>
-<text x="70" y="440" font-family="sans-serif" font-size="11">Jeu entre les bacs : 2 mm. Contenu : 507 × 323 mm, centré dans le tiroir.</text>
+<text x="70" y="420" font-family="sans-serif" font-size="11">Marges globales : largeur 3 mm (1.5 mm/côté) ; profondeur 3 mm (1.5 mm/côté).</text>
+<text x="70" y="440" font-family="sans-serif" font-size="11">Jeu entre les bacs : 2 mm. Contenu : 507 × 322 mm, centré dans le tiroir.</text>
 <text x="70" y="460" font-family="sans-serif" font-size="11">Hauteurs conservées. Vérifiez la fermeture avec les objets avant d’imprimer la série.</text>
 </svg>

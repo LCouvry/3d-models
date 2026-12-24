@@ -17,12 +17,12 @@
     ],
     "row_depths": [
       160.0,
-      161.0
+      160.0
     ],
     "content_width": 507.0,
-    "content_depth": 323.0,
+    "content_depth": 322.0,
     "global_margin_width": 3.0,
-    "global_margin_depth": 2.0,
+    "global_margin_depth": 3.0,
     "placements": [
       {
         "bin_id": "bac_220x160_h60",
@@ -34,7 +34,7 @@
         "height": 60.0,
         "suggested_use": "Câbles USB — agencement ajusté",
         "x": 1.5,
-        "y": 1.0
+        "y": 1.5
       },
       {
         "bin_id": "bac_140x160_h60",
@@ -46,7 +46,7 @@
         "height": 60.0,
         "suggested_use": "Piles — agencement ajusté",
         "x": 223.5,
-        "y": 1.0
+        "y": 1.5
       },
       {
         "bin_id": "bac_143x160_h40",
@@ -58,43 +58,43 @@
         "height": 40.0,
         "suggested_use": "Cartes et clés — agencement ajusté",
         "x": 365.5,
-        "y": 1.0
+        "y": 1.5
       },
       {
-        "bin_id": "bac_220x161_h90",
-        "file": "stl/bacs/bac_220x161_h90.stl",
+        "bin_id": "bac_220x160_h90",
+        "file": "stl/bacs/bac_220x160_h90.stl",
         "row": 1,
         "column": 0,
         "width": 220.0,
-        "depth": 161.0,
+        "depth": 160.0,
         "height": 90.0,
         "suggested_use": "Chargeurs — agencement ajusté",
         "x": 1.5,
-        "y": 163.0
+        "y": 163.5
       },
       {
-        "bin_id": "bac_140x161_h80",
-        "file": "stl/bacs/bac_140x161_h80.stl",
+        "bin_id": "bac_140x160_h80",
+        "file": "stl/bacs/bac_140x160_h80.stl",
         "row": 1,
         "column": 1,
         "width": 140.0,
-        "depth": 161.0,
+        "depth": 160.0,
         "height": 80.0,
         "suggested_use": "Divers A — agencement ajusté",
         "x": 223.5,
-        "y": 163.0
+        "y": 163.5
       },
       {
-        "bin_id": "bac_143x161_h60",
-        "file": "stl/bacs/bac_143x161_h60.stl",
+        "bin_id": "bac_143x160_h60",
+        "file": "stl/bacs/bac_143x160_h60.stl",
         "row": 1,
         "column": 2,
         "width": 143.0,
-        "depth": 161.0,
+        "depth": 160.0,
         "height": 60.0,
         "suggested_use": "Divers B — agencement ajusté",
         "x": 365.5,
-        "y": 163.0
+        "y": 163.5
       }
     ]
   },
@@ -236,39 +236,31 @@
       "suggested_use": "Cartes et clés — agencement ajusté"
     },
     {
-      "id": "bac_220x161_h90",
-      "file": "stl/bacs/bac_220x161_h90.stl",
+      "id": "bac_220x160_h90",
+      "file": "stl/bacs/bac_220x160_h90.stl",
       "width": 220.0,
-      "depth": 161.0,
+      "depth": 160.0,
       "height": 90.0,
       "suggested_use": "Chargeurs — agencement ajusté"
     },
     {
-      "id": "bac_140x161_h80",
-      "file": "stl/bacs/bac_140x161_h80.stl",
+      "id": "bac_140x160_h80",
+      "file": "stl/bacs/bac_140x160_h80.stl",
       "width": 140.0,
-      "depth": 161.0,
+      "depth": 160.0,
       "height": 80.0,
       "suggested_use": "Divers A — agencement ajusté"
     },
     {
-      "id": "bac_143x161_h60",
-      "file": "stl/bacs/bac_143x161_h60.stl",
+      "id": "bac_143x160_h60",
+      "file": "stl/bacs/bac_143x160_h60.stl",
       "width": 143.0,
-      "depth": 161.0,
+      "depth": 160.0,
       "height": 60.0,
       "suggested_use": "Divers B — agencement ajusté"
     }
   ],
   "gauges": [
-    {
-      "id": "gabarit_220x161",
-      "width": 220.0,
-      "depth": 161.0,
-      "height": 3.0,
-      "ring_width": 3.0,
-      "file": "stl/gabarits/gabarit_220x161.stl"
-    },
     {
       "id": "gabarit_220x160",
       "width": 220.0,
@@ -294,28 +286,12 @@
       "file": "stl/gabarits/gabarit_220x70.stl"
     },
     {
-      "id": "gabarit_143x161",
-      "width": 143.0,
-      "depth": 161.0,
-      "height": 3.0,
-      "ring_width": 3.0,
-      "file": "stl/gabarits/gabarit_143x161.stl"
-    },
-    {
       "id": "gabarit_143x160",
       "width": 143.0,
       "depth": 160.0,
       "height": 3.0,
       "ring_width": 3.0,
       "file": "stl/gabarits/gabarit_143x160.stl"
-    },
-    {
-      "id": "gabarit_140x161",
-      "width": 140.0,
-      "depth": 161.0,
-      "height": 3.0,
-      "ring_width": 3.0,
-      "file": "stl/gabarits/gabarit_140x161.stl"
     },
     {
       "id": "gabarit_140x160",

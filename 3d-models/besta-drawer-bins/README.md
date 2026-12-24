@@ -31,9 +31,9 @@ Vérifiez encore la fermeture avec les objets en place et tenez compte des arron
 | `stl/bacs/bac_220x160_h60.stl` | 220 × 160 × 60 | Câbles USB — agencement ajusté |
 | `stl/bacs/bac_140x160_h60.stl` | 140 × 160 × 60 | Piles — agencement ajusté |
 | `stl/bacs/bac_143x160_h40.stl` | 143 × 160 × 40 | Cartes et clés — agencement ajusté |
-| `stl/bacs/bac_220x161_h90.stl` | 220 × 161 × 90 | Chargeurs — agencement ajusté |
-| `stl/bacs/bac_140x161_h80.stl` | 140 × 161 × 80 | Divers A — agencement ajusté |
-| `stl/bacs/bac_143x161_h60.stl` | 143 × 161 × 60 | Divers B — agencement ajusté |
+| `stl/bacs/bac_220x160_h90.stl` | 220 × 160 × 90 | Chargeurs — agencement ajusté |
+| `stl/bacs/bac_140x160_h80.stl` | 140 × 160 × 80 | Divers A — agencement ajusté |
+| `stl/bacs/bac_143x160_h60.stl` | 143 × 160 × 60 | Divers B — agencement ajusté |
 
 ## Version 2 avec fond intérieur en TPU
 
@@ -45,16 +45,16 @@ Les usages sont seulement des suggestions. Les bacs de 120 × 140 mm ou plus gra
 
 ### Plan coté et implantation
 
-Le plan [`agencement.svg`](agencement.svg) place **6 bacs indépendants** dans le tiroir. Le contenu occupe **507 × 323 mm**, jeux inclus, et est centré.
+Le plan [`agencement.svg`](agencement.svg) place **6 bacs indépendants** dans le tiroir. Le contenu occupe **507 × 322 mm**, jeux inclus, et est centré.
 
 - **Largeur** : marge globale de **3 mm**, soit **1.5 mm par côté**.
-- **Profondeur** : marge globale de **2 mm**, soit **1 mm par côté**.
+- **Profondeur** : marge globale de **3 mm**, soit **1.5 mm par côté**.
 - **Jeu entre les bacs** : **2 mm**. Les hauteurs ne sont pas modifiées.
 
 | Rangée | Colonne 1 | Colonne 2 | Colonne 3 |
 |---|---|---|---|
 | Arrière — 160 mm | `bac_220x160_h60`<br>220 × 160 × 60 mm<br>Câbles USB — agencement ajusté | `bac_140x160_h60`<br>140 × 160 × 60 mm<br>Piles — agencement ajusté | `bac_143x160_h40`<br>143 × 160 × 40 mm<br>Cartes et clés — agencement ajusté |
-| Avant — 161 mm | `bac_220x161_h90`<br>220 × 161 × 90 mm<br>Chargeurs — agencement ajusté | `bac_140x161_h80`<br>140 × 161 × 80 mm<br>Divers A — agencement ajusté | `bac_143x161_h60`<br>143 × 161 × 60 mm<br>Divers B — agencement ajusté |
+| Avant — 160 mm | `bac_220x160_h90`<br>220 × 160 × 90 mm<br>Chargeurs — agencement ajusté | `bac_140x160_h80`<br>140 × 160 × 80 mm<br>Divers A — agencement ajusté | `bac_143x160_h60`<br>143 × 160 × 60 mm<br>Divers B — agencement ajusté |
 
 ## Composer une autre composition
 
@@ -64,13 +64,10 @@ Utilisez des patins antidérapants ou du velcro sous les bacs si le tiroir couli
 
 ## Gabarits d’empreinte
 
-- `stl/gabarits/gabarit_220x161.stl` : contour de 220 × 161 mm, hauteur 3 mm.
 - `stl/gabarits/gabarit_220x160.stl` : contour de 220 × 160 mm, hauteur 3 mm.
 - `stl/gabarits/gabarit_220x140.stl` : contour de 220 × 140 mm, hauteur 3 mm.
 - `stl/gabarits/gabarit_220x70.stl` : contour de 220 × 70 mm, hauteur 3 mm.
-- `stl/gabarits/gabarit_143x161.stl` : contour de 143 × 161 mm, hauteur 3 mm.
 - `stl/gabarits/gabarit_143x160.stl` : contour de 143 × 160 mm, hauteur 3 mm.
-- `stl/gabarits/gabarit_140x161.stl` : contour de 140 × 161 mm, hauteur 3 mm.
 - `stl/gabarits/gabarit_140x160.stl` : contour de 140 × 160 mm, hauteur 3 mm.
 - `stl/gabarits/gabarit_140x140.stl` : contour de 140 × 140 mm, hauteur 3 mm.
 - `stl/gabarits/gabarit_120x140.stl` : contour de 120 × 140 mm, hauteur 3 mm.
@@ -99,4 +96,4 @@ Le script utilise uniquement la bibliothèque standard Python et le fichier loca
 
 ## Contrôle effectué
 
-Les 32 maillages ont été vérifiés : arêtes partagées par deux triangles, orientation cohérente, une seule composante connexe et volume positif. Le détail est dans `validation.json`. Ce contrôle géométrique ne remplace ni une impression d’essai ni une vérification de la fermeture du tiroir.
+Les 29 maillages ont été vérifiés : arêtes partagées par deux triangles, orientation cohérente, une seule composante connexe et volume positif. Le détail est dans `validation.json`. Ce contrôle géométrique ne remplace ni une impression d’essai ni une vérification de la fermeture du tiroir.

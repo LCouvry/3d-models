@@ -37,9 +37,9 @@ Chaque bac possède **deux STL alignés à la même origine** :
 | `bac_220x160_h60` | `stl/bac_220x160_h60_corps.stl` | `stl/bac_220x160_h60_fond_tpu.stl` | 220 × 160 × 60 |
 | `bac_140x160_h60` | `stl/bac_140x160_h60_corps.stl` | `stl/bac_140x160_h60_fond_tpu.stl` | 140 × 160 × 60 |
 | `bac_143x160_h40` | `stl/bac_143x160_h40_corps.stl` | `stl/bac_143x160_h40_fond_tpu.stl` | 143 × 160 × 40 |
-| `bac_220x161_h90` | `stl/bac_220x161_h90_corps.stl` | `stl/bac_220x161_h90_fond_tpu.stl` | 220 × 161 × 90 |
-| `bac_140x161_h80` | `stl/bac_140x161_h80_corps.stl` | `stl/bac_140x161_h80_fond_tpu.stl` | 140 × 161 × 80 |
-| `bac_143x161_h60` | `stl/bac_143x161_h60_corps.stl` | `stl/bac_143x161_h60_fond_tpu.stl` | 143 × 161 × 60 |
+| `bac_220x160_h90` | `stl/bac_220x160_h90_corps.stl` | `stl/bac_220x160_h90_fond_tpu.stl` | 220 × 160 × 90 |
+| `bac_140x160_h80` | `stl/bac_140x160_h80_corps.stl` | `stl/bac_140x160_h80_fond_tpu.stl` | 140 × 160 × 80 |
+| `bac_143x160_h60` | `stl/bac_143x160_h60_corps.stl` | `stl/bac_143x160_h60_fond_tpu.stl` | 143 × 160 × 60 |
 
 Le catalogue détaillé, avec les cotes de chaque logement et de chaque insert, est dans [`catalog.json`](catalog.json).
 
@@ -65,7 +65,7 @@ Pour un premier essai, imprimez le corps en PLA ou PETG et l’insert en TPU sé
 
 ## Agencement dans le tiroir
 
-Le plan [`agencement.svg`](agencement.svg) conserve exactement l’implantation de la version 1 : contenu de **507 × 323 mm**, marge globale de **3 mm en largeur** et **2 mm en profondeur**.
+Le plan [`agencement.svg`](agencement.svg) conserve exactement l’implantation de la version 1 : contenu de **507 × 322 mm**, marge globale de **3 mm en largeur** et **3 mm en profondeur**.
 
 ## Régénérer cette version
 
