@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import argparse
 import json
+import math
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -65,6 +66,77 @@ def validate_config(config):
             "ring_width": float(geometry["gauge_ring_width"]),
         })
     return bins, gauges
+
+
+def validate_layout(config, bins):
+    layout_config = config.get("layout")
+    if not layout_config:
+        return None
+    drawer = config["drawer"]
+    gap = float(config["composition"]["between_bins"])
+    widths = [float(value) for value in layout_config.get("column_widths", [])]
+    rows = layout_config.get("rows", [])
+    if not widths or not rows or gap < 0 or any(width <= 0 for width in widths):
+        raise ValueError("Agencement invalide : colonnes, rangées et jeu requis")
+    bin_by_id = {item["id"]: item for item in bins}
+    placements = []
+    used_ids = set()
+    row_depths = []
+    for row_index, row in enumerate(rows):
+        depth = float(row["depth"])
+        identifiers = row.get("bin_ids", [])
+        if depth <= 0 or len(identifiers) != len(widths):
+            raise ValueError(f"Rangée {row_index + 1} invalide")
+        row_depths.append(depth)
+        for column_index, (width, identifier) in enumerate(zip(widths, identifiers)):
+            item = bin_by_id.get(identifier)
+            if item is None:
+                raise ValueError(f"Bac inconnu dans l’agencement : {identifier}")
+            if identifier in used_ids:
+                raise ValueError(f"Bac utilisé plusieurs fois : {identifier}")
+            if not math.isclose(float(item["width"]), width, rel_tol=0, abs_tol=1e-6) or not math.isclose(float(item["depth"]), depth, rel_tol=0, abs_tol=1e-6):
+                raise ValueError(f"Dimensions incohérentes pour {identifier}")
+            placements.append({
+                "bin_id": identifier,
+                "file": bin_filename(item),
+                "row": row_index,
+                "column": column_index,
+                "width": width,
+                "depth": depth,
+                "height": float(item["height"]),
+                "suggested_use": item.get("suggested_use", "Usage libre"),
+            })
+            used_ids.add(identifier)
+    content_width = sum(widths) + gap * (len(widths) - 1)
+    content_depth = sum(row_depths) + gap * (len(rows) - 1)
+    margin_width = float(drawer["measured_inner_width"]) - content_width
+    margin_depth = float(drawer["measured_inner_depth"]) - content_depth
+    for margin, label in ((margin_width, "largeur"), (margin_depth, "profondeur")):
+        if margin < 2 - 1e-6 or margin > 3 + 1e-6:
+            raise ValueError(f"Marge globale en {label} hors de la plage 2–3 mm : {number(margin)} mm")
+    column_positions = []
+    x = margin_width / 2
+    for width in widths:
+        column_positions.append(x)
+        x += width + gap
+    row_positions = []
+    y = margin_depth / 2
+    for depth in row_depths:
+        row_positions.append(y)
+        y += depth + gap
+    for placement in placements:
+        placement["x"] = column_positions[placement["column"]]
+        placement["y"] = row_positions[placement["row"]]
+    return {
+        "gap": gap,
+        "column_widths": widths,
+        "row_depths": row_depths,
+        "content_width": content_width,
+        "content_depth": content_depth,
+        "global_margin_width": margin_width,
+        "global_margin_depth": margin_depth,
+        "placements": placements,
+    }
 
 
 def generate_scad(config, bins, gauges):
@@ -168,21 +240,96 @@ def generate_catalog_svg(config, bins):
     return "\n".join(parts) + "\n"
 
 
-def generate_readme(config, bins, gauges, validation):
+def generate_layout_svg(config, layout):
+    drawer = config["drawer"]
+    drawer_width = float(drawer["measured_inner_width"])
+    drawer_depth = float(drawer["measured_inner_depth"])
+    origin_x = 70
+    origin_y = 65
+    width = origin_x + drawer_width + 80
+    height = origin_y + drawer_depth + 115
+    parts = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{number(width)}" height="{number(height)}" viewBox="0 0 {number(width)} {number(height)}">',
+        '<rect width="100%" height="100%" fill="white"/>',
+        '<text x="20" y="25" font-family="sans-serif" font-size="17" font-weight="bold">BESTÅ — agencement recommandé (vue de dessus)</text>',
+        '<text x="20" y="45" font-family="sans-serif" font-size="11">Arrière du tiroir en haut — cotes en millimètres — bacs indépendants</text>',
+        f'<rect x="{origin_x}" y="{origin_y}" width="{number(drawer_width)}" height="{number(drawer_depth)}" fill="#FAFAFA" stroke="#333" stroke-width="1.5"/>',
+        f'<line x1="{origin_x}" y1="52" x2="{number(origin_x + drawer_width)}" y2="52" stroke="#555"/>',
+        f'<line x1="{origin_x}" y1="47" x2="{origin_x}" y2="57" stroke="#555"/>',
+        f'<line x1="{number(origin_x + drawer_width)}" y1="47" x2="{number(origin_x + drawer_width)}" y2="57" stroke="#555"/>',
+        f'<text x="{number(origin_x + drawer_width / 2)}" y="40" text-anchor="middle" font-family="sans-serif" font-size="11">Largeur utile : {number(drawer_width)} mm</text>',
+        f'<line x1="55" y1="{origin_y}" x2="55" y2="{number(origin_y + drawer_depth)}" stroke="#555"/>',
+        f'<line x1="50" y1="{origin_y}" x2="60" y2="{origin_y}" stroke="#555"/>',
+        f'<line x1="50" y1="{number(origin_y + drawer_depth)}" x2="60" y2="{number(origin_y + drawer_depth)}" stroke="#555"/>',
+        f'<text x="35" y="{number(origin_y + drawer_depth / 2)}" text-anchor="middle" transform="rotate(-90 35 {number(origin_y + drawer_depth / 2)})" font-family="sans-serif" font-size="11">Profondeur utile : {number(drawer_depth)} mm</text>',
+    ]
+    colors = ["#DCEAF7", "#DFF2E1", "#FCE8D5"]
+    for placement in layout["placements"]:
+        x = origin_x + placement["x"]
+        y = origin_y + placement["y"]
+        bin_width = placement["width"]
+        bin_depth = placement["depth"]
+        center_x = x + bin_width / 2
+        center_y = y + bin_depth / 2
+        color = colors[placement["column"] % len(colors)]
+        usage = placement["suggested_use"].replace(" — agencement ajusté", "")
+        if len(usage) > 25:
+            usage = usage[:22] + "…"
+        parts.extend([
+            f'<rect x="{number(x)}" y="{number(y)}" width="{number(bin_width)}" height="{number(bin_depth)}" rx="6" fill="{color}" stroke="#445" stroke-width="1"/>',
+            f'<text x="{number(center_x)}" y="{number(center_y - 14)}" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold">{escape(placement["bin_id"])}</text>',
+            f'<text x="{number(center_x)}" y="{number(center_y + 2)}" text-anchor="middle" font-family="sans-serif" font-size="9">{number(bin_width)} × {number(bin_depth)} × {number(placement["height"])} mm</text>',
+            f'<text x="{number(center_x)}" y="{number(center_y + 19)}" text-anchor="middle" font-family="sans-serif" font-size="9">{escape(usage)}</text>',
+        ])
+    note_y = origin_y + drawer_depth + 30
+    parts.extend([
+        f'<text x="{origin_x}" y="{number(note_y)}" font-family="sans-serif" font-size="11">Marges globales : largeur {number(layout["global_margin_width"])} mm ({number(layout["global_margin_width"] / 2)} mm/côté) ; profondeur {number(layout["global_margin_depth"])} mm ({number(layout["global_margin_depth"] / 2)} mm/côté).</text>',
+        f'<text x="{origin_x}" y="{number(note_y + 20)}" font-family="sans-serif" font-size="11">Jeu entre les bacs : {number(layout["gap"])} mm. Contenu : {number(layout["content_width"])} × {number(layout["content_depth"])} mm, centré dans le tiroir.</text>',
+        f'<text x="{origin_x}" y="{number(note_y + 40)}" font-family="sans-serif" font-size="11">Hauteurs conservées. Vérifiez la fermeture avec les objets avant d’imprimer la série.</text>',
+        '</svg>',
+    ])
+    return "\n".join(parts) + "\n"
+
+
+def layout_readme_lines(layout):
+    if not layout:
+        return []
+    column_count = len(layout["column_widths"])
+    header = "| Rangée | " + " | ".join(f"Colonne {index + 1}" for index in range(column_count)) + " |"
+    separator = "|---|" + "---|" * column_count
+    lines = [
+        "### Plan coté et implantation",
+        "",
+        f"Le plan [`agencement.svg`](agencement.svg) place **{len(layout['placements'])} bacs indépendants** dans le tiroir. "
+        f"Le contenu occupe **{number(layout['content_width'])} × {number(layout['content_depth'])} mm**, jeux inclus, et est centré.",
+        "",
+        f"- **Largeur** : marge globale de **{number(layout['global_margin_width'])} mm**, soit **{number(layout['global_margin_width'] / 2)} mm par côté**.",
+        f"- **Profondeur** : marge globale de **{number(layout['global_margin_depth'])} mm**, soit **{number(layout['global_margin_depth'] / 2)} mm par côté**.",
+        f"- **Jeu entre les bacs** : **{number(layout['gap'])} mm**. Les hauteurs ne sont pas modifiées.",
+        "",
+        header,
+        separator,
+    ]
+    for row_index, depth in enumerate(layout["row_depths"]):
+        row_placements = [item for item in layout["placements"] if item["row"] == row_index]
+        row_placements.sort(key=lambda item: item["column"])
+        label = "Arrière" if row_index == 0 else "Avant" if row_index == len(layout["row_depths"]) - 1 else f"Rangée {row_index + 1}"
+        cells = [
+            f"`{item['bin_id']}`<br>{number(item['width'])} × {number(item['depth'])} × {number(item['height'])} mm<br>{item['suggested_use']}"
+            for item in row_placements
+        ]
+        lines.append(f"| {label} — {number(depth)} mm | " + " | ".join(cells) + " |")
+    lines.append("")
+    return lines
+
+
+def generate_readme(config, bins, gauges, validation, layout=None):
     drawer = config["drawer"]
     printer = config["printer"]
     composition = config["composition"]
     geometry = config["geometry"]
-    measured_width = drawer["measured_inner_width"]
-    measured_depth = drawer["measured_inner_depth"]
-    measured_height = drawer["measured_inner_height"]
     edge_clearance = composition["edge_clearance"]
     bin_gap = composition["between_bins"]
-    example_widths = [220, 140, 120]
-    example_row_depth = 140
-    example_width = sum(example_widths) + (len(example_widths) - 1) * bin_gap + 2 * edge_clearance
-    example_total_depth = 2 * example_row_depth + bin_gap + 2 * edge_clearance
-    highest_bin = max(item["height"] for item in bins)
     lines = [
         "# Bacs indépendants pour tiroir IKEA BESTÅ 60 × 15 × 40 cm",
         "",
@@ -199,7 +346,7 @@ def generate_readme(config, bins, gauges, validation):
         "(largeur × profondeur × hauteur).",
         "",
         "Vérifiez encore la fermeture avec les objets en place et tenez compte des arrondis, vis et passages de câbles. "
-        "Les contrôles du générateur portent sur chaque pièce séparément, pas sur une combinaison imposée.",
+        "Les contrôles du générateur portent sur chaque pièce séparément et sur l’agencement recommandé.",
         "",
         "## Catalogue de bacs",
         "",
@@ -216,21 +363,14 @@ def generate_readme(config, bins, gauges, validation):
         "Les usages sont seulement des suggestions. Les bacs de 120 × 140 mm ou plus grands conviennent aux cartes "
         "standard couchées ; les plus petits formats sont plutôt destinés aux clés, piles et petits accessoires.",
         "",
-        "## Composer votre propre agencement",
+        "## Agencement recommandé",
         "",
-        f"Laissez de préférence **{number(composition['edge_clearance'])} mm** entre les bacs et les parois, et "
-        f"**{number(composition['between_bins'])} mm** entre deux bacs. Pour une rangée, additionnez les largeurs, "
-        "les espaces intermédiaires et les deux marges. Pour la profondeur, additionnez les profondeurs des rangées "
-        "et les espaces, en tenant compte des obstacles réels.",
+        *layout_readme_lines(layout),
+        "## Composer une autre composition",
         "",
-        f"Avec les cotes mesurées de **{number(measured_width)} × {number(measured_depth)} × {number(measured_height)} mm**, "
-        f"**un exemple parmi d’autres** est une rangée de bacs de {number(example_widths[0])}, {number(example_widths[1])} et {number(example_widths[2])} mm "
-        f"de large : {number(sum(example_widths))} + 2 × {number(bin_gap)} + 2 × {number(edge_clearance)} = **{number(example_width)} mm**. "
-        f"Deux rangées de {number(example_row_depth)} mm de profondeur avec {number(bin_gap)} mm d’intervalle "
-        f"et {number(edge_clearance)} mm de marge occupent **{number(example_total_depth)} mm**. Il reste ainsi "
-        f"**{number(measured_width - example_width)} mm** en largeur, **{number(measured_depth - example_total_depth)} mm** en profondeur "
-        f"et **{number(measured_height - highest_bin)} mm** au-dessus du bac le plus haut ({number(highest_bin)} mm). "
-        "Vous pouvez remplacer une rangée par des bacs de 70 mm de profondeur ou laisser un espace libre ; ce calcul n’est pas un plan imposé.",
+        f"Pour toute autre composition, prévoyez au moins **{number(edge_clearance)} mm par côté** entre les bacs et les parois, et "
+        f"**{number(bin_gap)} mm** entre deux bacs. Additionnez les largeurs, les espaces intermédiaires et les deux marges. "
+        "Pour la profondeur, additionnez les profondeurs des rangées et les espaces, en tenant compte des obstacles réels.",
         "",
         "Utilisez des patins antidérapants ou du velcro sous les bacs si le tiroir coulisse brutalement. "
         "Ne coincez pas les câbles sous les bacs et vérifiez que les chargeurs ne dépassent pas la hauteur utile.",
@@ -274,7 +414,7 @@ def generate_readme(config, bins, gauges, validation):
         "",
         f"Les {len(validation['files'])} maillages ont été vérifiés : arêtes partagées par deux triangles, orientation "
         "cohérente, une seule composante connexe et volume positif. Le détail est dans `validation.json`. "
-        "Ce contrôle géométrique ne remplace ni une impression d’essai ni la mesure du tiroir.",
+        "Ce contrôle géométrique ne remplace ni une impression d’essai ni une vérification de la fermeture du tiroir.",
         "",
     ])
     return "\n".join(lines)
@@ -287,6 +427,7 @@ def main():
     args = parser.parse_args()
     config = json.loads(args.config.read_text(encoding="utf-8"))
     bins, gauges = validate_config(config)
+    layout = validate_layout(config, bins)
     out = args.out.resolve()
     out.mkdir(parents=True, exist_ok=True)
     geometry = config["geometry"]
@@ -296,11 +437,13 @@ def main():
         "drawer_measurement": config["drawer"],
         "printer": config["printer"],
         "composition_clearance": config["composition"],
+        "layout": layout,
         "files": [],
     }
     catalog = {
         "drawer_measurement": config["drawer"],
         "composition_clearance": config["composition"],
+        "layout": layout,
         "bins": [],
         "gauges": [],
     }
@@ -356,14 +499,20 @@ def main():
         generate_scad(config, bins, gauges), encoding="utf-8"
     )
     (out / "catalogue.svg").write_text(generate_catalog_svg(config, bins), encoding="utf-8")
+    if layout:
+        (out / "agencement.svg").write_text(generate_layout_svg(config, layout), encoding="utf-8")
     (out / "README.md").write_text(
-        generate_readme(config, bins, gauges, validation), encoding="utf-8"
+        generate_readme(config, bins, gauges, validation, layout), encoding="utf-8"
     )
     print(json.dumps({
         "output": str(out),
         "bins": len(bins),
         "gauges": len(gauges),
         "stl_files": len(validation["files"]),
+        "layout_margins_mm": None if not layout else {
+            "width": layout["global_margin_width"],
+            "depth": layout["global_margin_depth"],
+        },
         "all_meshes_ok": all(report["ok"] for report in validation["files"]),
     }, ensure_ascii=False, indent=2))
 

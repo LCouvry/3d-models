@@ -6,4 +6,4 @@ Les projets sont organisés dans le dossier `3d-models/`, avec un sous-dossier p
 
 ## Projets
 
-- [Bacs indépendants pour tiroir IKEA BESTÅ](3d-models/besta-drawer-bins/README.md) — 14 formats composables et 6 gabarits pour Snapmaker U1.
+- [Bacs indépendants pour tiroir IKEA BESTÅ](3d-models/besta-drawer-bins/README.md) — 20 formats composables, 12 gabarits et un agencement ajusté aux mesures de 510 × 325 × 125 mm pour Snapmaker U1.

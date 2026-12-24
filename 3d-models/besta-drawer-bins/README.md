@@ -8,7 +8,7 @@ Cette bibliothèque contient des **bacs autonomes à composer librement**. Il n�
 
 Les dimensions IKEA de 600 × 400 × 150 mm sont externes. La configuration utilise les **dimensions intérieures mesurées** de **510 × 325 × 125 mm** (largeur × profondeur × hauteur).
 
-Vérifiez encore la fermeture avec les objets en place et tenez compte des arrondis, vis et passages de câbles. Les contrôles du générateur portent sur chaque pièce séparément, pas sur une combinaison imposée.
+Vérifiez encore la fermeture avec les objets en place et tenez compte des arrondis, vis et passages de câbles. Les contrôles du générateur portent sur chaque pièce séparément et sur l’agencement recommandé.
 
 ## Catalogue de bacs
 
@@ -28,21 +28,46 @@ Vérifiez encore la fermeture avec les objets en place et tenez compte des arron
 | `stl/bacs/bac_120x70_h60.stl` | 120 × 70 × 60 | Petits chargeurs, divers |
 | `stl/bacs/bac_70x70_h35.stl` | 70 × 70 × 35 | Piles bouton, petits objets |
 | `stl/bacs/bac_70x70_h50.stl` | 70 × 70 × 50 | Clés, adaptateurs, vrac |
+| `stl/bacs/bac_220x160_h60.stl` | 220 × 160 × 60 | Câbles USB — agencement ajusté |
+| `stl/bacs/bac_140x160_h60.stl` | 140 × 160 × 60 | Piles — agencement ajusté |
+| `stl/bacs/bac_143x160_h40.stl` | 143 × 160 × 40 | Cartes et clés — agencement ajusté |
+| `stl/bacs/bac_220x161_h90.stl` | 220 × 161 × 90 | Chargeurs — agencement ajusté |
+| `stl/bacs/bac_140x161_h80.stl` | 140 × 161 × 80 | Divers A — agencement ajusté |
+| `stl/bacs/bac_143x161_h60.stl` | 143 × 161 × 60 | Divers B — agencement ajusté |
 
 Les usages sont seulement des suggestions. Les bacs de 120 × 140 mm ou plus grands conviennent aux cartes standard couchées ; les plus petits formats sont plutôt destinés aux clés, piles et petits accessoires.
 
-## Composer votre propre agencement
+## Agencement recommandé
 
-Laissez de préférence **5 mm** entre les bacs et les parois, et **4 mm** entre deux bacs. Pour une rangée, additionnez les largeurs, les espaces intermédiaires et les deux marges. Pour la profondeur, additionnez les profondeurs des rangées et les espaces, en tenant compte des obstacles réels.
+### Plan coté et implantation
 
-Avec les cotes mesurées de **510 × 325 × 125 mm**, **un exemple parmi d’autres** est une rangée de bacs de 220, 140 et 120 mm de large : 480 + 2 × 4 + 2 × 5 = **498 mm**. Deux rangées de 140 mm de profondeur avec 4 mm d’intervalle et 5 mm de marge occupent **294 mm**. Il reste ainsi **12 mm** en largeur, **31 mm** en profondeur et **35 mm** au-dessus du bac le plus haut (90 mm). Vous pouvez remplacer une rangée par des bacs de 70 mm de profondeur ou laisser un espace libre ; ce calcul n’est pas un plan imposé.
+Le plan [`agencement.svg`](agencement.svg) place **6 bacs indépendants** dans le tiroir. Le contenu occupe **507 × 323 mm**, jeux inclus, et est centré.
+
+- **Largeur** : marge globale de **3 mm**, soit **1.5 mm par côté**.
+- **Profondeur** : marge globale de **2 mm**, soit **1 mm par côté**.
+- **Jeu entre les bacs** : **2 mm**. Les hauteurs ne sont pas modifiées.
+
+| Rangée | Colonne 1 | Colonne 2 | Colonne 3 |
+|---|---|---|---|
+| Arrière — 160 mm | `bac_220x160_h60`<br>220 × 160 × 60 mm<br>Câbles USB — agencement ajusté | `bac_140x160_h60`<br>140 × 160 × 60 mm<br>Piles — agencement ajusté | `bac_143x160_h40`<br>143 × 160 × 40 mm<br>Cartes et clés — agencement ajusté |
+| Avant — 161 mm | `bac_220x161_h90`<br>220 × 161 × 90 mm<br>Chargeurs — agencement ajusté | `bac_140x161_h80`<br>140 × 161 × 80 mm<br>Divers A — agencement ajusté | `bac_143x161_h60`<br>143 × 161 × 60 mm<br>Divers B — agencement ajusté |
+
+## Composer une autre composition
+
+Pour toute autre composition, prévoyez au moins **1 mm par côté** entre les bacs et les parois, et **2 mm** entre deux bacs. Additionnez les largeurs, les espaces intermédiaires et les deux marges. Pour la profondeur, additionnez les profondeurs des rangées et les espaces, en tenant compte des obstacles réels.
 
 Utilisez des patins antidérapants ou du velcro sous les bacs si le tiroir coulisse brutalement. Ne coincez pas les câbles sous les bacs et vérifiez que les chargeurs ne dépassent pas la hauteur utile.
 
 ## Gabarits d’empreinte
 
+- `stl/gabarits/gabarit_220x161.stl` : contour de 220 × 161 mm, hauteur 3 mm.
+- `stl/gabarits/gabarit_220x160.stl` : contour de 220 × 160 mm, hauteur 3 mm.
 - `stl/gabarits/gabarit_220x140.stl` : contour de 220 × 140 mm, hauteur 3 mm.
 - `stl/gabarits/gabarit_220x70.stl` : contour de 220 × 70 mm, hauteur 3 mm.
+- `stl/gabarits/gabarit_143x161.stl` : contour de 143 × 161 mm, hauteur 3 mm.
+- `stl/gabarits/gabarit_143x160.stl` : contour de 143 × 160 mm, hauteur 3 mm.
+- `stl/gabarits/gabarit_140x161.stl` : contour de 140 × 161 mm, hauteur 3 mm.
+- `stl/gabarits/gabarit_140x160.stl` : contour de 140 × 160 mm, hauteur 3 mm.
 - `stl/gabarits/gabarit_140x140.stl` : contour de 140 × 140 mm, hauteur 3 mm.
 - `stl/gabarits/gabarit_120x140.stl` : contour de 120 × 140 mm, hauteur 3 mm.
 - `stl/gabarits/gabarit_120x70.stl` : contour de 120 × 70 mm, hauteur 3 mm.
@@ -70,4 +95,4 @@ Le script utilise uniquement la bibliothèque standard Python et le fichier loca
 
 ## Contrôle effectué
 
-Les 20 maillages ont été vérifiés : arêtes partagées par deux triangles, orientation cohérente, une seule composante connexe et volume positif. Le détail est dans `validation.json`. Ce contrôle géométrique ne remplace ni une impression d’essai ni la mesure du tiroir.
+Les 32 maillages ont été vérifiés : arêtes partagées par deux triangles, orientation cohérente, une seule composante connexe et volume positif. Le détail est dans `validation.json`. Ce contrôle géométrique ne remplace ni une impression d’essai ni une vérification de la fermeture du tiroir.
