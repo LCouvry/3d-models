@@ -27,6 +27,9 @@
       }
     ]
   },
+  "combination_catalog": {
+    "enabled": true
+  },
   "geometry": {
     "wall": 2.4,
     "floor": 2.4,

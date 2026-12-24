@@ -6,6 +6,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 from mesh_utils import make_cup, make_ring, number, tag, validate_mesh, write_stl
+from layout_combinations import combination_summary, enumerate_combinations, generate_combination_svg
 
 
 def bin_filename(item):
@@ -323,7 +324,40 @@ def layout_readme_lines(layout):
     return lines
 
 
-def generate_readme(config, bins, gauges, validation, layout=None):
+def combination_readme_lines(summary):
+    if not summary:
+        return []
+    distribution = ", ".join(
+        f"{count} {'gabarit' if count == '1' else 'gabarits'} : {summary['by_total_gauge_count'][count]}"
+        for count in sorted(summary["by_total_gauge_count"], key=int)
+    )
+    return [
+        "### Catalogue de combinaisons de gabarits",
+        "",
+        f"Le SVG contient aussi **{summary['combination_count']} combinaisons de gabarits avec répétition**, avec un mini-plan "
+        f"par multi-ensemble et une légende reliant les codes `01`–`{summary['gauge_type_count']:02d}` aux empreintes. "
+        "Les hauteurs sont ignorées. Survolez une carte pour afficher les gabarits et leurs quantités.",
+        "",
+        "L’énumération utilise les règles suivantes :",
+        "",
+        "- chaque combinaison est un **multi-ensemble non vide de gabarits** : plusieurs exemplaires d’une même empreinte "
+        "sont autorisés, sans tenir compte des hauteurs ;",
+        "- les gabarits sont placés en **rangées horizontales, sans rotation** ; la profondeur d’une rangée est la plus grande "
+        "profondeur de ses gabarits et les rangées sont centrées horizontalement ;",
+        f"- le contenu est centré et respecte le dégagement de **{number(summary['edge_clearance_per_side_mm'])} mm par côté** "
+        f"aux parois, soit une marge globale minimale de **{number(summary['min_global_margin_mm'])} mm**, sans marge maximale, "
+        f"avec **{number(summary['gap_mm'])} mm** entre les gabarits et entre les rangées ;",
+        "- une seule **implantation canonique** est affichée par multi-ensemble : les permutations et les autres implantations "
+        "des mêmes quantités de gabarits ne sont pas dupliquées.",
+        "",
+        f"Répartition par nombre total d’exemplaires : {distribution}. Tous les multi-ensembles non vides qui admettent "
+        "au moins une implantation respectant ces dégagements sont inclus ; ceux qui ne rentrent pas dans le tiroir sont exclus. "
+        "Ce document long est prévu pour être parcouru avec le défilement et le zoom du visualiseur SVG.",
+        "",
+    ]
+
+
+def generate_readme(config, bins, gauges, validation, layout=None, combination_catalog=None):
     drawer = config["drawer"]
     printer = config["printer"]
     composition = config["composition"]
@@ -376,6 +410,7 @@ def generate_readme(config, bins, gauges, validation, layout=None):
         "## Agencement recommandé",
         "",
         *layout_readme_lines(layout),
+        *combination_readme_lines(combination_catalog),
         "## Composer une autre composition",
         "",
         f"Pour toute autre composition, prévoyez au moins **{number(edge_clearance)} mm par côté** entre les bacs et les parois, et "
@@ -416,9 +451,14 @@ def generate_readme(config, bins, gauges, validation, layout=None):
         "python3 generate.py --config config.json --out .",
         "```",
         "",
-        "Le script utilise uniquement la bibliothèque standard Python et le fichier local `mesh_utils.py`. "
-        "Il régénère les STL, `besta_organizer.scad`, le catalogue SVG et les rapports. Dans le source OpenSCAD, "
-        "changez la variable `part` pour sélectionner une référence avant l’export.",
+        "Le script utilise uniquement la bibliothèque standard Python et les fichiers locaux `mesh_utils.py` et "
+        "`layout_combinations.py`. Il régénère les STL, `besta_organizer.scad`, les SVG et les rapports. Dans le source "
+        "OpenSCAD, changez la variable `part` pour sélectionner une référence avant l’export.",
+        "",
+        "La section `combination_catalog` de `config.json` active l’énumération des combinaisons de gabarits en rangées, "
+        "avec répétition et sans tenir compte des hauteurs. Elle est exponentielle avec le nombre d’empreintes : mettez "
+        "`enabled` à `false` pour retrouver uniquement le plan recommandé. Les combinaisons utilisent les dégagements de "
+        "`composition`, sans imposer de marge globale maximale.",
         "",
         "## Contrôle effectué",
         "",
@@ -438,6 +478,8 @@ def main():
     config = json.loads(args.config.read_text(encoding="utf-8"))
     bins, gauges = validate_config(config)
     layout = validate_layout(config, bins)
+    combinations = enumerate_combinations(config, gauges)
+    combination_catalog = combination_summary(combinations)
     out = args.out.resolve()
     out.mkdir(parents=True, exist_ok=True)
     geometry = config["geometry"]
@@ -448,12 +490,14 @@ def main():
         "printer": config["printer"],
         "composition_clearance": config["composition"],
         "layout": layout,
+        "combination_catalog": combination_catalog,
         "files": [],
     }
     catalog = {
         "drawer_measurement": config["drawer"],
         "composition_clearance": config["composition"],
         "layout": layout,
+        "combination_catalog": combination_catalog,
         "bins": [],
         "gauges": [],
     }
@@ -509,10 +553,14 @@ def main():
         generate_scad(config, bins, gauges), encoding="utf-8"
     )
     (out / "catalogue.svg").write_text(generate_catalog_svg(config, bins), encoding="utf-8")
-    if layout:
+    if combinations is not None:
+        (out / "agencement.svg").write_text(
+            generate_combination_svg(config, gauges, layout, combinations), encoding="utf-8"
+        )
+    elif layout:
         (out / "agencement.svg").write_text(generate_layout_svg(config, layout), encoding="utf-8")
     (out / "README.md").write_text(
-        generate_readme(config, bins, gauges, validation, layout), encoding="utf-8"
+        generate_readme(config, bins, gauges, validation, layout, combination_catalog), encoding="utf-8"
     )
     print(json.dumps({
         "output": str(out),
@@ -523,6 +571,7 @@ def main():
             "width": layout["global_margin_width"],
             "depth": layout["global_margin_depth"],
         },
+        "combinations": None if combination_catalog is None else combination_catalog["combination_count"],
         "all_meshes_ok": all(report["ok"] for report in validation["files"]),
     }, ensure_ascii=False, indent=2))
 

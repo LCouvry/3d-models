@@ -56,6 +56,19 @@ Le plan [`agencement.svg`](agencement.svg) place **6 bacs indépendants** dans l
 | Arrière — 160 mm | `bac_220x160_h60`<br>220 × 160 × 60 mm<br>Câbles USB — agencement ajusté | `bac_140x160_h60`<br>140 × 160 × 60 mm<br>Piles — agencement ajusté | `bac_143x160_h40`<br>143 × 160 × 40 mm<br>Cartes et clés — agencement ajusté |
 | Avant — 160 mm | `bac_220x160_h90`<br>220 × 160 × 90 mm<br>Chargeurs — agencement ajusté | `bac_140x160_h80`<br>140 × 160 × 80 mm<br>Divers A — agencement ajusté | `bac_143x160_h60`<br>143 × 160 × 60 mm<br>Divers B — agencement ajusté |
 
+### Catalogue de combinaisons de gabarits
+
+Le SVG contient aussi **18810 combinaisons de gabarits avec répétition**, avec un mini-plan par multi-ensemble et une légende reliant les codes `01`–`09` aux empreintes. Les hauteurs sont ignorées. Survolez une carte pour afficher les gabarits et leurs quantités.
+
+L’énumération utilise les règles suivantes :
+
+- chaque combinaison est un **multi-ensemble non vide de gabarits** : plusieurs exemplaires d’une même empreinte sont autorisés, sans tenir compte des hauteurs ;
+- les gabarits sont placés en **rangées horizontales, sans rotation** ; la profondeur d’une rangée est la plus grande profondeur de ses gabarits et les rangées sont centrées horizontalement ;
+- le contenu est centré et respecte le dégagement de **1 mm par côté** aux parois, soit une marge globale minimale de **2 mm**, sans marge maximale, avec **2 mm** entre les gabarits et entre les rangées ;
+- une seule **implantation canonique** est affichée par multi-ensemble : les permutations et les autres implantations des mêmes quantités de gabarits ne sont pas dupliquées.
+
+Répartition par nombre total d’exemplaires : 1 gabarit : 9, 2 gabarits : 45, 3 gabarits : 165, 4 gabarits : 495, 5 gabarits : 1197, 6 gabarits : 2207, 7 gabarits : 2491, 8 gabarits : 2224, 9 gabarits : 1861, 10 gabarits : 1704, 11 gabarits : 1555, 12 gabarits : 1351, 13 gabarits : 1125, 14 gabarits : 853, 15 gabarits : 593, 16 gabarits : 391, 17 gabarits : 228, 18 gabarits : 124, 19 gabarits : 63, 20 gabarits : 39, 21 gabarits : 26, 22 gabarits : 22, 23 gabarits : 15, 24 gabarits : 12, 25 gabarits : 7, 26 gabarits : 5, 27 gabarits : 2, 28 gabarits : 1. Tous les multi-ensembles non vides qui admettent au moins une implantation respectant ces dégagements sont inclus ; ceux qui ne rentrent pas dans le tiroir sont exclus. Ce document long est prévu pour être parcouru avec le défilement et le zoom du visualiseur SVG.
+
 ## Composer une autre composition
 
 Pour toute autre composition, prévoyez au moins **1 mm par côté** entre les bacs et les parois, et **2 mm** entre deux bacs. Additionnez les largeurs, les espaces intermédiaires et les deux marges. Pour la profondeur, additionnez les profondeurs des rangées et les espaces, en tenant compte des obstacles réels.
@@ -92,7 +105,9 @@ Ajoutez, retirez ou modifiez les entrées de `bins` dans `config.json`. Les dime
 python3 generate.py --config config.json --out .
 ```
 
-Le script utilise uniquement la bibliothèque standard Python et le fichier local `mesh_utils.py`. Il régénère les STL, `besta_organizer.scad`, le catalogue SVG et les rapports. Dans le source OpenSCAD, changez la variable `part` pour sélectionner une référence avant l’export.
+Le script utilise uniquement la bibliothèque standard Python et les fichiers locaux `mesh_utils.py` et `layout_combinations.py`. Il régénère les STL, `besta_organizer.scad`, les SVG et les rapports. Dans le source OpenSCAD, changez la variable `part` pour sélectionner une référence avant l’export.
+
+La section `combination_catalog` de `config.json` active l’énumération des combinaisons de gabarits en rangées, avec répétition et sans tenir compte des hauteurs. Elle est exponentielle avec le nombre d’empreintes : mettez `enabled` à `false` pour retrouver uniquement le plan recommandé. Les combinaisons utilisent les dégagements de `composition`, sans imposer de marge globale maximale.
 
 ## Contrôle effectué
 
