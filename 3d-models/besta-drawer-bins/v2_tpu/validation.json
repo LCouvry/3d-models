@@ -1,0 +1,1659 @@
+{
+  "version": "2-tpu",
+  "units": "mm",
+  "scope": "fonds intérieurs TPU uniquement ; surfaces extérieures rigides",
+  "drawer_measurement": {
+    "measured_inner_width": 510.0,
+    "measured_inner_depth": 325.0,
+    "measured_inner_height": 125.0
+  },
+  "tpu": {
+    "layer_thickness": 1.6,
+    "pocket_ledge": 0.8,
+    "fit_clearance": 0.25
+  },
+  "rigid_floor_under_pocket_mm": 2.4,
+  "layout": {
+    "gap": 2.0,
+    "column_widths": [
+      220.0,
+      140.0,
+      143.0
+    ],
+    "row_depths": [
+      160.0,
+      161.0
+    ],
+    "content_width": 507.0,
+    "content_depth": 323.0,
+    "global_margin_width": 3.0,
+    "global_margin_depth": 2.0,
+    "placements": [
+      {
+        "bin_id": "bac_220x160_h60",
+        "file": "stl/bac_220x160_h60_corps.stl",
+        "row": 0,
+        "column": 0,
+        "width": 220.0,
+        "depth": 160.0,
+        "height": 60.0,
+        "suggested_use": "Câbles USB — agencement ajusté",
+        "x": 1.5,
+        "y": 1.0,
+        "insert_file": "stl/bac_220x160_h60_fond_tpu.stl"
+      },
+      {
+        "bin_id": "bac_140x160_h60",
+        "file": "stl/bac_140x160_h60_corps.stl",
+        "row": 0,
+        "column": 1,
+        "width": 140.0,
+        "depth": 160.0,
+        "height": 60.0,
+        "suggested_use": "Piles — agencement ajusté",
+        "x": 223.5,
+        "y": 1.0,
+        "insert_file": "stl/bac_140x160_h60_fond_tpu.stl"
+      },
+      {
+        "bin_id": "bac_143x160_h40",
+        "file": "stl/bac_143x160_h40_corps.stl",
+        "row": 0,
+        "column": 2,
+        "width": 143.0,
+        "depth": 160.0,
+        "height": 40.0,
+        "suggested_use": "Cartes et clés — agencement ajusté",
+        "x": 365.5,
+        "y": 1.0,
+        "insert_file": "stl/bac_143x160_h40_fond_tpu.stl"
+      },
+      {
+        "bin_id": "bac_220x161_h90",
+        "file": "stl/bac_220x161_h90_corps.stl",
+        "row": 1,
+        "column": 0,
+        "width": 220.0,
+        "depth": 161.0,
+        "height": 90.0,
+        "suggested_use": "Chargeurs — agencement ajusté",
+        "x": 1.5,
+        "y": 163.0,
+        "insert_file": "stl/bac_220x161_h90_fond_tpu.stl"
+      },
+      {
+        "bin_id": "bac_140x161_h80",
+        "file": "stl/bac_140x161_h80_corps.stl",
+        "row": 1,
+        "column": 1,
+        "width": 140.0,
+        "depth": 161.0,
+        "height": 80.0,
+        "suggested_use": "Divers A — agencement ajusté",
+        "x": 223.5,
+        "y": 163.0,
+        "insert_file": "stl/bac_140x161_h80_fond_tpu.stl"
+      },
+      {
+        "bin_id": "bac_143x161_h60",
+        "file": "stl/bac_143x161_h60_corps.stl",
+        "row": 1,
+        "column": 2,
+        "width": 143.0,
+        "depth": 161.0,
+        "height": 60.0,
+        "suggested_use": "Divers B — agencement ajusté",
+        "x": 365.5,
+        "y": 163.0,
+        "insert_file": "stl/bac_143x161_h60_fond_tpu.stl"
+      }
+    ]
+  },
+  "stl_files": 40,
+  "gauge_files": 0,
+  "files": [
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.14618933528645076,
+      "volume_mm3": 138085.9703039877,
+      "bounds_mm": {
+        "min": [
+          -110.0,
+          -70.0,
+          0.0
+        ],
+        "max": [
+          110.0,
+          70.0,
+          40.0
+        ]
+      },
+      "dimensions_mm": [
+        220.0,
+        140.0,
+        40.0
+      ],
+      "ok": true,
+      "file": "stl/bac_220x140_h40_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_220x140_h40"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.26684476725897893,
+      "volume_mm3": 45372.751868092586,
+      "bounds_mm": {
+        "min": [
+          -106.55,
+          -66.55,
+          2.4
+        ],
+        "max": [
+          106.55,
+          66.55,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        213.1,
+        133.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_220x140_h40_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_220x140_h40"
+    },
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.14618933528645076,
+      "volume_mm3": 171785.48556898764,
+      "bounds_mm": {
+        "min": [
+          -110.0,
+          -70.0,
+          0.0
+        ],
+        "max": [
+          110.0,
+          70.0,
+          60.0
+        ]
+      },
+      "dimensions_mm": [
+        220.0,
+        140.0,
+        60.0
+      ],
+      "ok": true,
+      "file": "stl/bac_220x140_h60_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_220x140_h60"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.26684476725897893,
+      "volume_mm3": 45372.751868092586,
+      "bounds_mm": {
+        "min": [
+          -106.55,
+          -66.55,
+          2.4
+        ],
+        "max": [
+          106.55,
+          66.55,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        213.1,
+        133.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_220x140_h60_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_220x140_h60"
+    },
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.14618933528645076,
+      "volume_mm3": 222334.75846648807,
+      "bounds_mm": {
+        "min": [
+          -110.0,
+          -70.0,
+          0.0
+        ],
+        "max": [
+          110.0,
+          70.0,
+          90.0
+        ]
+      },
+      "dimensions_mm": [
+        220.0,
+        140.0,
+        90.0
+      ],
+      "ok": true,
+      "file": "stl/bac_220x140_h90_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_220x140_h90"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.26684476725897893,
+      "volume_mm3": 45372.751868092586,
+      "bounds_mm": {
+        "min": [
+          -106.55,
+          -66.55,
+          2.4
+        ],
+        "max": [
+          106.55,
+          66.55,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        213.1,
+        133.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_220x140_h90_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_220x140_h90"
+    },
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.14618933528645398,
+      "volume_mm3": 88313.1703039875,
+      "bounds_mm": {
+        "min": [
+          -110.0,
+          -35.0,
+          0.0
+        ],
+        "max": [
+          110.0,
+          35.0,
+          40.0
+        ]
+      },
+      "dimensions_mm": [
+        220.0,
+        70.0,
+        40.0
+      ],
+      "ok": true,
+      "file": "stl/bac_220x70_h40_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_220x70_h40"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.2668447672589771,
+      "volume_mm3": 21505.55186809258,
+      "bounds_mm": {
+        "min": [
+          -106.55,
+          -31.55,
+          2.4
+        ],
+        "max": [
+          106.55,
+          31.55,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        213.1,
+        63.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_220x70_h40_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_220x70_h40"
+    },
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.14618933528645398,
+      "volume_mm3": 115292.68556898723,
+      "bounds_mm": {
+        "min": [
+          -110.0,
+          -35.0,
+          0.0
+        ],
+        "max": [
+          110.0,
+          35.0,
+          60.0
+        ]
+      },
+      "dimensions_mm": [
+        220.0,
+        70.0,
+        60.0
+      ],
+      "ok": true,
+      "file": "stl/bac_220x70_h60_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_220x70_h60"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.2668447672589771,
+      "volume_mm3": 21505.55186809258,
+      "bounds_mm": {
+        "min": [
+          -106.55,
+          -31.55,
+          2.4
+        ],
+        "max": [
+          106.55,
+          31.55,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        213.1,
+        63.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_220x70_h60_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_220x70_h60"
+    },
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.14618933528645023,
+      "volume_mm3": 96562.77030398775,
+      "bounds_mm": {
+        "min": [
+          -70.0,
+          -70.0,
+          0.0
+        ],
+        "max": [
+          70.0,
+          70.0,
+          40.0
+        ]
+      },
+      "dimensions_mm": [
+        140.0,
+        140.0,
+        40.0
+      ],
+      "ok": true,
+      "file": "stl/bac_140x140_h40_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_140x140_h40"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.26684476725897893,
+      "volume_mm3": 28335.951868092576,
+      "bounds_mm": {
+        "min": [
+          -66.55,
+          -66.55,
+          2.4
+        ],
+        "max": [
+          66.55,
+          66.55,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        133.1,
+        133.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_140x140_h40_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_140x140_h40"
+    },
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.14618933528645023,
+      "volume_mm3": 122582.28556898775,
+      "bounds_mm": {
+        "min": [
+          -70.0,
+          -70.0,
+          0.0
+        ],
+        "max": [
+          70.0,
+          70.0,
+          60.0
+        ]
+      },
+      "dimensions_mm": [
+        140.0,
+        140.0,
+        60.0
+      ],
+      "ok": true,
+      "file": "stl/bac_140x140_h60_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_140x140_h60"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.26684476725897893,
+      "volume_mm3": 28335.951868092576,
+      "bounds_mm": {
+        "min": [
+          -66.55,
+          -66.55,
+          2.4
+        ],
+        "max": [
+          66.55,
+          66.55,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        133.1,
+        133.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_140x140_h60_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_140x140_h60"
+    },
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.14618933528645023,
+      "volume_mm3": 148601.80083398786,
+      "bounds_mm": {
+        "min": [
+          -70.0,
+          -70.0,
+          0.0
+        ],
+        "max": [
+          70.0,
+          70.0,
+          80.0
+        ]
+      },
+      "dimensions_mm": [
+        140.0,
+        140.0,
+        80.0
+      ],
+      "ok": true,
+      "file": "stl/bac_140x140_h80_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_140x140_h80"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.26684476725897893,
+      "volume_mm3": 28335.951868092576,
+      "bounds_mm": {
+        "min": [
+          -66.55,
+          -66.55,
+          2.4
+        ],
+        "max": [
+          66.55,
+          66.55,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        133.1,
+        133.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_140x140_h80_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_140x140_h80"
+    },
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.14618933528645173,
+      "volume_mm3": 86181.97030398759,
+      "bounds_mm": {
+        "min": [
+          -60.0,
+          -70.0,
+          0.0
+        ],
+        "max": [
+          60.0,
+          70.0,
+          40.0
+        ]
+      },
+      "dimensions_mm": [
+        120.0,
+        140.0,
+        40.0
+      ],
+      "ok": true,
+      "file": "stl/bac_120x140_h40_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_120x140_h40"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.266844767258979,
+      "volume_mm3": 24076.75186809258,
+      "bounds_mm": {
+        "min": [
+          -56.550000000000004,
+          -66.55,
+          2.4
+        ],
+        "max": [
+          56.550000000000004,
+          66.55,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        113.10000000000001,
+        133.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_120x140_h40_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_120x140_h40"
+    },
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.14618933528645173,
+      "volume_mm3": 110281.48556898744,
+      "bounds_mm": {
+        "min": [
+          -60.0,
+          -70.0,
+          0.0
+        ],
+        "max": [
+          60.0,
+          70.0,
+          60.0
+        ]
+      },
+      "dimensions_mm": [
+        120.0,
+        140.0,
+        60.0
+      ],
+      "ok": true,
+      "file": "stl/bac_120x140_h60_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_120x140_h60"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.266844767258979,
+      "volume_mm3": 24076.75186809258,
+      "bounds_mm": {
+        "min": [
+          -56.550000000000004,
+          -66.55,
+          2.4
+        ],
+        "max": [
+          56.550000000000004,
+          66.55,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        113.10000000000001,
+        133.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_120x140_h60_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_120x140_h60"
+    },
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.14618933528645445,
+      "volume_mm3": 53209.17030398751,
+      "bounds_mm": {
+        "min": [
+          -60.0,
+          -35.0,
+          0.0
+        ],
+        "max": [
+          60.0,
+          35.0,
+          40.0
+        ]
+      },
+      "dimensions_mm": [
+        120.0,
+        70.0,
+        40.0
+      ],
+      "ok": true,
+      "file": "stl/bac_120x70_h40_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_120x70_h40"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.2668447672589802,
+      "volume_mm3": 11409.55186809258,
+      "bounds_mm": {
+        "min": [
+          -56.550000000000004,
+          -31.55,
+          2.4
+        ],
+        "max": [
+          56.550000000000004,
+          31.55,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        113.10000000000001,
+        63.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_120x70_h40_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_120x70_h40"
+    },
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.14618933528645445,
+      "volume_mm3": 70588.68556898752,
+      "bounds_mm": {
+        "min": [
+          -60.0,
+          -35.0,
+          0.0
+        ],
+        "max": [
+          60.0,
+          35.0,
+          60.0
+        ]
+      },
+      "dimensions_mm": [
+        120.0,
+        70.0,
+        60.0
+      ],
+      "ok": true,
+      "file": "stl/bac_120x70_h60_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_120x70_h60"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.2668447672589802,
+      "volume_mm3": 11409.55186809258,
+      "bounds_mm": {
+        "min": [
+          -56.550000000000004,
+          -31.55,
+          2.4
+        ],
+        "max": [
+          56.550000000000004,
+          31.55,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        113.10000000000001,
+        63.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_120x70_h60_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_120x70_h60"
+    },
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.14618933528645656,
+      "volume_mm3": 32512.291487737395,
+      "bounds_mm": {
+        "min": [
+          -35.0,
+          -35.0,
+          0.0
+        ],
+        "max": [
+          35.0,
+          35.0,
+          35.0
+        ]
+      },
+      "dimensions_mm": [
+        70.0,
+        70.0,
+        35.0
+      ],
+      "ok": true,
+      "file": "stl/bac_70x70_h35_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_70x70_h35"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.2668447672589814,
+      "volume_mm3": 6361.551868092571,
+      "bounds_mm": {
+        "min": [
+          -31.55,
+          -31.55,
+          2.4
+        ],
+        "max": [
+          31.55,
+          31.55,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        63.1,
+        63.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_70x70_h35_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_70x70_h35"
+    },
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.14618933528645656,
+      "volume_mm3": 41946.92793648743,
+      "bounds_mm": {
+        "min": [
+          -35.0,
+          -35.0,
+          0.0
+        ],
+        "max": [
+          35.0,
+          35.0,
+          50.0
+        ]
+      },
+      "dimensions_mm": [
+        70.0,
+        70.0,
+        50.0
+      ],
+      "ok": true,
+      "file": "stl/bac_70x70_h50_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_70x70_h50"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.2668447672589814,
+      "volume_mm3": 6361.551868092571,
+      "bounds_mm": {
+        "min": [
+          -31.55,
+          -31.55,
+          2.4
+        ],
+        "max": [
+          31.55,
+          31.55,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        63.1,
+        63.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_70x70_h50_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_70x70_h50"
+    },
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.1461893352864533,
+      "volume_mm3": 187926.28556898766,
+      "bounds_mm": {
+        "min": [
+          -110.0,
+          -80.0,
+          0.0
+        ],
+        "max": [
+          110.0,
+          80.0,
+          60.0
+        ]
+      },
+      "dimensions_mm": [
+        220.0,
+        160.0,
+        60.0
+      ],
+      "ok": true,
+      "file": "stl/bac_220x160_h60_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_220x160_h60"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.26684476725897893,
+      "volume_mm3": 52191.95186809257,
+      "bounds_mm": {
+        "min": [
+          -106.55,
+          -76.55,
+          2.4
+        ],
+        "max": [
+          106.55,
+          76.55,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        213.1,
+        153.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_220x160_h60_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_220x160_h60"
+    },
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.14618933528645076,
+      "volume_mm3": 134883.08556898753,
+      "bounds_mm": {
+        "min": [
+          -70.0,
+          -80.0,
+          0.0
+        ],
+        "max": [
+          70.0,
+          80.0,
+          60.0
+        ]
+      },
+      "dimensions_mm": [
+        140.0,
+        160.0,
+        60.0
+      ],
+      "ok": true,
+      "file": "stl/bac_140x160_h60_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_140x160_h60"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.26684476725897893,
+      "volume_mm3": 32595.151868092573,
+      "bounds_mm": {
+        "min": [
+          -66.55,
+          -76.55,
+          2.4
+        ],
+        "max": [
+          66.55,
+          76.55,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        133.1,
+        153.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_140x160_h60_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_140x160_h60"
+    },
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.1461893352864533,
+      "volume_mm3": 108644.69030398752,
+      "bounds_mm": {
+        "min": [
+          -71.5,
+          -80.0,
+          0.0
+        ],
+        "max": [
+          71.5,
+          80.0,
+          40.0
+        ]
+      },
+      "dimensions_mm": [
+        143.0,
+        160.0,
+        40.0
+      ],
+      "ok": true,
+      "file": "stl/bac_143x160_h40_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_143x160_h40"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.26684476725897893,
+      "volume_mm3": 33330.03186809259,
+      "bounds_mm": {
+        "min": [
+          -68.05,
+          -76.55,
+          2.4
+        ],
+        "max": [
+          68.05,
+          76.55,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        136.1,
+        153.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_143x160_h40_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_143x160_h40"
+    },
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.1461893352864533,
+      "volume_mm3": 242306.5984664876,
+      "bounds_mm": {
+        "min": [
+          -110.0,
+          -80.5,
+          0.0
+        ],
+        "max": [
+          110.0,
+          80.5,
+          90.0
+        ]
+      },
+      "dimensions_mm": [
+        220.0,
+        161.0,
+        90.0
+      ],
+      "ok": true,
+      "file": "stl/bac_220x161_h90_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_220x161_h90"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.26684476725897893,
+      "volume_mm3": 52532.91186809259,
+      "bounds_mm": {
+        "min": [
+          -106.55,
+          -77.05,
+          2.4
+        ],
+        "max": [
+          106.55,
+          77.05,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        213.1,
+        154.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_220x161_h90_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_220x161_h90"
+    },
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.14618933528645076,
+      "volume_mm3": 163533.64083398742,
+      "bounds_mm": {
+        "min": [
+          -70.0,
+          -80.5,
+          0.0
+        ],
+        "max": [
+          70.0,
+          80.5,
+          80.0
+        ]
+      },
+      "dimensions_mm": [
+        140.0,
+        161.0,
+        80.0
+      ],
+      "ok": true,
+      "file": "stl/bac_140x161_h80_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_140x161_h80"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.26684476725897893,
+      "volume_mm3": 32808.11186809255,
+      "bounds_mm": {
+        "min": [
+          -66.55,
+          -77.05,
+          2.4
+        ],
+        "max": [
+          66.55,
+          77.05,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        133.1,
+        154.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_140x161_h80_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_140x161_h80"
+    },
+    {
+      "vertices": 314,
+      "triangles": 624,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.1461893352864533,
+      "volume_mm3": 137494.4455689874,
+      "bounds_mm": {
+        "min": [
+          -71.5,
+          -80.5,
+          0.0
+        ],
+        "max": [
+          71.5,
+          80.5,
+          60.0
+        ]
+      },
+      "dimensions_mm": [
+        143.0,
+        161.0,
+        60.0
+      ],
+      "ok": true,
+      "file": "stl/bac_143x161_h60_corps.stl",
+      "kind": "corps_rigide_v2",
+      "id": "bac_143x161_h60"
+    },
+    {
+      "vertices": 106,
+      "triangles": 208,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.26684476725897893,
+      "volume_mm3": 33547.791868092565,
+      "bounds_mm": {
+        "min": [
+          -68.05,
+          -77.05,
+          2.4
+        ],
+        "max": [
+          68.05,
+          77.05,
+          4.0
+        ]
+      },
+      "dimensions_mm": [
+        136.1,
+        154.1,
+        1.6
+      ],
+      "ok": true,
+      "file": "stl/bac_143x161_h60_fond_tpu.stl",
+      "kind": "fond_interieur_tpu_v2",
+      "id": "bac_143x161_h60"
+    }
+  ],
+  "assemblies": [
+    {
+      "id": "bac_220x140_h40",
+      "body_file": "stl/bac_220x140_h40_corps.stl",
+      "insert_file": "stl/bac_220x140_h40_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    },
+    {
+      "id": "bac_220x140_h60",
+      "body_file": "stl/bac_220x140_h60_corps.stl",
+      "insert_file": "stl/bac_220x140_h60_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    },
+    {
+      "id": "bac_220x140_h90",
+      "body_file": "stl/bac_220x140_h90_corps.stl",
+      "insert_file": "stl/bac_220x140_h90_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    },
+    {
+      "id": "bac_220x70_h40",
+      "body_file": "stl/bac_220x70_h40_corps.stl",
+      "insert_file": "stl/bac_220x70_h40_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    },
+    {
+      "id": "bac_220x70_h60",
+      "body_file": "stl/bac_220x70_h60_corps.stl",
+      "insert_file": "stl/bac_220x70_h60_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    },
+    {
+      "id": "bac_140x140_h40",
+      "body_file": "stl/bac_140x140_h40_corps.stl",
+      "insert_file": "stl/bac_140x140_h40_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    },
+    {
+      "id": "bac_140x140_h60",
+      "body_file": "stl/bac_140x140_h60_corps.stl",
+      "insert_file": "stl/bac_140x140_h60_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    },
+    {
+      "id": "bac_140x140_h80",
+      "body_file": "stl/bac_140x140_h80_corps.stl",
+      "insert_file": "stl/bac_140x140_h80_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    },
+    {
+      "id": "bac_120x140_h40",
+      "body_file": "stl/bac_120x140_h40_corps.stl",
+      "insert_file": "stl/bac_120x140_h40_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    },
+    {
+      "id": "bac_120x140_h60",
+      "body_file": "stl/bac_120x140_h60_corps.stl",
+      "insert_file": "stl/bac_120x140_h60_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    },
+    {
+      "id": "bac_120x70_h40",
+      "body_file": "stl/bac_120x70_h40_corps.stl",
+      "insert_file": "stl/bac_120x70_h40_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    },
+    {
+      "id": "bac_120x70_h60",
+      "body_file": "stl/bac_120x70_h60_corps.stl",
+      "insert_file": "stl/bac_120x70_h60_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    },
+    {
+      "id": "bac_70x70_h35",
+      "body_file": "stl/bac_70x70_h35_corps.stl",
+      "insert_file": "stl/bac_70x70_h35_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    },
+    {
+      "id": "bac_70x70_h50",
+      "body_file": "stl/bac_70x70_h50_corps.stl",
+      "insert_file": "stl/bac_70x70_h50_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    },
+    {
+      "id": "bac_220x160_h60",
+      "body_file": "stl/bac_220x160_h60_corps.stl",
+      "insert_file": "stl/bac_220x160_h60_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    },
+    {
+      "id": "bac_140x160_h60",
+      "body_file": "stl/bac_140x160_h60_corps.stl",
+      "insert_file": "stl/bac_140x160_h60_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    },
+    {
+      "id": "bac_143x160_h40",
+      "body_file": "stl/bac_143x160_h40_corps.stl",
+      "insert_file": "stl/bac_143x160_h40_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    },
+    {
+      "id": "bac_220x161_h90",
+      "body_file": "stl/bac_220x161_h90_corps.stl",
+      "insert_file": "stl/bac_220x161_h90_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    },
+    {
+      "id": "bac_140x161_h80",
+      "body_file": "stl/bac_140x161_h80_corps.stl",
+      "insert_file": "stl/bac_140x161_h80_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    },
+    {
+      "id": "bac_143x161_h60",
+      "body_file": "stl/bac_143x161_h60_corps.stl",
+      "insert_file": "stl/bac_143x161_h60_fond_tpu.stl",
+      "checks": {
+        "external_dimensions_unchanged": true,
+        "insert_bottom_at_pocket_bottom": true,
+        "insert_top_flush_with_finished_inner_floor": true,
+        "insert_fits_pocket_with_configured_clearance": true,
+        "insert_entirely_inside_external_body": true,
+        "rigid_floor_preserved_under_pocket": true,
+        "internal_floor_raised_by_tpu_thickness_only": true
+      },
+      "ok": true
+    }
+  ],
+  "all_meshes_ok": true
+}

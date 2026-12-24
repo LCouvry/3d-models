@@ -35,6 +35,11 @@
     "gauge_height": 3.0,
     "gauge_ring_width": 3.0
   },
+  "tpu": {
+    "layer_thickness": 1.6,
+    "pocket_ledge": 0.8,
+    "fit_clearance": 0.25
+  },
   "default_part": "bac_220x140_h60",
   "bins": [
     {"id": "bac_220x140_h40", "width": 220.0, "depth": 140.0, "height": 40.0, "suggested_use": "Câbles plats, cartes, divers bas"},

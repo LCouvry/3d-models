@@ -358,6 +358,15 @@ def generate_readme(config, bins, gauges, validation, layout=None):
             f"| `{bin_filename(item)}` | {number(item['width'])} × {number(item['depth'])} × {number(item['height'])} "
             f"| {item.get('suggested_use', 'Usage libre')} |"
         )
+    if config.get("tpu"):
+        lines.extend([
+            "",
+            "## Version 2 avec fond intérieur en TPU",
+            "",
+            f"Les {len(bins)} bacs sont aussi disponibles avec un insert TPU **uniquement dans le fond intérieur**, "
+            "sans gabarit, dans [`v2_tpu/README.md`](v2_tpu/README.md). Les surfaces extérieures restent rigides "
+            "et leurs dimensions sont inchangées.",
+        ])
     lines.extend([
         "",
         "Les usages sont seulement des suggestions. Les bacs de 120 × 140 mm ou plus grands conviennent aux cartes "

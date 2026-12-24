@@ -35,6 +35,10 @@ Vérifiez encore la fermeture avec les objets en place et tenez compte des arron
 | `stl/bacs/bac_140x161_h80.stl` | 140 × 161 × 80 | Divers A — agencement ajusté |
 | `stl/bacs/bac_143x161_h60.stl` | 143 × 161 × 60 | Divers B — agencement ajusté |
 
+## Version 2 avec fond intérieur en TPU
+
+Les 20 bacs sont aussi disponibles avec un insert TPU **uniquement dans le fond intérieur**, sans gabarit, dans [`v2_tpu/README.md`](v2_tpu/README.md). Les surfaces extérieures restent rigides et leurs dimensions sont inchangées.
+
 Les usages sont seulement des suggestions. Les bacs de 120 × 140 mm ou plus grands conviennent aux cartes standard couchées ; les plus petits formats sont plutôt destinés aux clés, piles et petits accessoires.
 
 ## Agencement recommandé

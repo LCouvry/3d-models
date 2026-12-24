@@ -1,0 +1,734 @@
+{
+  "version": "2-tpu",
+  "units": "mm",
+  "scope": "20 bacs avec fond intérieur TPU, aucun gabarit",
+  "drawer_measurement": {
+    "measured_inner_width": 510.0,
+    "measured_inner_depth": 325.0,
+    "measured_inner_height": 125.0
+  },
+  "tpu": {
+    "layer_thickness": 1.6,
+    "pocket_ledge": 0.8,
+    "fit_clearance": 0.25
+  },
+  "rigid_floor_under_pocket_mm": 2.4,
+  "layout": {
+    "gap": 2.0,
+    "column_widths": [
+      220.0,
+      140.0,
+      143.0
+    ],
+    "row_depths": [
+      160.0,
+      161.0
+    ],
+    "content_width": 507.0,
+    "content_depth": 323.0,
+    "global_margin_width": 3.0,
+    "global_margin_depth": 2.0,
+    "placements": [
+      {
+        "bin_id": "bac_220x160_h60",
+        "file": "stl/bac_220x160_h60_corps.stl",
+        "row": 0,
+        "column": 0,
+        "width": 220.0,
+        "depth": 160.0,
+        "height": 60.0,
+        "suggested_use": "Câbles USB — agencement ajusté",
+        "x": 1.5,
+        "y": 1.0,
+        "insert_file": "stl/bac_220x160_h60_fond_tpu.stl"
+      },
+      {
+        "bin_id": "bac_140x160_h60",
+        "file": "stl/bac_140x160_h60_corps.stl",
+        "row": 0,
+        "column": 1,
+        "width": 140.0,
+        "depth": 160.0,
+        "height": 60.0,
+        "suggested_use": "Piles — agencement ajusté",
+        "x": 223.5,
+        "y": 1.0,
+        "insert_file": "stl/bac_140x160_h60_fond_tpu.stl"
+      },
+      {
+        "bin_id": "bac_143x160_h40",
+        "file": "stl/bac_143x160_h40_corps.stl",
+        "row": 0,
+        "column": 2,
+        "width": 143.0,
+        "depth": 160.0,
+        "height": 40.0,
+        "suggested_use": "Cartes et clés — agencement ajusté",
+        "x": 365.5,
+        "y": 1.0,
+        "insert_file": "stl/bac_143x160_h40_fond_tpu.stl"
+      },
+      {
+        "bin_id": "bac_220x161_h90",
+        "file": "stl/bac_220x161_h90_corps.stl",
+        "row": 1,
+        "column": 0,
+        "width": 220.0,
+        "depth": 161.0,
+        "height": 90.0,
+        "suggested_use": "Chargeurs — agencement ajusté",
+        "x": 1.5,
+        "y": 163.0,
+        "insert_file": "stl/bac_220x161_h90_fond_tpu.stl"
+      },
+      {
+        "bin_id": "bac_140x161_h80",
+        "file": "stl/bac_140x161_h80_corps.stl",
+        "row": 1,
+        "column": 1,
+        "width": 140.0,
+        "depth": 161.0,
+        "height": 80.0,
+        "suggested_use": "Divers A — agencement ajusté",
+        "x": 223.5,
+        "y": 163.0,
+        "insert_file": "stl/bac_140x161_h80_fond_tpu.stl"
+      },
+      {
+        "bin_id": "bac_143x161_h60",
+        "file": "stl/bac_143x161_h60_corps.stl",
+        "row": 1,
+        "column": 2,
+        "width": 143.0,
+        "depth": 161.0,
+        "height": 60.0,
+        "suggested_use": "Divers B — agencement ajusté",
+        "x": 365.5,
+        "y": 163.0,
+        "insert_file": "stl/bac_143x161_h60_fond_tpu.stl"
+      }
+    ]
+  },
+  "bins": [
+    {
+      "id": "bac_220x140_h40",
+      "body_file": "stl/bac_220x140_h40_corps.stl",
+      "insert_file": "stl/bac_220x140_h40_fond_tpu.stl",
+      "external_dimensions_mm": [
+        220.0,
+        140.0,
+        40.0
+      ],
+      "suggested_use": "Câbles plats, cartes, divers bas",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 36.0,
+      "pocket": {
+        "width_mm": 213.6,
+        "depth_mm": 133.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 213.1,
+        "depth_mm": 133.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_220x140_h60",
+      "body_file": "stl/bac_220x140_h60_corps.stl",
+      "insert_file": "stl/bac_220x140_h60_fond_tpu.stl",
+      "external_dimensions_mm": [
+        220.0,
+        140.0,
+        60.0
+      ],
+      "suggested_use": "Câbles USB enroulés, accessoires",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 56.0,
+      "pocket": {
+        "width_mm": 213.6,
+        "depth_mm": 133.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 213.1,
+        "depth_mm": 133.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_220x140_h90",
+      "body_file": "stl/bac_220x140_h90_corps.stl",
+      "insert_file": "stl/bac_220x140_h90_fond_tpu.stl",
+      "external_dimensions_mm": [
+        220.0,
+        140.0,
+        90.0
+      ],
+      "suggested_use": "Chargeurs et blocs volumineux",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 86.0,
+      "pocket": {
+        "width_mm": 213.6,
+        "depth_mm": 133.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 213.1,
+        "depth_mm": 133.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_220x70_h40",
+      "body_file": "stl/bac_220x70_h40_corps.stl",
+      "insert_file": "stl/bac_220x70_h40_fond_tpu.stl",
+      "external_dimensions_mm": [
+        220.0,
+        70.0,
+        40.0
+      ],
+      "suggested_use": "Câbles à plat, télécommandes",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 36.0,
+      "pocket": {
+        "width_mm": 213.6,
+        "depth_mm": 63.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 213.1,
+        "depth_mm": 63.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_220x70_h60",
+      "body_file": "stl/bac_220x70_h60_corps.stl",
+      "insert_file": "stl/bac_220x70_h60_fond_tpu.stl",
+      "external_dimensions_mm": [
+        220.0,
+        70.0,
+        60.0
+      ],
+      "suggested_use": "Accessoires longs",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 56.0,
+      "pocket": {
+        "width_mm": 213.6,
+        "depth_mm": 63.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 213.1,
+        "depth_mm": 63.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_140x140_h40",
+      "body_file": "stl/bac_140x140_h40_corps.stl",
+      "insert_file": "stl/bac_140x140_h40_fond_tpu.stl",
+      "external_dimensions_mm": [
+        140.0,
+        140.0,
+        40.0
+      ],
+      "suggested_use": "Cartes et petits objets",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 36.0,
+      "pocket": {
+        "width_mm": 133.6,
+        "depth_mm": 133.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 133.1,
+        "depth_mm": 133.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_140x140_h60",
+      "body_file": "stl/bac_140x140_h60_corps.stl",
+      "insert_file": "stl/bac_140x140_h60_fond_tpu.stl",
+      "external_dimensions_mm": [
+        140.0,
+        140.0,
+        60.0
+      ],
+      "suggested_use": "Divers",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 56.0,
+      "pocket": {
+        "width_mm": 133.6,
+        "depth_mm": 133.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 133.1,
+        "depth_mm": 133.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_140x140_h80",
+      "body_file": "stl/bac_140x140_h80_corps.stl",
+      "insert_file": "stl/bac_140x140_h80_fond_tpu.stl",
+      "external_dimensions_mm": [
+        140.0,
+        140.0,
+        80.0
+      ],
+      "suggested_use": "Chargeurs compacts, objets hauts",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 76.0,
+      "pocket": {
+        "width_mm": 133.6,
+        "depth_mm": 133.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 133.1,
+        "depth_mm": 133.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_120x140_h40",
+      "body_file": "stl/bac_120x140_h40_corps.stl",
+      "insert_file": "stl/bac_120x140_h40_fond_tpu.stl",
+      "external_dimensions_mm": [
+        120.0,
+        140.0,
+        40.0
+      ],
+      "suggested_use": "Cartes à plat, clés",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 36.0,
+      "pocket": {
+        "width_mm": 113.60000000000001,
+        "depth_mm": 133.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 113.10000000000001,
+        "depth_mm": 133.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_120x140_h60",
+      "body_file": "stl/bac_120x140_h60_corps.stl",
+      "insert_file": "stl/bac_120x140_h60_fond_tpu.stl",
+      "external_dimensions_mm": [
+        120.0,
+        140.0,
+        60.0
+      ],
+      "suggested_use": "Piles et petits accessoires",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 56.0,
+      "pocket": {
+        "width_mm": 113.60000000000001,
+        "depth_mm": 133.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 113.10000000000001,
+        "depth_mm": 133.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_120x70_h40",
+      "body_file": "stl/bac_120x70_h40_corps.stl",
+      "insert_file": "stl/bac_120x70_h40_fond_tpu.stl",
+      "external_dimensions_mm": [
+        120.0,
+        70.0,
+        40.0
+      ],
+      "suggested_use": "Piles AA/AAA couchées, clés",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 36.0,
+      "pocket": {
+        "width_mm": 113.60000000000001,
+        "depth_mm": 63.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 113.10000000000001,
+        "depth_mm": 63.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_120x70_h60",
+      "body_file": "stl/bac_120x70_h60_corps.stl",
+      "insert_file": "stl/bac_120x70_h60_fond_tpu.stl",
+      "external_dimensions_mm": [
+        120.0,
+        70.0,
+        60.0
+      ],
+      "suggested_use": "Petits chargeurs, divers",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 56.0,
+      "pocket": {
+        "width_mm": 113.60000000000001,
+        "depth_mm": 63.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 113.10000000000001,
+        "depth_mm": 63.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_70x70_h35",
+      "body_file": "stl/bac_70x70_h35_corps.stl",
+      "insert_file": "stl/bac_70x70_h35_fond_tpu.stl",
+      "external_dimensions_mm": [
+        70.0,
+        70.0,
+        35.0
+      ],
+      "suggested_use": "Piles bouton, petits objets",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 31.0,
+      "pocket": {
+        "width_mm": 63.6,
+        "depth_mm": 63.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 63.1,
+        "depth_mm": 63.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_70x70_h50",
+      "body_file": "stl/bac_70x70_h50_corps.stl",
+      "insert_file": "stl/bac_70x70_h50_fond_tpu.stl",
+      "external_dimensions_mm": [
+        70.0,
+        70.0,
+        50.0
+      ],
+      "suggested_use": "Clés, adaptateurs, vrac",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 46.0,
+      "pocket": {
+        "width_mm": 63.6,
+        "depth_mm": 63.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 63.1,
+        "depth_mm": 63.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_220x160_h60",
+      "body_file": "stl/bac_220x160_h60_corps.stl",
+      "insert_file": "stl/bac_220x160_h60_fond_tpu.stl",
+      "external_dimensions_mm": [
+        220.0,
+        160.0,
+        60.0
+      ],
+      "suggested_use": "Câbles USB — agencement ajusté",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 56.0,
+      "pocket": {
+        "width_mm": 213.6,
+        "depth_mm": 153.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 213.1,
+        "depth_mm": 153.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_140x160_h60",
+      "body_file": "stl/bac_140x160_h60_corps.stl",
+      "insert_file": "stl/bac_140x160_h60_fond_tpu.stl",
+      "external_dimensions_mm": [
+        140.0,
+        160.0,
+        60.0
+      ],
+      "suggested_use": "Piles — agencement ajusté",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 56.0,
+      "pocket": {
+        "width_mm": 133.6,
+        "depth_mm": 153.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 133.1,
+        "depth_mm": 153.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_143x160_h40",
+      "body_file": "stl/bac_143x160_h40_corps.stl",
+      "insert_file": "stl/bac_143x160_h40_fond_tpu.stl",
+      "external_dimensions_mm": [
+        143.0,
+        160.0,
+        40.0
+      ],
+      "suggested_use": "Cartes et clés — agencement ajusté",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 36.0,
+      "pocket": {
+        "width_mm": 136.6,
+        "depth_mm": 153.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 136.1,
+        "depth_mm": 153.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_220x161_h90",
+      "body_file": "stl/bac_220x161_h90_corps.stl",
+      "insert_file": "stl/bac_220x161_h90_fond_tpu.stl",
+      "external_dimensions_mm": [
+        220.0,
+        161.0,
+        90.0
+      ],
+      "suggested_use": "Chargeurs — agencement ajusté",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 86.0,
+      "pocket": {
+        "width_mm": 213.6,
+        "depth_mm": 154.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 213.1,
+        "depth_mm": 154.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_140x161_h80",
+      "body_file": "stl/bac_140x161_h80_corps.stl",
+      "insert_file": "stl/bac_140x161_h80_fond_tpu.stl",
+      "external_dimensions_mm": [
+        140.0,
+        161.0,
+        80.0
+      ],
+      "suggested_use": "Divers A — agencement ajusté",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 76.0,
+      "pocket": {
+        "width_mm": 133.6,
+        "depth_mm": 154.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 133.1,
+        "depth_mm": 154.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    },
+    {
+      "id": "bac_143x161_h60",
+      "body_file": "stl/bac_143x161_h60_corps.stl",
+      "insert_file": "stl/bac_143x161_h60_fond_tpu.stl",
+      "external_dimensions_mm": [
+        143.0,
+        161.0,
+        60.0
+      ],
+      "suggested_use": "Divers B — agencement ajusté",
+      "rigid_floor_under_pocket_mm": 2.4,
+      "tpu_layer_thickness_mm": 1.6,
+      "finished_inner_floor_z_mm": 4.0,
+      "usable_internal_height_mm": 56.0,
+      "pocket": {
+        "width_mm": 136.6,
+        "depth_mm": 154.6,
+        "corner_radius_mm": 2.8,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "ledge_per_side_mm": 0.8
+      },
+      "insert": {
+        "width_mm": 136.1,
+        "depth_mm": 154.1,
+        "corner_radius_mm": 2.55,
+        "bottom_z_mm": 2.4,
+        "top_z_mm": 4.0,
+        "fit_clearance_per_side_mm": 0.25
+      }
+    }
+  ]
+}

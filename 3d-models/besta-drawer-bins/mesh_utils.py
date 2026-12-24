@@ -90,6 +90,74 @@ def make_cup(width, depth, height, wall, floor, radius, segments):
     return mesh
 
 
+def make_cup_with_bottom_pocket(width, depth, height, wall, floor, pocket_depth, pocket_ledge, radius, segments):
+    total_floor = floor + pocket_depth
+    inner_width = width - 2 * wall
+    inner_depth = depth - 2 * wall
+    pocket_width = inner_width - 2 * pocket_ledge
+    pocket_depth_xy = inner_depth - 2 * pocket_ledge
+    if min(inner_width, inner_depth, pocket_width, pocket_depth_xy, floor, pocket_depth, height - total_floor) <= 0:
+        raise ValueError("Dimensions de bac avec logement TPU invalides")
+    mesh = Mesh()
+    outer = rounded_rectangle(width, depth, radius, segments)
+    inner = rounded_rectangle(
+        inner_width,
+        inner_depth,
+        max(0.5, radius - wall),
+        segments,
+    )
+    pocket = rounded_rectangle(
+        pocket_width,
+        pocket_depth_xy,
+        max(0.5, radius - wall - pocket_ledge),
+        segments,
+    )
+    outer_bottom = add_ring(mesh, outer, 0.0)
+    outer_top = add_ring(mesh, outer, height)
+    inner_floor = add_ring(mesh, inner, total_floor)
+    inner_top = add_ring(mesh, inner, height)
+    pocket_bottom = add_ring(mesh, pocket, floor)
+    pocket_top = add_ring(mesh, pocket, total_floor)
+    outer_center = mesh.vertex((0.0, 0.0, 0.0))
+    pocket_center = mesh.vertex((0.0, 0.0, floor))
+    count = len(outer)
+    for index in range(count):
+        following = (index + 1) % count
+        mesh.triangle(outer_center, outer_bottom[following], outer_bottom[index])
+        mesh.quad(
+            outer_bottom[index],
+            outer_bottom[following],
+            outer_top[following],
+            outer_top[index],
+        )
+        mesh.quad(
+            outer_top[index],
+            outer_top[following],
+            inner_top[following],
+            inner_top[index],
+        )
+        mesh.quad(
+            inner_floor[index],
+            inner_top[index],
+            inner_top[following],
+            inner_floor[following],
+        )
+        mesh.quad(
+            inner_floor[index],
+            inner_floor[following],
+            pocket_top[following],
+            pocket_top[index],
+        )
+        mesh.quad(
+            pocket_bottom[index],
+            pocket_top[index],
+            pocket_top[following],
+            pocket_bottom[following],
+        )
+        mesh.triangle(pocket_center, pocket_bottom[index], pocket_bottom[following])
+    return mesh
+
+
 def make_ring(width, depth, height, ring_width, radius, segments):
     if min(width - 2 * ring_width, depth - 2 * ring_width) <= 0:
         raise ValueError("Dimensions de gabarit invalides")
@@ -135,13 +203,13 @@ def make_ring(width, depth, height, ring_width, radius, segments):
     return mesh
 
 
-def make_prism(width, depth, height, radius, segments):
+def make_prism(width, depth, height, radius, segments, z0=0.0):
     mesh = Mesh()
     points = rounded_rectangle(width, depth, radius, segments)
-    bottom = add_ring(mesh, points, 0.0)
-    top = add_ring(mesh, points, height)
-    bottom_center = mesh.vertex((0.0, 0.0, 0.0))
-    top_center = mesh.vertex((0.0, 0.0, height))
+    bottom = add_ring(mesh, points, z0)
+    top = add_ring(mesh, points, z0 + height)
+    bottom_center = mesh.vertex((0.0, 0.0, z0))
+    top_center = mesh.vertex((0.0, 0.0, z0 + height))
     count = len(points)
     for index in range(count):
         following = (index + 1) % count
