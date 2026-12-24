@@ -4,11 +4,11 @@
 
 Cette bibliothèque contient des **bacs autonomes à composer librement**. Il n’y a ni plateau commun, ni grille fixe, ni cloison obligatoire : imprimez seulement les références dont vous avez besoin et juxtaposez-les pour créer vos propres zones de rangement.
 
-## Cotes à valider
+## Cotes mesurées
 
-Les dimensions IKEA de 600 × 400 × 150 mm sont externes. Les fichiers utilisent une **hypothèse de travail** de **500 × 310 × 110 mm** pour l’intérieur utile (largeur × profondeur × hauteur). Ce n’est pas une cote garantie pour votre tiroir.
+Les dimensions IKEA de 600 × 400 × 150 mm sont externes. La configuration utilise les **dimensions intérieures mesurées** de **510 × 325 × 125 mm** (largeur × profondeur × hauteur).
 
-Mesurez l’intérieur réel en haut et en bas, puis vérifiez la fermeture avec les objets en place. Les contrôles du générateur portent sur chaque pièce séparément, pas sur une combinaison imposée.
+Vérifiez encore la fermeture avec les objets en place et tenez compte des arrondis, vis et passages de câbles. Les contrôles du générateur portent sur chaque pièce séparément, pas sur une combinaison imposée.
 
 ## Catalogue de bacs
 
@@ -35,7 +35,7 @@ Les usages sont seulement des suggestions. Les bacs de 120 × 140 mm ou plus gra
 
 Laissez de préférence **5 mm** entre les bacs et les parois, et **4 mm** entre deux bacs. Pour une rangée, additionnez les largeurs, les espaces intermédiaires et les deux marges. Pour la profondeur, additionnez les profondeurs des rangées et les espaces, en tenant compte des obstacles réels.
 
-Avec l’hypothèse de 500 × 310 mm, **un exemple parmi d’autres** est une rangée de bacs de 220, 140 et 120 mm de large : 480 + 2 × 4 + 2 × 5 = **498 mm**. Deux rangées de 140 mm de profondeur avec 4 mm d’intervalle et 5 mm de marge occupent **294 mm**. Vous pouvez remplacer une rangée par des bacs de 70 mm de profondeur ou laisser un espace libre ; ce calcul n’est pas un plan imposé.
+Avec les cotes mesurées de **510 × 325 × 125 mm**, **un exemple parmi d’autres** est une rangée de bacs de 220, 140 et 120 mm de large : 480 + 2 × 4 + 2 × 5 = **498 mm**. Deux rangées de 140 mm de profondeur avec 4 mm d’intervalle et 5 mm de marge occupent **294 mm**. Il reste ainsi **12 mm** en largeur, **31 mm** en profondeur et **35 mm** au-dessus du bac le plus haut (90 mm). Vous pouvez remplacer une rangée par des bacs de 70 mm de profondeur ou laisser un espace libre ; ce calcul n’est pas un plan imposé.
 
 Utilisez des patins antidérapants ou du velcro sous les bacs si le tiroir coulisse brutalement. Ne coincez pas les câbles sous les bacs et vérifiez que les chargeurs ne dépassent pas la hauteur utile.
 

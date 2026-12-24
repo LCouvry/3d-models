@@ -47,10 +47,10 @@ def validate_config(config):
         if height > printer["build_volume_z"]:
             raise ValueError(f"{identifier} dépasse la hauteur d'impression")
         edge = composition["edge_clearance"]
-        if width + 2 * edge > drawer["assumed_inner_width"] or depth + 2 * edge > drawer["assumed_inner_depth"]:
-            raise ValueError(f"{identifier} ne rentre pas dans l'hypothèse de tiroir")
-        if height > drawer["assumed_inner_height"]:
-            raise ValueError(f"{identifier} dépasse la hauteur utile supposée")
+        if width + 2 * edge > drawer["measured_inner_width"] or depth + 2 * edge > drawer["measured_inner_depth"]:
+            raise ValueError(f"{identifier} ne rentre pas dans les dimensions mesurées du tiroir")
+        if height > drawer["measured_inner_height"]:
+            raise ValueError(f"{identifier} dépasse la hauteur utile mesurée")
         footprints.add((width, depth))
     default_part = config.get("default_part", bins[0]["id"])
     if default_part not in identifiers:
@@ -173,6 +173,16 @@ def generate_readme(config, bins, gauges, validation):
     printer = config["printer"]
     composition = config["composition"]
     geometry = config["geometry"]
+    measured_width = drawer["measured_inner_width"]
+    measured_depth = drawer["measured_inner_depth"]
+    measured_height = drawer["measured_inner_height"]
+    edge_clearance = composition["edge_clearance"]
+    bin_gap = composition["between_bins"]
+    example_widths = [220, 140, 120]
+    example_row_depth = 140
+    example_width = sum(example_widths) + (len(example_widths) - 1) * bin_gap + 2 * edge_clearance
+    example_total_depth = 2 * example_row_depth + bin_gap + 2 * edge_clearance
+    highest_bin = max(item["height"] for item in bins)
     lines = [
         "# Bacs indépendants pour tiroir IKEA BESTÅ 60 × 15 × 40 cm",
         "",
@@ -182,13 +192,13 @@ def generate_readme(config, bins, gauges, validation):
         "ni grille fixe, ni cloison obligatoire : imprimez seulement les références dont vous avez besoin et "
         "juxtaposez-les pour créer vos propres zones de rangement.",
         "",
-        "## Cotes à valider",
+        "## Cotes mesurées",
         "",
-        "Les dimensions IKEA de 600 × 400 × 150 mm sont externes. Les fichiers utilisent une **hypothèse de travail** "
-        f"de **{number(drawer['assumed_inner_width'])} × {number(drawer['assumed_inner_depth'])} × {number(drawer['assumed_inner_height'])} mm** "
-        "pour l’intérieur utile (largeur × profondeur × hauteur). Ce n’est pas une cote garantie pour votre tiroir.",
+        "Les dimensions IKEA de 600 × 400 × 150 mm sont externes. La configuration utilise les **dimensions intérieures mesurées** "
+        f"de **{number(drawer['measured_inner_width'])} × {number(drawer['measured_inner_depth'])} × {number(drawer['measured_inner_height'])} mm** "
+        "(largeur × profondeur × hauteur).",
         "",
-        "Mesurez l’intérieur réel en haut et en bas, puis vérifiez la fermeture avec les objets en place. "
+        "Vérifiez encore la fermeture avec les objets en place et tenez compte des arrondis, vis et passages de câbles. "
         "Les contrôles du générateur portent sur chaque pièce séparément, pas sur une combinaison imposée.",
         "",
         "## Catalogue de bacs",
@@ -213,10 +223,14 @@ def generate_readme(config, bins, gauges, validation):
         "les espaces intermédiaires et les deux marges. Pour la profondeur, additionnez les profondeurs des rangées "
         "et les espaces, en tenant compte des obstacles réels.",
         "",
-        "Avec l’hypothèse de 500 × 310 mm, **un exemple parmi d’autres** est une rangée de bacs de 220, 140 et 120 mm "
-        "de large : 480 + 2 × 4 + 2 × 5 = **498 mm**. Deux rangées de 140 mm de profondeur avec 4 mm d’intervalle "
-        "et 5 mm de marge occupent **294 mm**. Vous pouvez remplacer une rangée par des bacs de 70 mm de profondeur "
-        "ou laisser un espace libre ; ce calcul n’est pas un plan imposé.",
+        f"Avec les cotes mesurées de **{number(measured_width)} × {number(measured_depth)} × {number(measured_height)} mm**, "
+        f"**un exemple parmi d’autres** est une rangée de bacs de {number(example_widths[0])}, {number(example_widths[1])} et {number(example_widths[2])} mm "
+        f"de large : {number(sum(example_widths))} + 2 × {number(bin_gap)} + 2 × {number(edge_clearance)} = **{number(example_width)} mm**. "
+        f"Deux rangées de {number(example_row_depth)} mm de profondeur avec {number(bin_gap)} mm d’intervalle "
+        f"et {number(edge_clearance)} mm de marge occupent **{number(example_total_depth)} mm**. Il reste ainsi "
+        f"**{number(measured_width - example_width)} mm** en largeur, **{number(measured_depth - example_total_depth)} mm** en profondeur "
+        f"et **{number(measured_height - highest_bin)} mm** au-dessus du bac le plus haut ({number(highest_bin)} mm). "
+        "Vous pouvez remplacer une rangée par des bacs de 70 mm de profondeur ou laisser un espace libre ; ce calcul n’est pas un plan imposé.",
         "",
         "Utilisez des patins antidérapants ou du velcro sous les bacs si le tiroir coulisse brutalement. "
         "Ne coincez pas les câbles sous les bacs et vérifiez que les chargeurs ne dépassent pas la hauteur utile.",
@@ -279,13 +293,13 @@ def main():
     segments = int(geometry["corner_segments"])
     validation = {
         "units": "mm",
-        "drawer_assumption": config["drawer"],
+        "drawer_measurement": config["drawer"],
         "printer": config["printer"],
         "composition_clearance": config["composition"],
         "files": [],
     }
     catalog = {
-        "drawer_assumption": config["drawer"],
+        "drawer_measurement": config["drawer"],
         "composition_clearance": config["composition"],
         "bins": [],
         "gauges": [],

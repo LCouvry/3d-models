@@ -1,8 +1,8 @@
 {
   "drawer": {
-    "assumed_inner_width": 500.0,
-    "assumed_inner_depth": 310.0,
-    "assumed_inner_height": 110.0
+    "measured_inner_width": 510.0,
+    "measured_inner_depth": 325.0,
+    "measured_inner_height": 125.0
   },
   "printer": {
     "build_volume_x": 270.0,
