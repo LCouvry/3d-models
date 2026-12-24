@@ -1,0 +1,640 @@
+{
+  "units": "mm",
+  "drawer_assumption": {
+    "assumed_inner_width": 500.0,
+    "assumed_inner_depth": 310.0,
+    "assumed_inner_height": 110.0
+  },
+  "printer": {
+    "build_volume_x": 270.0,
+    "build_volume_y": 270.0,
+    "build_volume_z": 270.0,
+    "brim": 5.0
+  },
+  "composition_clearance": {
+    "edge_clearance": 5.0,
+    "between_bins": 4.0
+  },
+  "files": [
+    {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5638731503906116,
+      "volume_mm3": 137200.1478103879,
+      "bounds_mm": {
+        "min": [
+          -110.0,
+          -70.0,
+          0.0
+        ],
+        "max": [
+          110.0,
+          70.0,
+          40.0
+        ]
+      },
+      "dimensions_mm": [
+        220.0,
+        140.0,
+        40.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_220x140_h40.stl",
+      "kind": "bac",
+      "id": "bac_220x140_h40"
+    },
+    {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5638731503906116,
+      "volume_mm3": 170899.66307538762,
+      "bounds_mm": {
+        "min": [
+          -110.0,
+          -70.0,
+          0.0
+        ],
+        "max": [
+          110.0,
+          70.0,
+          60.0
+        ]
+      },
+      "dimensions_mm": [
+        220.0,
+        140.0,
+        60.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_220x140_h60.stl",
+      "kind": "bac",
+      "id": "bac_220x140_h60"
+    },
+    {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5638731503906116,
+      "volume_mm3": 221448.9359728877,
+      "bounds_mm": {
+        "min": [
+          -110.0,
+          -70.0,
+          0.0
+        ],
+        "max": [
+          110.0,
+          70.0,
+          90.0
+        ]
+      },
+      "dimensions_mm": [
+        220.0,
+        140.0,
+        90.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_220x140_h90.stl",
+      "kind": "bac",
+      "id": "bac_220x140_h90"
+    },
+    {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5638731503906143,
+      "volume_mm3": 87606.54781038756,
+      "bounds_mm": {
+        "min": [
+          -110.0,
+          -35.0,
+          0.0
+        ],
+        "max": [
+          110.0,
+          35.0,
+          40.0
+        ]
+      },
+      "dimensions_mm": [
+        220.0,
+        70.0,
+        40.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_220x70_h40.stl",
+      "kind": "bac",
+      "id": "bac_220x70_h40"
+    },
+    {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5638731503906143,
+      "volume_mm3": 114586.06307538733,
+      "bounds_mm": {
+        "min": [
+          -110.0,
+          -35.0,
+          0.0
+        ],
+        "max": [
+          110.0,
+          35.0,
+          60.0
+        ]
+      },
+      "dimensions_mm": [
+        220.0,
+        70.0,
+        60.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_220x70_h60.stl",
+      "kind": "bac",
+      "id": "bac_220x70_h60"
+    },
+    {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.563873150390619,
+      "volume_mm3": 95881.74781038766,
+      "bounds_mm": {
+        "min": [
+          -70.0,
+          -70.0,
+          0.0
+        ],
+        "max": [
+          70.0,
+          70.0,
+          40.0
+        ]
+      },
+      "dimensions_mm": [
+        140.0,
+        140.0,
+        40.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_140x140_h40.stl",
+      "kind": "bac",
+      "id": "bac_140x140_h40"
+    },
+    {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.563873150390619,
+      "volume_mm3": 121901.26307538759,
+      "bounds_mm": {
+        "min": [
+          -70.0,
+          -70.0,
+          0.0
+        ],
+        "max": [
+          70.0,
+          70.0,
+          60.0
+        ]
+      },
+      "dimensions_mm": [
+        140.0,
+        140.0,
+        60.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_140x140_h60.stl",
+      "kind": "bac",
+      "id": "bac_140x140_h60"
+    },
+    {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.563873150390619,
+      "volume_mm3": 147920.77834038815,
+      "bounds_mm": {
+        "min": [
+          -70.0,
+          -70.0,
+          0.0
+        ],
+        "max": [
+          70.0,
+          70.0,
+          80.0
+        ]
+      },
+      "dimensions_mm": [
+        140.0,
+        140.0,
+        80.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_140x140_h80.stl",
+      "kind": "bac",
+      "id": "bac_140x140_h80"
+    },
+    {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5638731503906128,
+      "volume_mm3": 85552.14781038748,
+      "bounds_mm": {
+        "min": [
+          -60.0,
+          -70.0,
+          0.0
+        ],
+        "max": [
+          60.0,
+          70.0,
+          40.0
+        ]
+      },
+      "dimensions_mm": [
+        120.0,
+        140.0,
+        40.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_120x140_h40.stl",
+      "kind": "bac",
+      "id": "bac_120x140_h40"
+    },
+    {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5638731503906128,
+      "volume_mm3": 109651.66307538743,
+      "bounds_mm": {
+        "min": [
+          -60.0,
+          -70.0,
+          0.0
+        ],
+        "max": [
+          60.0,
+          70.0,
+          60.0
+        ]
+      },
+      "dimensions_mm": [
+        120.0,
+        140.0,
+        60.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_120x140_h60.stl",
+      "kind": "bac",
+      "id": "bac_120x140_h60"
+    },
+    {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5638731503906165,
+      "volume_mm3": 52758.547810387514,
+      "bounds_mm": {
+        "min": [
+          -60.0,
+          -35.0,
+          0.0
+        ],
+        "max": [
+          60.0,
+          35.0,
+          40.0
+        ]
+      },
+      "dimensions_mm": [
+        120.0,
+        70.0,
+        40.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_120x70_h40.stl",
+      "kind": "bac",
+      "id": "bac_120x70_h40"
+    },
+    {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5638731503906165,
+      "volume_mm3": 70138.06307538749,
+      "bounds_mm": {
+        "min": [
+          -60.0,
+          -35.0,
+          0.0
+        ],
+        "max": [
+          60.0,
+          35.0,
+          60.0
+        ]
+      },
+      "dimensions_mm": [
+        120.0,
+        70.0,
+        60.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_120x70_h60.stl",
+      "kind": "bac",
+      "id": "bac_120x70_h60"
+    },
+    {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5638731503906184,
+      "volume_mm3": 32189.668994137464,
+      "bounds_mm": {
+        "min": [
+          -35.0,
+          -35.0,
+          0.0
+        ],
+        "max": [
+          35.0,
+          35.0,
+          35.0
+        ]
+      },
+      "dimensions_mm": [
+        70.0,
+        70.0,
+        35.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_70x70_h35.stl",
+      "kind": "bac",
+      "id": "bac_70x70_h35"
+    },
+    {
+      "vertices": 210,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5638731503906184,
+      "volume_mm3": 41624.305442887446,
+      "bounds_mm": {
+        "min": [
+          -35.0,
+          -35.0,
+          0.0
+        ],
+        "max": [
+          35.0,
+          35.0,
+          50.0
+        ]
+      },
+      "dimensions_mm": [
+        70.0,
+        70.0,
+        50.0
+      ],
+      "ok": true,
+      "file": "stl/bacs/bac_70x70_h50.stl",
+      "kind": "bac",
+      "id": "bac_70x70_h50"
+    },
+    {
+      "vertices": 208,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5873678649902145,
+      "volume_mm3": 6301.74291767578,
+      "bounds_mm": {
+        "min": [
+          -110.0,
+          -70.0,
+          0.0
+        ],
+        "max": [
+          110.0,
+          70.0,
+          3.0
+        ]
+      },
+      "dimensions_mm": [
+        220.0,
+        140.0,
+        3.0
+      ],
+      "ok": true,
+      "file": "stl/gabarits/gabarit_220x140.stl",
+      "kind": "gabarit",
+      "id": "gabarit_220x140"
+    },
+    {
+      "vertices": 208,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5873678649902194,
+      "volume_mm3": 5041.742917675778,
+      "bounds_mm": {
+        "min": [
+          -110.0,
+          -35.0,
+          0.0
+        ],
+        "max": [
+          110.0,
+          35.0,
+          3.0
+        ]
+      },
+      "dimensions_mm": [
+        220.0,
+        70.0,
+        3.0
+      ],
+      "ok": true,
+      "file": "stl/gabarits/gabarit_220x70.stl",
+      "kind": "gabarit",
+      "id": "gabarit_220x70"
+    },
+    {
+      "vertices": 208,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5873678649902145,
+      "volume_mm3": 4861.742917675787,
+      "bounds_mm": {
+        "min": [
+          -70.0,
+          -70.0,
+          0.0
+        ],
+        "max": [
+          70.0,
+          70.0,
+          3.0
+        ]
+      },
+      "dimensions_mm": [
+        140.0,
+        140.0,
+        3.0
+      ],
+      "ok": true,
+      "file": "stl/gabarits/gabarit_140x140.stl",
+      "kind": "gabarit",
+      "id": "gabarit_140x140"
+    },
+    {
+      "vertices": 208,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5873678649902225,
+      "volume_mm3": 4501.742917675778,
+      "bounds_mm": {
+        "min": [
+          -60.0,
+          -70.0,
+          0.0
+        ],
+        "max": [
+          60.0,
+          70.0,
+          3.0
+        ]
+      },
+      "dimensions_mm": [
+        120.0,
+        140.0,
+        3.0
+      ],
+      "ok": true,
+      "file": "stl/gabarits/gabarit_120x140.stl",
+      "kind": "gabarit",
+      "id": "gabarit_120x140"
+    },
+    {
+      "vertices": 208,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5873678649902274,
+      "volume_mm3": 3241.7429176757832,
+      "bounds_mm": {
+        "min": [
+          -60.0,
+          -35.0,
+          0.0
+        ],
+        "max": [
+          60.0,
+          35.0,
+          3.0
+        ]
+      },
+      "dimensions_mm": [
+        120.0,
+        70.0,
+        3.0
+      ],
+      "ok": true,
+      "file": "stl/gabarits/gabarit_120x70.stl",
+      "kind": "gabarit",
+      "id": "gabarit_120x70"
+    },
+    {
+      "vertices": 208,
+      "triangles": 416,
+      "watertight": true,
+      "consistent_orientation": true,
+      "connected_components": 1,
+      "positive_volume": true,
+      "minimum_triangle_area_mm2": 0.5873678649902274,
+      "volume_mm3": 2341.7429176757805,
+      "bounds_mm": {
+        "min": [
+          -35.0,
+          -35.0,
+          0.0
+        ],
+        "max": [
+          35.0,
+          35.0,
+          3.0
+        ]
+      },
+      "dimensions_mm": [
+        70.0,
+        70.0,
+        3.0
+      ],
+      "ok": true,
+      "file": "stl/gabarits/gabarit_70x70.stl",
+      "kind": "gabarit",
+      "id": "gabarit_70x70"
+    }
+  ]
+}

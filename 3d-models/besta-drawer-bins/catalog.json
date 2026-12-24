@@ -1,0 +1,175 @@
+{
+  "drawer_assumption": {
+    "assumed_inner_width": 500.0,
+    "assumed_inner_depth": 310.0,
+    "assumed_inner_height": 110.0
+  },
+  "composition_clearance": {
+    "edge_clearance": 5.0,
+    "between_bins": 4.0
+  },
+  "bins": [
+    {
+      "id": "bac_220x140_h40",
+      "file": "stl/bacs/bac_220x140_h40.stl",
+      "width": 220.0,
+      "depth": 140.0,
+      "height": 40.0,
+      "suggested_use": "Câbles plats, cartes, divers bas"
+    },
+    {
+      "id": "bac_220x140_h60",
+      "file": "stl/bacs/bac_220x140_h60.stl",
+      "width": 220.0,
+      "depth": 140.0,
+      "height": 60.0,
+      "suggested_use": "Câbles USB enroulés, accessoires"
+    },
+    {
+      "id": "bac_220x140_h90",
+      "file": "stl/bacs/bac_220x140_h90.stl",
+      "width": 220.0,
+      "depth": 140.0,
+      "height": 90.0,
+      "suggested_use": "Chargeurs et blocs volumineux"
+    },
+    {
+      "id": "bac_220x70_h40",
+      "file": "stl/bacs/bac_220x70_h40.stl",
+      "width": 220.0,
+      "depth": 70.0,
+      "height": 40.0,
+      "suggested_use": "Câbles à plat, télécommandes"
+    },
+    {
+      "id": "bac_220x70_h60",
+      "file": "stl/bacs/bac_220x70_h60.stl",
+      "width": 220.0,
+      "depth": 70.0,
+      "height": 60.0,
+      "suggested_use": "Accessoires longs"
+    },
+    {
+      "id": "bac_140x140_h40",
+      "file": "stl/bacs/bac_140x140_h40.stl",
+      "width": 140.0,
+      "depth": 140.0,
+      "height": 40.0,
+      "suggested_use": "Cartes et petits objets"
+    },
+    {
+      "id": "bac_140x140_h60",
+      "file": "stl/bacs/bac_140x140_h60.stl",
+      "width": 140.0,
+      "depth": 140.0,
+      "height": 60.0,
+      "suggested_use": "Divers"
+    },
+    {
+      "id": "bac_140x140_h80",
+      "file": "stl/bacs/bac_140x140_h80.stl",
+      "width": 140.0,
+      "depth": 140.0,
+      "height": 80.0,
+      "suggested_use": "Chargeurs compacts, objets hauts"
+    },
+    {
+      "id": "bac_120x140_h40",
+      "file": "stl/bacs/bac_120x140_h40.stl",
+      "width": 120.0,
+      "depth": 140.0,
+      "height": 40.0,
+      "suggested_use": "Cartes à plat, clés"
+    },
+    {
+      "id": "bac_120x140_h60",
+      "file": "stl/bacs/bac_120x140_h60.stl",
+      "width": 120.0,
+      "depth": 140.0,
+      "height": 60.0,
+      "suggested_use": "Piles et petits accessoires"
+    },
+    {
+      "id": "bac_120x70_h40",
+      "file": "stl/bacs/bac_120x70_h40.stl",
+      "width": 120.0,
+      "depth": 70.0,
+      "height": 40.0,
+      "suggested_use": "Piles AA/AAA couchées, clés"
+    },
+    {
+      "id": "bac_120x70_h60",
+      "file": "stl/bacs/bac_120x70_h60.stl",
+      "width": 120.0,
+      "depth": 70.0,
+      "height": 60.0,
+      "suggested_use": "Petits chargeurs, divers"
+    },
+    {
+      "id": "bac_70x70_h35",
+      "file": "stl/bacs/bac_70x70_h35.stl",
+      "width": 70.0,
+      "depth": 70.0,
+      "height": 35.0,
+      "suggested_use": "Piles bouton, petits objets"
+    },
+    {
+      "id": "bac_70x70_h50",
+      "file": "stl/bacs/bac_70x70_h50.stl",
+      "width": 70.0,
+      "depth": 70.0,
+      "height": 50.0,
+      "suggested_use": "Clés, adaptateurs, vrac"
+    }
+  ],
+  "gauges": [
+    {
+      "id": "gabarit_220x140",
+      "width": 220.0,
+      "depth": 140.0,
+      "height": 3.0,
+      "ring_width": 3.0,
+      "file": "stl/gabarits/gabarit_220x140.stl"
+    },
+    {
+      "id": "gabarit_220x70",
+      "width": 220.0,
+      "depth": 70.0,
+      "height": 3.0,
+      "ring_width": 3.0,
+      "file": "stl/gabarits/gabarit_220x70.stl"
+    },
+    {
+      "id": "gabarit_140x140",
+      "width": 140.0,
+      "depth": 140.0,
+      "height": 3.0,
+      "ring_width": 3.0,
+      "file": "stl/gabarits/gabarit_140x140.stl"
+    },
+    {
+      "id": "gabarit_120x140",
+      "width": 120.0,
+      "depth": 140.0,
+      "height": 3.0,
+      "ring_width": 3.0,
+      "file": "stl/gabarits/gabarit_120x140.stl"
+    },
+    {
+      "id": "gabarit_120x70",
+      "width": 120.0,
+      "depth": 70.0,
+      "height": 3.0,
+      "ring_width": 3.0,
+      "file": "stl/gabarits/gabarit_120x70.stl"
+    },
+    {
+      "id": "gabarit_70x70",
+      "width": 70.0,
+      "depth": 70.0,
+      "height": 3.0,
+      "ring_width": 3.0,
+      "file": "stl/gabarits/gabarit_70x70.stl"
+    }
+  ]
+}

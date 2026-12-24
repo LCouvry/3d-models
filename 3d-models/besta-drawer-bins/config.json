@@ -1,0 +1,42 @@
+{
+  "drawer": {
+    "assumed_inner_width": 500.0,
+    "assumed_inner_depth": 310.0,
+    "assumed_inner_height": 110.0
+  },
+  "printer": {
+    "build_volume_x": 270.0,
+    "build_volume_y": 270.0,
+    "build_volume_z": 270.0,
+    "brim": 5.0
+  },
+  "composition": {
+    "edge_clearance": 5.0,
+    "between_bins": 4.0
+  },
+  "geometry": {
+    "wall": 2.4,
+    "floor": 2.4,
+    "corner_radius": 6.0,
+    "corner_segments": 12,
+    "gauge_height": 3.0,
+    "gauge_ring_width": 3.0
+  },
+  "default_part": "bac_220x140_h60",
+  "bins": [
+    {"id": "bac_220x140_h40", "width": 220.0, "depth": 140.0, "height": 40.0, "suggested_use": "Câbles plats, cartes, divers bas"},
+    {"id": "bac_220x140_h60", "width": 220.0, "depth": 140.0, "height": 60.0, "suggested_use": "Câbles USB enroulés, accessoires"},
+    {"id": "bac_220x140_h90", "width": 220.0, "depth": 140.0, "height": 90.0, "suggested_use": "Chargeurs et blocs volumineux"},
+    {"id": "bac_220x70_h40", "width": 220.0, "depth": 70.0, "height": 40.0, "suggested_use": "Câbles à plat, télécommandes"},
+    {"id": "bac_220x70_h60", "width": 220.0, "depth": 70.0, "height": 60.0, "suggested_use": "Accessoires longs"},
+    {"id": "bac_140x140_h40", "width": 140.0, "depth": 140.0, "height": 40.0, "suggested_use": "Cartes et petits objets"},
+    {"id": "bac_140x140_h60", "width": 140.0, "depth": 140.0, "height": 60.0, "suggested_use": "Divers"},
+    {"id": "bac_140x140_h80", "width": 140.0, "depth": 140.0, "height": 80.0, "suggested_use": "Chargeurs compacts, objets hauts"},
+    {"id": "bac_120x140_h40", "width": 120.0, "depth": 140.0, "height": 40.0, "suggested_use": "Cartes à plat, clés"},
+    {"id": "bac_120x140_h60", "width": 120.0, "depth": 140.0, "height": 60.0, "suggested_use": "Piles et petits accessoires"},
+    {"id": "bac_120x70_h40", "width": 120.0, "depth": 70.0, "height": 40.0, "suggested_use": "Piles AA/AAA couchées, clés"},
+    {"id": "bac_120x70_h60", "width": 120.0, "depth": 70.0, "height": 60.0, "suggested_use": "Petits chargeurs, divers"},
+    {"id": "bac_70x70_h35", "width": 70.0, "depth": 70.0, "height": 35.0, "suggested_use": "Piles bouton, petits objets"},
+    {"id": "bac_70x70_h50", "width": 70.0, "depth": 70.0, "height": 50.0, "suggested_use": "Clés, adaptateurs, vrac"}
+  ]
+}
